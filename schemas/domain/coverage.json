@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "cutoff": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "frame": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "previous": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "families": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "dispositions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "cells": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "family",
+          "predicate",
+          "claims",
+          "status"
+        ],
+        "properties": {
+          "family": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "predicate": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "uniqueItems": true
+          },
+          "status": {
+            "enum": [
+              "open",
+              "reviewed"
+            ]
+          }
+        }
+      },
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "cutoff",
+    "frame",
+    "previous",
+    "families",
+    "dispositions",
+    "limits",
+    "cells"
+  ]
+}

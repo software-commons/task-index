@@ -1,4 +1,4 @@
-"""Read a local training kit without importing the builder or any index code."""
+"""Read a local Task Index kit without importing the builder or any index code."""
 import json
 import sys
 
@@ -23,8 +23,17 @@ def scenario(engine, result, business_object, other):
 
 if __name__ == "__main__":
     index = Engine.open(sys.argv[1])
-    if (index.describe()["dataset"], index.describe()["edition"]) != ("task-index-synthetic", "0.1.0"):
-        raise SystemExit("Unexpected training edition")
-    for case in [("invoice reconciled", "invoice", "Approve invoice"),
-                 ("checks passed", "revision", "Build revision")]:
+    editions = {
+        ("task-index-synthetic", "0.1.0"): [
+            ("invoice reconciled", "invoice", "Approve invoice"),
+            ("checks passed", "revision", "Build revision")],
+        ("task-index", "1.0.0"): [
+            ("receipt match recorded", "invoice", "Record manual invoice approval"),
+            ("selected tests passed", "project", "Build a project")],
+    }
+    identity = index.describe()
+    cases = editions.get((identity["dataset"], identity["edition"]))
+    if not cases:
+        raise SystemExit("Unexpected Task Index edition")
+    for case in cases:
         print(json.dumps(scenario(index, *case), indent=2))

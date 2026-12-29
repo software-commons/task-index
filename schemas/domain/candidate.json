@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{32}$",
+      "maxLength": 32
+    },
+    "origin": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "disposition": {
+      "enum": [
+        "admitted",
+        "duplicate",
+        "excluded",
+        "inaccessible",
+        "unresolved",
+        "contested",
+        "challenge"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "targets": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{32}$",
+        "maxLength": 32
+      },
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "origin",
+    "disposition",
+    "reason",
+    "targets"
+  ]
+}

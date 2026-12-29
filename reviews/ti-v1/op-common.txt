@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "approval": null,
+    "contract": "software-commons/1.0",
+    "dataset": "task-index",
+    "edition": "1.0.0",
+    "engine": "1.1.1",
+    "rules_edition": "1.0.0",
+    "rules_sha256": "0befe375433c440ed417cbfa9f50ecb6f84feb175c8241379ea5eddc88f9f2ae",
+    "schema": "task-profile",
+    "schema_edition": "1.0.0",
+    "schema_sha256": "5d339e6b7b906a2dc7d672b6d5c1a6e53a43624a0b06c541e310c10e15fcb369",
+    "sha256": "19606f9db79ef581ee0d630502c7f54a6768efba8956a128187b6be997d4c7c6",
+    "source": "dd0a5a56e2bb7110c260bea7b9b06410900302f8"
+  },
+  "cases": 100,
+  "cases_sha256": "9516683d6bbc360d488ec2275f728ac994a8b2d91b12f1b8df48b60aed66d1e8",
+  "interpreter": "1.1.1",
+  "published": false,
+  "report_sha256": "bcbb0189de84cd60e00eae63ed542348eca0dc758efcf807191aa71329b6c699",
+  "selected_bindings": 54
+}

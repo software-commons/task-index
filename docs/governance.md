@@ -19,6 +19,9 @@ claims and operations additionally require the full independent SCES and
 SCIRS records. A PR review cannot substitute for those records.
 
 Verify live enforcement before research and again before selecting outputs.
-The development check denies production paths until a reviewed change installs
-the pinned knowledge caller with the exact qualification report digest and verifies
-all material mappings. No release or license grant is implied.
+The candidate adds the pinned Knowledge conformance check. Require its
+observed Actions context before landing the selection. Domain validation
+checks independent candidate pins and reproducibility. The SCES and shared
+interpretation workflows remain mandatory on the same commit. No workflow
+tags or publishes. A release requires an explicit, separate owner decision
+on the exact artifacts, rights, protected ref and trust receipt.

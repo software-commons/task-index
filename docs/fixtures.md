@@ -10,7 +10,8 @@ python -m pip install --no-index --find-links ../wheels -r ../policy/tools/sces/
 python -m pip install --no-index --no-deps --no-build-isolation ../reader
 python ../policy/tools/sces/validate.py --repo . --repository software-commons/task-index
 python tools/check.py
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -p test_tasks.py -v
+python -m unittest discover -s tests -p test_bindings.py -v
 python tools/build.py fixture.zip
 python examples/client.py fixture.zip
 python ../standard/tools/qualification/knowledge.py fixture.zip tests/fixtures/cases.json --fixture
