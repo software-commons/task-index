@@ -1,0 +1,51 @@
+{
+  "id": "acabb39a7044425f8d5fe03e8a6e649f",
+  "label": "Match invoice",
+  "kind": "task",
+  "aliases": [
+    "review",
+    "invoice reconciliation"
+  ],
+  "object": "invoice",
+  "unit": "one invoice",
+  "scope": "Invented training exercise",
+  "trigger": "invoice submitted",
+  "initiator": "submitter",
+  "accountable": "analyst",
+  "outcome": "invoice reconciled",
+  "output": "comparison record",
+  "criteria": [
+    "support",
+    "agreement"
+  ],
+  "inputs": [
+    "invoice",
+    "order"
+  ],
+  "optional": [
+    "note"
+  ],
+  "preconditions": [
+    "invoice identified"
+  ],
+  "blockers": [
+    "missing order or discrepancy"
+  ],
+  "remedies": [
+    "obtain order or correct and resubmit"
+  ],
+  "harms": [
+    "incorrect balance"
+  ],
+  "authority": "assigned role",
+  "state": "active",
+  "links": {
+    "requires": [
+      "9a722c9731874f38acbc7c25dd1489fb"
+    ],
+    "alternative": [
+      "9a6306a2a2254bc686f5e7249f0204aa",
+      "6b9b1574d932420d9a2b03e1b9762b03"
+    ]
+  }
+}

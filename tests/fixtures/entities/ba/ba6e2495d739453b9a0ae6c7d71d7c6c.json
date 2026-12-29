@@ -1,0 +1,47 @@
+{
+  "id": "ba6e2495d739453b9a0ae6c7d71d7c6c",
+  "label": "Test revision",
+  "kind": "task",
+  "aliases": [
+    "validate revision"
+  ],
+  "object": "revision",
+  "unit": "one revision",
+  "scope": "Invented training exercise",
+  "trigger": "revision submitted",
+  "initiator": "submitter",
+  "accountable": "tester",
+  "outcome": "checks passed",
+  "output": "test report",
+  "criteria": [
+    "executed",
+    "passed"
+  ],
+  "inputs": [
+    "revision",
+    "test plan"
+  ],
+  "optional": [
+    "note"
+  ],
+  "preconditions": [
+    "revision identified"
+  ],
+  "blockers": [
+    "failed check"
+  ],
+  "remedies": [
+    "correct and rerun"
+  ],
+  "harms": [
+    "undetected defect"
+  ],
+  "authority": "assigned role",
+  "state": "active",
+  "links": {
+    "alternative": [
+      "fcdec6226cf648ddb9d21eefad416da2",
+      "855f9eabb608493e80d1ddb9a9bab248"
+    ]
+  }
+}

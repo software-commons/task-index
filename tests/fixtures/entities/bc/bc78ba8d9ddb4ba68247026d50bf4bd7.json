@@ -1,0 +1,43 @@
+{
+  "id": "bc78ba8d9ddb4ba68247026d50bf4bd7",
+  "label": "Verify value",
+  "kind": "task",
+  "aliases": [
+    "review",
+    "check accuracy"
+  ],
+  "object": "field",
+  "unit": "one field",
+  "scope": "Invented training exercise",
+  "trigger": "field submitted",
+  "initiator": "submitter",
+  "accountable": "verifier",
+  "outcome": "accuracy confirmed",
+  "output": "field record",
+  "criteria": [
+    "stored",
+    "accurate"
+  ],
+  "inputs": [
+    "field",
+    "source"
+  ],
+  "optional": [
+    "note"
+  ],
+  "preconditions": [
+    "field identified"
+  ],
+  "blockers": [
+    "mismatch"
+  ],
+  "remedies": [
+    "correct and recheck"
+  ],
+  "harms": [
+    "undetected error"
+  ],
+  "authority": "assigned role",
+  "state": "active",
+  "links": {}
+}

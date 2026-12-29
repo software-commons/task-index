@@ -1,0 +1,41 @@
+{
+  "id": "9a722c9731874f38acbc7c25dd1489fb",
+  "label": "Identify supporting order",
+  "kind": "subgoal",
+  "aliases": [
+    "locate order"
+  ],
+  "object": "invoice",
+  "unit": "one invoice",
+  "scope": "Invented training exercise",
+  "trigger": "invoice submitted",
+  "initiator": "submitter",
+  "accountable": "analyst",
+  "outcome": "support identified",
+  "output": "order reference",
+  "criteria": [
+    "support"
+  ],
+  "inputs": [
+    "invoice",
+    "order"
+  ],
+  "optional": [
+    "note"
+  ],
+  "preconditions": [
+    "invoice identified"
+  ],
+  "blockers": [
+    "missing order"
+  ],
+  "remedies": [
+    "request order"
+  ],
+  "harms": [
+    "wrong comparison"
+  ],
+  "authority": "assigned role",
+  "state": "active",
+  "links": {}
+}

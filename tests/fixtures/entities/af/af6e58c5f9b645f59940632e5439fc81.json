@@ -1,0 +1,48 @@
+{
+  "id": "af6e58c5f9b645f59940632e5439fc81",
+  "label": "Approve invoice",
+  "kind": "task",
+  "aliases": [
+    "review",
+    "authorize payment"
+  ],
+  "object": "invoice",
+  "unit": "one invoice",
+  "scope": "Invented training exercise",
+  "trigger": "invoice submitted",
+  "initiator": "submitter",
+  "accountable": "approver",
+  "outcome": "payment authorized",
+  "output": "decision record",
+  "criteria": [
+    "support",
+    "authority",
+    "approval"
+  ],
+  "inputs": [
+    "invoice",
+    "mandate"
+  ],
+  "optional": [
+    "note"
+  ],
+  "preconditions": [
+    "invoice identified"
+  ],
+  "blockers": [
+    "authority absent"
+  ],
+  "remedies": [
+    "refer to authorized role"
+  ],
+  "harms": [
+    "unauthorized payment"
+  ],
+  "authority": "documented mandate",
+  "state": "active",
+  "links": {
+    "requires": [
+      "9a722c9731874f38acbc7c25dd1489fb"
+    ]
+  }
+}

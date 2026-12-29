@@ -1,0 +1,216 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Task Index synthetic entity",
+  "type": "object",
+  "required": [
+    "id",
+    "kind",
+    "label",
+    "aliases",
+    "state",
+    "links",
+    "unit",
+    "trigger",
+    "scope",
+    "initiator",
+    "accountable",
+    "outcome",
+    "object",
+    "output",
+    "authority",
+    "optional",
+    "harms",
+    "inputs",
+    "preconditions",
+    "criteria",
+    "blockers",
+    "remedies"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$",
+      "maxLength": 32
+    },
+    "kind": {
+      "enum": [
+        "objective",
+        "task",
+        "subgoal",
+        "method"
+      ]
+    },
+    "label": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "state": {
+      "enum": [
+        "active",
+        "retired"
+      ]
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "requires": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{32}$",
+            "maxLength": 32
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "alternative": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{32}$",
+            "maxLength": 32
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "replacedBy": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{32}$",
+            "maxLength": 32
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "splitInto": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{32}$",
+            "maxLength": 32
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "mergedInto": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{32}$",
+            "maxLength": 32
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      }
+    },
+    "unit": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "trigger": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "scope": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "initiator": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "accountable": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "outcome": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "object": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "output": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "authority": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "optional": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "harms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "preconditions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "remedies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    }
+  }
+}
