@@ -4,7 +4,7 @@ The organization standard, index policy, action review and adoption tooling are 
 to 2db0a594e7dbc50c62659c9e306e9c2e3c48a0da. Use its designated Commons Engine
 1.1.1 at a86b40ced8a6c064b47033a14bcfcbd16f16a35f. Keep both for replay.
 Use the separate evidence baseline in AGENTS.md, protected tag sces-v1.0.
-Retain the TI-01 historical candidate for replay. TI-02 supersedes its selection.
+Retain TI-01 and TI-02 for replay. TI-03 supersedes the TI-02 selection.
 
 Under the owner's solo-maintainer decision, ruleset 30767932 requires a PR,
 resolved review conversations, strict GitHub Actions checks (app 15368) named

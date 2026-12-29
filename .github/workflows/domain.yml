@@ -42,6 +42,7 @@ jobs:
           python -m pip install -r standard/tools/sces/requirements.txt
           python -m unittest discover -s tests -p test_tasks.py -v
           python -m unittest discover -s tests -p test_bindings.py -v
+          python -m unittest discover -s tests -p test_expansion.py -v
           python tools/build.py fixture.zip
           python examples/client.py fixture.zip
           python standard/tools/qualification/knowledge.py fixture.zip tests/fixtures/cases.json --fixture

@@ -11,4 +11,4 @@ jobs:
     uses: software-commons/.github/.github/workflows/knowledge.yml@2db0a594e7dbc50c62659c9e306e9c2e3c48a0da
     with:
       standard: 2db0a594e7dbc50c62659c9e306e9c2e3c48a0da
-      report-sha256: 9bb3733527d864a420a370fbc1278b636e3a80f9aa9967cad033fc666d2adbde
+      report-sha256: ba30730be16965b381734a33eae4af1201c3786b521fe303bd9d702f6c462347
