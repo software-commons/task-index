@@ -1,0 +1,41 @@
+{
+  "id": "093322044d0b406eb35afbe7a12c388f",
+  "label": "Enter value",
+  "kind": "task",
+  "aliases": [
+    "record value"
+  ],
+  "object": "field",
+  "unit": "one field",
+  "scope": "Invented training exercise",
+  "trigger": "field submitted",
+  "initiator": "submitter",
+  "accountable": "clerk",
+  "outcome": "value stored",
+  "output": "field record",
+  "criteria": [
+    "stored"
+  ],
+  "inputs": [
+    "field",
+    "value"
+  ],
+  "optional": [
+    "note"
+  ],
+  "preconditions": [
+    "field identified"
+  ],
+  "blockers": [
+    "invalid input"
+  ],
+  "remedies": [
+    "correct input"
+  ],
+  "harms": [
+    "incorrect entry"
+  ],
+  "authority": "assigned role",
+  "state": "active",
+  "links": {}
+}

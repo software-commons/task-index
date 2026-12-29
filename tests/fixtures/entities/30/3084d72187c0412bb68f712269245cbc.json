@@ -1,0 +1,46 @@
+{
+  "id": "3084d72187c0412bb68f712269245cbc",
+  "label": "Reconcile a transaction",
+  "kind": "objective",
+  "aliases": [
+    "resolve invoice"
+  ],
+  "object": "invoice",
+  "unit": "one invoice",
+  "scope": "Invented training exercise",
+  "trigger": "invoice submitted",
+  "initiator": "submitter",
+  "accountable": "analyst",
+  "outcome": "invoice reconciled",
+  "output": "comparison record",
+  "criteria": [
+    "support",
+    "agreement"
+  ],
+  "inputs": [
+    "invoice",
+    "order"
+  ],
+  "optional": [
+    "note"
+  ],
+  "preconditions": [
+    "invoice identified"
+  ],
+  "blockers": [
+    "missing order or discrepancy"
+  ],
+  "remedies": [
+    "obtain order or correct and resubmit"
+  ],
+  "harms": [
+    "incorrect balance"
+  ],
+  "authority": "assigned role",
+  "state": "active",
+  "links": {
+    "requires": [
+      "acabb39a7044425f8d5fe03e8a6e649f"
+    ]
+  }
+}

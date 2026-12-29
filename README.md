@@ -4,7 +4,28 @@ Task Index is intended to identify the human outcome that must be achieved, inde
 
 ## Development status
 
-This repository is in preparation for development. The descriptions and examples below describe intended scope; they do not assert that a dataset, implementation, research result, qualification process, or release exists.
+This development branch provides [synthetic offline exercises](docs/fixtures.md).
+Protected adoption, [research](research/plan.md), independent qualification,
+licensing and publication remain pending. See [governance](docs/governance.md).
+
+## Record maintenance
+
+Development inputs live in tests/fixtures/entities and follow schemas/domain/entity.json.
+Allocate a random lowercase UUID in 32 hex digits. Use the first two digits as the
+permanent shard and the full ID as the JSON filename. Add the complete profile,
+including role, outcome, object, proof requirements and exception handling.
+Use local IDs for requires and alternative links. Search and incoming links
+can be derived from owning records. Rebuild and run the documented tests.
+A rename retains its ID and old name as an alias. Retire without deletion.
+Use replacedBy, splitInto or mergedInto links for successors. Preserve old editions.
+
+Canonical admission additionally requires independent approval and exact selected
+claim revisions for every assertion. Reserve registry/candidates for leads and
+dispositions, registry/entities for qualified identities, registry/coverage/current.json
+and registry/coverage/snapshots for dated assessments. Keep immutable evidence in
+sces/records and permitted source bytes in sces/artifacts. Reserve sces/publication.json
+and sces/releases for frozen selections and reports. No upstream data or executable
+plugin is required. No repository or upstream data license is assumed.
 
 ## Purpose
 

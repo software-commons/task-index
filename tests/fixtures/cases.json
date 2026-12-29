@@ -1,0 +1,536 @@
+[
+  {
+    "operation": "find",
+    "case": "positive",
+    "inputs": {
+      "query": "invoice reconciliation"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        "acabb39a7044425f8d5fe03e8a6e649f"
+      ]
+    }
+  },
+  {
+    "operation": "find",
+    "case": "negative",
+    "inputs": {
+      "query": "nonexistent"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "find",
+    "case": "boundary",
+    "inputs": {
+      "query": "COMPILE"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        "cfbfd3f3ca9b4a919efb57fad7abdd62"
+      ]
+    }
+  },
+  {
+    "operation": "find",
+    "case": "conflict",
+    "inputs": {
+      "query": "review"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        "af6e58c5f9b645f59940632e5439fc81",
+        "acabb39a7044425f8d5fe03e8a6e649f",
+        "bc78ba8d9ddb4ba68247026d50bf4bd7"
+      ]
+    }
+  },
+  {
+    "operation": "components",
+    "case": "positive",
+    "inputs": {
+      "id": "Match invoice"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        "9a722c9731874f38acbc7c25dd1489fb"
+      ]
+    }
+  },
+  {
+    "operation": "components",
+    "case": "negative",
+    "inputs": {
+      "id": "Enter value"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "components",
+    "case": "boundary",
+    "inputs": {
+      "id": "Reconcile a transaction"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        "9a722c9731874f38acbc7c25dd1489fb",
+        "acabb39a7044425f8d5fe03e8a6e649f"
+      ]
+    }
+  },
+  {
+    "operation": "components",
+    "case": "conflict",
+    "inputs": {
+      "id": "Approve invoice"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        "9a722c9731874f38acbc7c25dd1489fb"
+      ]
+    }
+  },
+  {
+    "operation": "alternatives",
+    "case": "positive",
+    "inputs": {
+      "id": "Match invoice"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        {
+          "resolved": true,
+          "label": "Software-assisted comparison",
+          "link": {
+            "id": "6b9b1574d932420d9a2b03e1b9762b03",
+            "relation": "alternative",
+            "evidence": [
+              "acabb39a7044425f8d5fe03e8a6e649f"
+            ]
+          }
+        },
+        {
+          "resolved": true,
+          "label": "Manual comparison",
+          "link": {
+            "id": "9a6306a2a2254bc686f5e7249f0204aa",
+            "relation": "alternative",
+            "evidence": [
+              "acabb39a7044425f8d5fe03e8a6e649f"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "operation": "alternatives",
+    "case": "negative",
+    "inputs": {
+      "id": "Approve invoice"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "alternatives",
+    "case": "boundary",
+    "inputs": {
+      "id": "Test revision"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": [
+        {
+          "resolved": true,
+          "label": "Automated checks",
+          "link": {
+            "id": "855f9eabb608493e80d1ddb9a9bab248",
+            "relation": "alternative",
+            "evidence": [
+              "ba6e2495d739453b9a0ae6c7d71d7c6c"
+            ]
+          }
+        },
+        {
+          "resolved": true,
+          "label": "Manual checks",
+          "link": {
+            "id": "fcdec6226cf648ddb9d21eefad416da2",
+            "relation": "alternative",
+            "evidence": [
+              "ba6e2495d739453b9a0ae6c7d71d7c6c"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "operation": "alternatives",
+    "case": "conflict",
+    "inputs": {
+      "id": "Manual comparison"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": []
+    }
+  },
+  {
+    "operation": "select",
+    "case": "positive",
+    "inputs": {
+      "result": "invoice reconciled",
+      "object": "invoice"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "matched": [
+          "acabb39a7044425f8d5fe03e8a6e649f"
+        ],
+        "excluded": [
+          "093322044d0b406eb35afbe7a12c388f",
+          "3084d72187c0412bb68f712269245cbc",
+          "6b9b1574d932420d9a2b03e1b9762b03",
+          "855f9eabb608493e80d1ddb9a9bab248",
+          "9a6306a2a2254bc686f5e7249f0204aa",
+          "9a722c9731874f38acbc7c25dd1489fb",
+          "af6e58c5f9b645f59940632e5439fc81",
+          "ba6e2495d739453b9a0ae6c7d71d7c6c",
+          "bc78ba8d9ddb4ba68247026d50bf4bd7",
+          "cfbfd3f3ca9b4a919efb57fad7abdd62",
+          "fcdec6226cf648ddb9d21eefad416da2"
+        ],
+        "unresolved": []
+      }
+    }
+  },
+  {
+    "operation": "select",
+    "case": "negative",
+    "inputs": {
+      "result": "unknown",
+      "object": "field"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "matched": [],
+        "excluded": [
+          "093322044d0b406eb35afbe7a12c388f",
+          "3084d72187c0412bb68f712269245cbc",
+          "6b9b1574d932420d9a2b03e1b9762b03",
+          "855f9eabb608493e80d1ddb9a9bab248",
+          "9a6306a2a2254bc686f5e7249f0204aa",
+          "9a722c9731874f38acbc7c25dd1489fb",
+          "acabb39a7044425f8d5fe03e8a6e649f",
+          "af6e58c5f9b645f59940632e5439fc81",
+          "ba6e2495d739453b9a0ae6c7d71d7c6c",
+          "bc78ba8d9ddb4ba68247026d50bf4bd7",
+          "cfbfd3f3ca9b4a919efb57fad7abdd62",
+          "fcdec6226cf648ddb9d21eefad416da2"
+        ],
+        "unresolved": []
+      }
+    }
+  },
+  {
+    "operation": "select",
+    "case": "boundary",
+    "inputs": {
+      "result": "checks passed",
+      "object": "revision"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "matched": [
+          "ba6e2495d739453b9a0ae6c7d71d7c6c"
+        ],
+        "excluded": [
+          "093322044d0b406eb35afbe7a12c388f",
+          "3084d72187c0412bb68f712269245cbc",
+          "6b9b1574d932420d9a2b03e1b9762b03",
+          "855f9eabb608493e80d1ddb9a9bab248",
+          "9a6306a2a2254bc686f5e7249f0204aa",
+          "9a722c9731874f38acbc7c25dd1489fb",
+          "acabb39a7044425f8d5fe03e8a6e649f",
+          "af6e58c5f9b645f59940632e5439fc81",
+          "bc78ba8d9ddb4ba68247026d50bf4bd7",
+          "cfbfd3f3ca9b4a919efb57fad7abdd62",
+          "fcdec6226cf648ddb9d21eefad416da2"
+        ],
+        "unresolved": []
+      }
+    }
+  },
+  {
+    "operation": "select",
+    "case": "conflict",
+    "inputs": {
+      "result": "invoice reconciled",
+      "object": "revision"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": {
+        "matched": [],
+        "excluded": [
+          "093322044d0b406eb35afbe7a12c388f",
+          "3084d72187c0412bb68f712269245cbc",
+          "6b9b1574d932420d9a2b03e1b9762b03",
+          "855f9eabb608493e80d1ddb9a9bab248",
+          "9a6306a2a2254bc686f5e7249f0204aa",
+          "9a722c9731874f38acbc7c25dd1489fb",
+          "acabb39a7044425f8d5fe03e8a6e649f",
+          "af6e58c5f9b645f59940632e5439fc81",
+          "ba6e2495d739453b9a0ae6c7d71d7c6c",
+          "bc78ba8d9ddb4ba68247026d50bf4bd7",
+          "cfbfd3f3ca9b4a919efb57fad7abdd62",
+          "fcdec6226cf648ddb9d21eefad416da2"
+        ],
+        "unresolved": []
+      }
+    }
+  },
+  {
+    "operation": "complete",
+    "case": "positive",
+    "inputs": {
+      "id": "Match invoice",
+      "proved": [
+        "support",
+        "agreement"
+      ],
+      "failed": []
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "complete",
+    "case": "negative",
+    "inputs": {
+      "id": "Match invoice",
+      "proved": [],
+      "failed": [
+        "agreement"
+      ]
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "complete",
+    "case": "boundary",
+    "inputs": {
+      "id": "Approve invoice",
+      "proved": [
+        "support",
+        "approval"
+      ],
+      "failed": []
+    },
+    "expect": {
+      "status": "unresolved",
+      "value": null
+    }
+  },
+  {
+    "operation": "complete",
+    "case": "conflict",
+    "inputs": {
+      "id": "Match invoice",
+      "proved": [
+        "support",
+        "agreement"
+      ],
+      "failed": [
+        "agreement"
+      ]
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "positive",
+    "inputs": {
+      "id": "Verify value",
+      "proved": [
+        "stored",
+        "accurate"
+      ],
+      "failed": [],
+      "cancelled": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "complete"
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "negative",
+    "inputs": {
+      "id": "Verify value",
+      "proved": [],
+      "failed": [
+        "accurate"
+      ],
+      "cancelled": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "failed"
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "boundary",
+    "inputs": {
+      "id": "Verify value",
+      "proved": [
+        "stored"
+      ],
+      "failed": [],
+      "cancelled": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "partial"
+    }
+  },
+  {
+    "operation": "assess",
+    "case": "conflict",
+    "inputs": {
+      "id": "Verify value",
+      "proved": [
+        "stored",
+        "accurate"
+      ],
+      "failed": [],
+      "cancelled": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": "cancelled"
+    }
+  },
+  {
+    "operation": "compare",
+    "case": "positive",
+    "inputs": {
+      "left": "Manual comparison",
+      "right": "Software-assisted comparison"
+    },
+    "expect": {
+      "status": "unqualified",
+      "sha256": "c5cba789cfdfc03bece533c7fae86e7f633c429245ffd5bfd03ffb12a64583b5"
+    }
+  },
+  {
+    "operation": "compare",
+    "case": "negative",
+    "inputs": {
+      "left": "Match invoice",
+      "right": "Approve invoice"
+    },
+    "expect": {
+      "status": "unqualified",
+      "sha256": "6d36f74d9abfde290850ccea0c9d7b52f5fe4a62ae6b424b3bd4f9e1d5fc2be6"
+    }
+  },
+  {
+    "operation": "compare",
+    "case": "boundary",
+    "inputs": {
+      "left": "Test revision",
+      "right": "Test revision"
+    },
+    "expect": {
+      "status": "unqualified",
+      "sha256": "6a13cdd0b9339e8e6486d907e9d96889f29e8aae2d38eaed52c89922247aa84d"
+    }
+  },
+  {
+    "operation": "compare",
+    "case": "conflict",
+    "inputs": {
+      "left": "Enter value",
+      "right": "Verify value"
+    },
+    "expect": {
+      "status": "unqualified",
+      "sha256": "cc2b48d086859d3ac5db38990567595ade5866d2f5d7b33c1bc745001bd09caf"
+    }
+  },
+  {
+    "operation": "inspect",
+    "case": "positive",
+    "inputs": {
+      "id": "invoice reconciliation"
+    },
+    "expect": {
+      "status": "unresolved",
+      "sha256": "88580de6e48a276945decd7535227cebbc093dea0d6d9a9e17fd7f493a5cbf5e"
+    }
+  },
+  {
+    "operation": "inspect",
+    "case": "negative",
+    "inputs": {
+      "id": "record value"
+    },
+    "expect": {
+      "status": "unresolved",
+      "sha256": "48f11c9c80afc7b1e2ee83cf342ef8ca7e0911f27bb3858a317f9897457eb143"
+    }
+  },
+  {
+    "operation": "inspect",
+    "case": "boundary",
+    "inputs": {
+      "id": "9a722c9731874f38acbc7c25dd1489fb"
+    },
+    "expect": {
+      "status": "unresolved",
+      "sha256": "236ba6399a02513ee4a851a8a66e366db70683b93a52484aaab481be0d14d695"
+    }
+  },
+  {
+    "operation": "inspect",
+    "case": "conflict",
+    "inputs": {
+      "id": "authorize payment"
+    },
+    "expect": {
+      "status": "unresolved",
+      "sha256": "f1f30b5cca840c15728091683c80a022a0072a77310e33a1a472058085be06ad"
+    }
+  }
+]

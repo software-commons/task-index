@@ -28,3 +28,18 @@ jobs:
         env:
           PYTHONPATH: reader
         run: python tools/check.py
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          repository: software-commons/.github
+          ref: 2db0a594e7dbc50c62659c9e306e9c2e3c48a0da
+          path: standard
+          persist-credentials: false
+      - name: Synthetic exercises only
+        env:
+          PYTHONPATH: reader
+        run: |
+          python -m pip install -r standard/tools/sces/requirements.txt
+          python -m unittest discover -s tests -v
+          python tools/build.py fixture.zip
+          python examples/client.py fixture.zip
+          python standard/tools/qualification/knowledge.py fixture.zip tests/fixtures/cases.json --fixture

@@ -1,0 +1,40 @@
+{
+  "id": "cfbfd3f3ca9b4a919efb57fad7abdd62",
+  "label": "Build revision",
+  "kind": "task",
+  "aliases": [
+    "compile"
+  ],
+  "object": "revision",
+  "unit": "one revision",
+  "scope": "Invented training exercise",
+  "trigger": "revision submitted",
+  "initiator": "submitter",
+  "accountable": "builder",
+  "outcome": "artifact generated",
+  "output": "artifact",
+  "criteria": [
+    "built"
+  ],
+  "inputs": [
+    "revision"
+  ],
+  "optional": [
+    "note"
+  ],
+  "preconditions": [
+    "revision identified"
+  ],
+  "blockers": [
+    "build error"
+  ],
+  "remedies": [
+    "correct and rebuild"
+  ],
+  "harms": [
+    "stale artifact"
+  ],
+  "authority": "assigned role",
+  "state": "active",
+  "links": {}
+}

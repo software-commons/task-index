@@ -1,0 +1,42 @@
+{
+  "id": "9a6306a2a2254bc686f5e7249f0204aa",
+  "label": "Manual comparison",
+  "kind": "method",
+  "aliases": [
+    "Manual comparison method"
+  ],
+  "object": "invoice",
+  "unit": "one invoice",
+  "scope": "Invented training exercise",
+  "trigger": "invoice submitted",
+  "initiator": "submitter",
+  "accountable": "analyst",
+  "outcome": "invoice reconciled",
+  "output": "comparison record",
+  "criteria": [
+    "support",
+    "agreement"
+  ],
+  "inputs": [
+    "invoice",
+    "order"
+  ],
+  "optional": [
+    "note"
+  ],
+  "preconditions": [
+    "invoice identified"
+  ],
+  "blockers": [
+    "missing order or discrepancy"
+  ],
+  "remedies": [
+    "obtain order or correct and resubmit"
+  ],
+  "harms": [
+    "incorrect balance"
+  ],
+  "authority": "assigned role",
+  "state": "active",
+  "links": {}
+}

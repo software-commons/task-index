@@ -1,0 +1,42 @@
+{
+  "id": "6b9b1574d932420d9a2b03e1b9762b03",
+  "label": "Software-assisted comparison",
+  "kind": "method",
+  "aliases": [
+    "Software-assisted comparison method"
+  ],
+  "object": "invoice",
+  "unit": "one invoice",
+  "scope": "Invented training exercise",
+  "trigger": "invoice submitted",
+  "initiator": "submitter",
+  "accountable": "analyst",
+  "outcome": "invoice reconciled",
+  "output": "comparison record",
+  "criteria": [
+    "support",
+    "agreement"
+  ],
+  "inputs": [
+    "invoice",
+    "order"
+  ],
+  "optional": [
+    "note"
+  ],
+  "preconditions": [
+    "invoice identified"
+  ],
+  "blockers": [
+    "missing order or discrepancy"
+  ],
+  "remedies": [
+    "obtain order or correct and resubmit"
+  ],
+  "harms": [
+    "incorrect balance"
+  ],
+  "authority": "assigned role",
+  "state": "active",
+  "links": {}
+}
