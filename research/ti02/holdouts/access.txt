@@ -1,0 +1,1 @@
+A1-A5 returned client challenge. Complete A access check, exclude whole cohort if fewer than five, then use B and C in order as two complete cohorts per plan. B5 connection reset. Retry once, otherwise use B6. No scoring yet.

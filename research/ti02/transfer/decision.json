@@ -1,0 +1,19 @@
+{
+  "execution": "01a2c084-dd0d-7e31-b723-2e94d2b75ad5/60129be2-ac05-4fa4-95f6-19b7bffd50ed",
+  "harness": "Codex /root/transfer",
+  "model": "GPT-6 (same model family)",
+  "capture_started": "2026-12-29T06:38:21Z",
+  "completed": "2026-12-29T06:40:41.250374+00:00",
+  "decision": "provisional challenge only",
+  "sha256": {
+    "cases.psv": "996b6398b4218b231bed58063149198013ee9510a3202056497d6745861d0ae4",
+    "failures.jsonl": "5e4e6b83d15eb890b033dd834676e3edc7b555f8ac3b56e671f26ce87f2d059d",
+    "inputs.json": "56a17d7078bd3808be88793dc9afefd5f2d2f124c27c7103ef669cd54a04a5df",
+    "plan.md": "e87129af787c4a0949e4575eb02cb88f65d3aaec0d2474c972d96eb9e76cd63c",
+    "receipts.jsonl": "8284de2fbb4747c873810f439156af688663e269ff02a7e8ef5a679f7fdca0ed",
+    "replay.py": "89d04e85709008da275e12d2390d5e4b3220efae7b3de1b351757a65bff9728e",
+    "report.md": "244b6bc6ddaa276c1c4e99471668f30981e6d837c68bca94ce568e48033f6343",
+    "scores.jsonl": "953e9e25248c693158841e12e7953f76a07626a3131e07c8d7303f996fc6e670",
+    "urls.json": "0672644fbe656e9e281f2adbcc6a0871fc0b841f657de3e4e2ecd9a49a49711c"
+  }
+}

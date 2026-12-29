@@ -1,0 +1,58 @@
+{
+  "model": "GPT-6",
+  "harness": "Codex",
+  "thread": "01a2c08b-71e1-71f2-99b9-77ae82b799c2",
+  "execution": "01a2c08b-71e1-71f2-99b9-77ae82b799c2/61107995-7b5f-4bff-a185-65b4ecbba370",
+  "role": "/root/holdouts",
+  "planRecordedBy": "2026-12-29T06:45:40.5186161Z",
+  "captureStart": "2026-12-29T06:46:20Z",
+  "completed": "2026-12-29T06:50:54.281709+00:00",
+  "commit": "fa9065564edc3b044505ffde6f9eaf75868531da",
+  "toolSha256": "0ef23f1c7ac475cb109718c7b81d771fe2ee2231974ce6ba99dfc02eff239e56",
+  "counts": {
+    "B": {
+      "partial": 4
+    },
+    "C": {
+      "unsupported": 2,
+      "partial": 3
+    },
+    "D": {
+      "partial": 3,
+      "unsupported": 2
+    }
+  },
+  "exact": 0,
+  "decision": "No incremental category or material proof distinction in consecutive complete cohorts C and D under scoped caller attestation. Provisional external assessment only.",
+  "files": {
+    "access.txt": "a686fd04578e64b3256194aec9fcb61e7c70dfc759248ab6586debd49bf12b25",
+    "access2.txt": "f910a81d9d9ea4062323f636b325b0511bd7929982e5f336005c2969caae5965",
+    "baseline.json": "1839152ea1720cb5a65cdfce78b4d5a89332dd7fd903c6c199713272de53d932",
+    "calc.json": "25c3db84cc8a5b24a38cbd14c31a7928db32bee0b06fb33ca9af95be4f358d72",
+    "catalog.json": "e49c18f79ada0bc045b72a3965abdc86c3f52edfc0a6a6e9f7a17a7e35f347de",
+    "extra.json": "52406e1a47ee53f63ea7ee857bc33efba1bd78f86cafb0d789a3e9133ae167fe",
+    "failures.jsonl": "07c760a1276f34af930fcf728cb2b3163cb1083ba7e2a191a56e5c31f0f45a63",
+    "last.json": "24ee9d35d3f5c4b2d155415333dd1860d8aaad0bf8871fdfc638e382eef48a88",
+    "origins.json": "d162131c2dfeb9e9ab8e8dafe273485a38318e3b04041b58b8e121aaa745b084",
+    "plan.txt": "07882052b22ef5067a65cb7772b9ea17520ee7f12c1be6b34a14da627ca406cb",
+    "receipts.jsonl": "e3c92b8c72d94d9d4982cebce9de78d0e047e05f236ff318e55ec9c1d6efb2bf",
+    "scores.jsonl": "9591243473b1cfc145291e2c2d09dafc59b17e76f54a0627e1741d22d70153a2",
+    "report.md": "06450b82158c377eddf2277214383587d0b38f0ebd5e4123def171bae9f03b95"
+  },
+  "scoreHashes": {
+    "hb1": "34e46b6be97af4a414f9a208214dcd543e17641e8a490d4e8f13f9de80d47ba4",
+    "hb2": "636f147f0e75a5aa1cef562d42d60804a6fe19d64cf4c0f22eb1400fa1db1d90",
+    "hb3": "7e649d00652cd96bb98af4f1f37cb94332abe0867155fe8b0231f18b2ffa4c38",
+    "hb4": "9dc28fe5cbe4be628f7ba86ceaca9333f7c93f65dea9b9f75b2b6b8d903c0298",
+    "hc1": "8a33a56e528719ee88949001357c810704acfdb4d560b9107b140212077f050b",
+    "hc2": "afd720b9e65754697e727650d77e148f08e4ebe7d258878e56b789fc137fd8f5",
+    "hc3": "2325c4b77afe682afe4b2f9face834f9264be566115309b27f2cb6f691402dc1",
+    "hc4": "e401023716146fed1a0ada55f8d6812e33b71b9d1b73c2a7289d616002aedc09",
+    "hc5": "02b81fb1610a3533a33a91985cbbd528b51041be5164381d05413e47cef38b35",
+    "hd1": "813ed6dcd8a02b9b3fa22fe1389ce85d8619c168898bab7909eee78bbb191610",
+    "hd2": "5c4e57f0d436038d27afe6833533cec639fa7c53ebf92c14987b277db53c1d90",
+    "hd3": "cfcc56492116de613b0b7c875fea98849effc6c68d26905e225daca6f4442896",
+    "hd4": "a3251bc35420d487dbea2a95ba158bd463effde36287d9e4803845ea4da05d14",
+    "hd5": "b65f5e3edccd359ca57abe890cc4667f3cac294bc36252a02cc485c034b20eeb"
+  }
+}

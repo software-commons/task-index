@@ -4,32 +4,57 @@ Task Index describes what a person needs to achieve and which facts establish
 completion. The same outcome can have different methods. Starting a request,
 matching an invoice and recording approval require different evidence.
 
-## Version 1.0.0 release candidate
+## Unpublished 1.0.1 candidate
 
-The [offline knowledge document](knowledge/knowledge.json) covers nine tasks,
-17 methods and ten reusable subgoal identities across transaction processing,
-information handling and software work. Inspect the [coverage register](registry/coverage/current.json),
-[scope decisions](research/reconciliation.md), [operation contracts](research/operations.md)
-and [release instructions](docs/release.md). These are scoped interpretations
-of public procedures. No publication, trust receipt or external certification
-is implied. [Synthetic examples](docs/fixtures.md) are separate.
+The [offline knowledge document](knowledge/knowledge.json) covers **29 task
+objectives, 59 methods and 10 reusable subgoals**. Another 332 activity records
+support discovery. A matching activity title supplies no completion rule.
+Read [the coverage study](research/ti02/results.md), [operation contracts](research/ti02/operations.md)
+and [reproduction instructions](docs/release.md). No approval receipt is included.
 
-With the pinned Commons Engine installed, run the read-only client and compare
-the two invoice methods, then inspect the decision that requires authority.
+### Can this route be used, and did it work?
+
+A scanner can be available before any value has been entered. A recipient
+can receive an error report while the incorrect value remains in place. For
+each question, use the evidence appropriate to that route and one attempt.
+
+With Commons Engine 1.1.1 installed, try the following from the repository root.
 
 ```sh
 python examples/client.py knowledge
-python -m commons_engine knowledge compare --input '{"left":"Manual receipt selection","right":"Assisted receipt suggestion and confirmation"}'
-python -m commons_engine knowledge complete --input '{"id":"approve invoice","proved":["invoice identified","option enabled","manually approved status"],"failed":[]}'
-python ../standard/tools/qualification/knowledge.py knowledge/knowledge.json knowledge/cases.json --index . --report-sha256 bcbb0189de84cd60e00eae63ed542348eca0dc758efcf807191aa71329b6c699
+python -m commons_engine knowledge discover --input '{"query":"inventory"}'
+python -m commons_engine knowledge compare --input '{"left":"Keyboard entry","right":"Scanner entry"}'
+python -m commons_engine knowledge eligible --input '{"id":"Scanner entry","proved":["source available","scanner available"],"failed":[]}'
+python -m commons_engine knowledge complete --input '{"id":"Correct the entry","proved":["error identified","error reported to supervisor"],"failed":[]}'
+python ../standard/tools/qualification/knowledge.py knowledge/knowledge.json knowledge/cases.json --index . --report-sha256 9bb3733527d864a420a370fbc1278b636e3a80f9aa9967cad033fc666d2adbde
 ```
 
-The last completion query is unresolved because authority proof is missing.
-For a reconciliation use receipt available, within applicable tolerance and
-match executed as the three positive tokens. A discrepancy explicitly failing
-the tolerance blocks success. After correction supply fresh proof of all
-three. A missing receipt leaves completion unresolved. These are caller
-assertions within one submission. The client never performs business actions.
+The scanner route returns eligible. The correction remains unknown.
+Use `inspect` to read the evidence tokens and see which fields are unasserted.
+Use the returned ID, dataset, edition and document SHA-256 together in joins.
+A reader status of unqualified means no active approval was supplied.
+The operation result is in value. A failed condition must be explicit.
+Eligibility cannot prove completion or grant access.
+
+### Migration from TI-01
+
+All 36 original IDs survive. The profile schema and rules both advance to
+2.0.0. `complete` now returns a categorical string. Compare it explicitly
+with `complete`. Never coerce it to Boolean. Method completion requires the
+shared result and route evidence. `eligible` evaluates the stated conditions
+for that method. Resolve the role and authority in context. For discovery,
+use `find` on names and `discover` for inventory descriptions. Use `select`
+for exact task outcome and object pairs. Alternatives and parts are IDs.
+
+Broad aliases such as review, verify value, submit invoice and run tests
+could imply the wrong result. Use Check entered data for comparison, Initiate
+invoice approval for routing and Verify a test set for demonstrated passage.
+Use the method Correct the entry or Report to supervisor for a specific
+disposition. The alias correct value resolves to the correction method.
+[Historical files](history/ti-v1) preserve the prior lookup table and cases.
+The [baseline investigation](research/ti02/baseline.json) and original
+[study](research/discovery.md) remain available. Replay the earlier kit from
+04897e085869c53657c014a8156c9fa1264fcf34. See [all alias changes](docs/migration.md). Publication is reserved.
 
 ## Record maintenance
 
@@ -39,12 +64,12 @@ predicates. Each binding names a claim ID and decimal revision separated by
 @. Materialize names, facts and relations with `python -m tools.production`
 after freezing the input commit and checking the selection. For a new reviewed
 selection use `--write` to regenerate the projection and output mapping.
-Allocate a random lowercase UUID in 32 hex digits. Use the first two digits as the
+Allocate a unique lowercase UUID in 32 hex digits. Use the first two digits as the
 permanent shard and the full ID as the JSON filename. Add the complete profile,
 including role, outcome, object, proof requirements and exception handling.
 Use local IDs for requires and alternative links. Search and incoming links
 can be derived from owning records. Rebuild and run the documented tests.
-A rename retains its ID and old name as an alias. Retire without deletion.
+A rename retains its ID. Keep only accurate aliases. Retire without deletion.
 Use replacedBy, splitInto or mergedInto links for successors. Preserve old editions.
 
 Canonical admission additionally requires independent approval and exact selected
@@ -72,7 +97,7 @@ These are illustrative modeling examples, not qualified research findings:
 
 ## Scope and ownership boundaries
 
-Own the business meaning of an invoice or reservation. Format owns encoding. Workflow owns order. Observations supply measured burden. Keep specific customer records private. References to entities governed elsewhere should identify the owner and immutable release or revision; they do not transfer authority. Distinguish an external source citation from a cross-index data dependency.
+Describe the objective and scoped business object of an invoice or reservation. Format owns encoding. Workflow owns order. Observations supply measured burden. Keep specific customer records private. References to entities governed elsewhere should identify the owner and immutable release or revision; they do not transfer authority. Distinguish an external source citation from a cross-index data dependency.
 
 ## Dependencies
 
@@ -99,8 +124,8 @@ Published procedures, occupational task inventories, documented practices and ap
 
 ## Evidence and methodology
 
-Follow [governance](docs/governance.md), the [research plan](research/plan.md)
-and the [frozen discovery boundaries](research/discovery.md). Registry candidates
+Follow [governance](docs/governance.md), the [research plan](research/ti02/brief.md)
+and the [frozen discovery boundaries](research/ti02/design.md). Registry candidates
 remain separate from approved identities. Check dispositions and evidence
 validity before using an exact revision. Consult the [index policy](https://github.com/software-commons/.github/blob/2db0a594e7dbc50c62659c9e306e9c2e3c48a0da/docs/INDEX_POLICY.md)
 and the pins in AGENTS.md.

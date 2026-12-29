@@ -1,25 +1,11 @@
-# Task Index 1.0.0 candidate
+# Task Index 1.0.1 candidate
 
-This first edition represents nine documented task outcomes, 17 methods and ten
-subgoals. The scope and cutoff are in research/discovery.md. It has no upstream
-data dependencies. The reporting unit is one scoped task instance. It neither
-grants approval nor predicts frequency or comparative cost. No published
-release or installed trust decision is implied.
-
-## Read offline
-
-The product is knowledge/knowledge.json. Use UTF-8 JSON to inspect its records,
-typed facts, links and operations or open the product with Commons Engine 1.1.1
-at a86b40ced8a6c064b47033a14bcfcbd16f16a35f. Supply the knowledge directory
-to examples/client.py. The example uses no publisher library. The consumer
-compares receipt matching to manual approval and testing to building.
-
-A method carries its parent profile for comparison. Only the task ID can
-receive a positive completion decision. Use inspect for exceptions, compare
-for shared and distinct fields and components for a prerequisite set. Do not
-interpret returned ID order as a sequence. The review alias is ambiguous.
-Select the object and intended result, then resolve a unique ID.
-See research/operations.md for the exact input policy and residual uncertainty.
+See research/ti02/results.md for coverage, research/ti02/operations.md for
+proof semantics and README.md for migration. The active document is
+knowledge/knowledge.json. Use Commons Engine 1.1.1 at
+a86b40ced8a6c064b47033a14bcfcbd16f16a35f. No approval receipt is supplied.
+The release kit is a read-only snapshot. Build from the Git repository
+with full history to include predecessor controls and reviews.
 
 ## Reproduce
 
@@ -32,7 +18,7 @@ wheel 0.45.1. The executable reader is installed separately.
 ```sh
 python -m pip install --no-index --find-links ../wheels -r ../policy/tools/sces/requirements.txt setuptools==80.9.0 wheel==0.45.1
 python -m pip install --no-index --no-deps --no-build-isolation ../reader
-python ../policy/tools/sces/validate.py --repo . --repository software-commons/task-index --base 231b0139c35bc751bac2b2c0d7b71493d2c99800
+python ../policy/tools/sces/validate.py --repo . --repository software-commons/task-index --base 04897e085869c53657c014a8156c9fa1264fcf34
 python tools/check.py
 python -m tools.production product.zip
 python -m unittest discover -s tests -v

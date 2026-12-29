@@ -87,9 +87,13 @@ class TaskTests(unittest.TestCase):
         for case, unit in [(("invoice reconciled", "invoice", "Approve invoice"), "one invoice"),
                            (("checks passed", "revision", "Build revision"), "one revision")]:
             view = scenario(self.engine, *case)
-            self.assertEqual(view["workload_and_observation"], unit)
-            self.assertEqual(len(view["workflow"]), 2)
-            self.assertFalse(view["atlas"]["equal"])
+            self.assertEqual(view["task"]["unit"], unit)
+            self.assertEqual(len(view["alternatives"]), 2)
+            self.assertEqual(view["task"]["id"], view["comparison"]["left"])
+            self.assertEqual(len({item["id"] for item in view["alternatives"]}), 2)
+            self.assertNotIn("workflow", view)
+            self.assertEqual(view["identity"]["sha256"], self.engine.identity["sha256"])
+            self.assertFalse(view["comparison"]["criteria"]["equal"])
 
     def test_corrupt_kit(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -157,5 +161,5 @@ class TaskTests(unittest.TestCase):
             engine = Engine.open(kit)
             self.assertTrue(engine.run("complete", id=key, proved=["archived"], failed=[])["value"])
             self.assertIsNone(engine.run("complete", id=key, proved=["built"], failed=[])["value"])
-            self.assertEqual(scenario(engine, "revision archived", "revision", "Build revision")["task"],
+            self.assertEqual(scenario(engine, "revision archived", "revision", "Build revision")["task"]["label"],
                              "Archive revision")

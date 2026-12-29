@@ -15,7 +15,7 @@ def build():
     frozen(document["source"])
     included = ["LICENSE", "LICENSE-DATA", "NOTICE", "README.md", "AGENTS.md",
                 "examples/client.py", "docs/release.md", "docs/governance.md",
-                "knowledge", "schemas/domain", "registry", "research", "sces", "tools"]
+                "knowledge", "history", "docs/migration.md", "schemas/domain", "registry", "research", "sces", "tools"]
     paths = subprocess.check_output(["git", "ls-files", "-z", "--", *included], cwd=ROOT)
     files = {}
     for name in paths.decode().strip("\0").split("\0"):

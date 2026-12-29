@@ -23,17 +23,31 @@ if any(not v["targeted_review"] for k, v in adoption["predicates"].items() if k 
 
 pins = {
     "sces/releases/ti-v1/qualification.json": "bcbb0189de84cd60e00eae63ed542348eca0dc758efcf807191aa71329b6c699",
-    "knowledge/knowledge.json": "19606f9db79ef581ee0d630502c7f54a6768efba8956a128187b6be997d4c7c6",
-    "knowledge/mapping.json": "e695edc51627198ba3542facdb6d9a477cae7cc0059175c23d6b6d0101ebd081",
-    "knowledge/cases.json": "9516683d6bbc360d488ec2275f728ac994a8b2d91b12f1b8df48b60aed66d1e8",
+    "history/ti-v1/knowledge/knowledge.json": "19606f9db79ef581ee0d630502c7f54a6768efba8956a128187b6be997d4c7c6",
+    "history/ti-v1/knowledge/mapping.json": "e695edc51627198ba3542facdb6d9a477cae7cc0059175c23d6b6d0101ebd081",
+    "history/ti-v1/knowledge/cases.json": "9516683d6bbc360d488ec2275f728ac994a8b2d91b12f1b8df48b60aed66d1e8",
     "sces/releases/ti-v1/claims.json": "188214cf1161630b0ab22eb214766729e0a3027297d1451ab512ebd0320aaecc",
 }
+pins.update({
+    "sces/publication.json": "3d871f30164c0d6666312b1231835f0c0e34a63780188c873312375291b5f189",
+    "knowledge/knowledge.json": "b9e65b90efa956be0a36b808b4ab4226876d5283e466e00fd92003b0bb763916",
+    "knowledge/mapping.json": "15b5cda1da3c202fb8e5061dfca34c20b9bd21a3f3772646c629e9f927c8a89c",
+    "knowledge/cases.json": "15eda206a93678f5370316409da54a468b770691e3879f103f12703690464fb8",
+    "NOTICE": "d3e2906a1ce60e16d61836367330dd1b0cf7a3f7ec9729a13e04ee276c9a51f6",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "LICENSE-DATA": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "registry/coverage/current.json": "77471f771e7e2b5dca0ba173f653fe84ec71634199508ed1f6ec27bce558ef09",
+    "sces/releases/ti-02/qualification.json": "9bb3733527d864a420a370fbc1278b636e3a80f9aa9967cad033fc666d2adbde",
+    "sces/releases/ti-02/claims.json": "9b90b15f59d0eb4f574c482576226450598a251b272112cbfaf475ab04fcbcbd"
+})
 for path, expected in pins.items():
     if sha256(Path(path).read_bytes()).hexdigest() != expected:
         raise SystemExit(f"Candidate digest mismatch at {path}")
 knowledge = Path(".github/workflows/knowledge-ci.yml").read_text(encoding="utf8")
-if knowledge.count(standard) != 2 or pins["sces/releases/ti-v1/qualification.json"] not in knowledge:
+if knowledge.count(standard) != 2 or pins["sces/releases/ti-02/qualification.json"] not in knowledge:
     raise SystemExit("Interpretation caller drift")
 if Path("sces/advisories/ti-v1.json").exists():
     raise SystemExit("TI-01 withdrawn")
+if Path("sces/advisories/ti-02.json").exists():
+    raise SystemExit("TI-02 withdrawn")
 print("Candidate bytes verified. No publication authority.")

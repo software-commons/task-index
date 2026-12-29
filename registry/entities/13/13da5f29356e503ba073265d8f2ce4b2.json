@@ -1,0 +1,1 @@
+{"alternative":[],"bindings":["path-restore-exception@1","path-restore-information@1","path-restore-intent@1","path-restore-method@1","path-restore-responsibility@1","path-restore-success@1"],"id":"13da5f29356e503ba073265d8f2ce4b2","kind":"method","lineage":{},"part":"Restore working file from index","requires":[],"state":"active"}

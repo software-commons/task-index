@@ -11,7 +11,8 @@
       "enum": [
         "task",
         "subgoal",
-        "method"
+        "method",
+        "intent"
       ]
     },
     "state": {
