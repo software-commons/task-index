@@ -1,16 +1,44 @@
 # Task Index
 
-Task Index is intended to identify the human outcome that must be achieved, independently of the current tool. It will make this knowledge independently usable by software researchers and practitioners, with the distinctions needed to interpret and compare it.
+Task Index describes what a person needs to achieve and which facts establish
+completion. The same outcome can have different methods. Starting a request,
+matching an invoice and recording approval require different evidence.
 
-## Development status
+## Version 1.0.0 release candidate
 
-This development branch provides [synthetic offline exercises](docs/fixtures.md).
-Protected adoption, [research](research/plan.md), independent qualification,
-licensing and publication remain pending. See [governance](docs/governance.md).
+The [offline knowledge document](knowledge/knowledge.json) covers nine tasks,
+17 methods and ten reusable subgoal identities across transaction processing,
+information handling and software work. Inspect the [coverage register](registry/coverage/current.json),
+[scope decisions](research/reconciliation.md), [operation contracts](research/operations.md)
+and [release instructions](docs/release.md). These are scoped interpretations
+of public procedures. No publication, trust receipt or external certification
+is implied. [Synthetic examples](docs/fixtures.md) are separate.
+
+With the pinned Commons Engine installed, run the read-only client and compare
+the two invoice methods, then inspect the decision that requires authority.
+
+```sh
+python examples/client.py knowledge
+python -m commons_engine knowledge compare --input '{"left":"Manual receipt selection","right":"Assisted receipt suggestion and confirmation"}'
+python -m commons_engine knowledge complete --input '{"id":"approve invoice","proved":["invoice identified","option enabled","manually approved status"],"failed":[]}'
+python ../standard/tools/qualification/knowledge.py knowledge/knowledge.json knowledge/cases.json --index . --report-sha256 bcbb0189de84cd60e00eae63ed542348eca0dc758efcf807191aa71329b6c699
+```
+
+The last completion query is unresolved because authority proof is missing.
+For a reconciliation use receipt available, within applicable tolerance and
+match executed as the three positive tokens. A discrepancy explicitly failing
+the tolerance blocks success. After correction supply fresh proof of all
+three. A missing receipt leaves completion unresolved. These are caller
+assertions within one submission. The client never performs business actions.
 
 ## Record maintenance
 
-Development inputs live in tests/fixtures/entities and follow schemas/domain/entity.json.
+Production identities follow schemas/domain/identity.json. Original factual
+profiles live in selected SCES claims as JSON-encoded values grouped by six
+predicates. Each binding names a claim ID and decimal revision separated by
+@. Materialize names, facts and relations with `python -m tools.production`
+after freezing the input commit and checking the selection. For a new reviewed
+selection use `--write` to regenerate the projection and output mapping.
 Allocate a random lowercase UUID in 32 hex digits. Use the first two digits as the
 permanent shard and the full ID as the JSON filename. Add the complete profile,
 including role, outcome, object, proof requirements and exception handling.
@@ -25,7 +53,7 @@ dispositions, registry/entities for qualified identities, registry/coverage/curr
 and registry/coverage/snapshots for dated assessments. Keep immutable evidence in
 sces/records and permitted source bytes in sces/artifacts. Reserve sces/publication.json
 and sces/releases for frozen selections and reports. No upstream data or executable
-plugin is required. No repository or upstream data license is assumed.
+plugin is required. Original software uses [Apache-2.0](LICENSE). Original data, rules, schemas and documentation use [CC BY 4.0](LICENSE-DATA). See [NOTICE](NOTICE) for attribution and third-party exclusions.
 
 ## Purpose
 
@@ -71,9 +99,11 @@ Published procedures, occupational task inventories, documented practices and ap
 
 ## Evidence and methodology
 
-Future work should identify authoritative primary sources for each kind of claim, inspect exact editions and relevant passages, and record provenance, scope, conditions and reuse restrictions. Claims need stable identities and revisions, explicit evidence and independent verification; preserve conflicting evidence and distinguish unknown, untested and inapplicable from negative results. Explain discovery methods, coverage, exclusions and remaining gaps without implying completeness. Publish reproducible versioned outputs with immutable references and qualification evidence only when applicable gates have been satisfied.
-
-The [index policy](https://github.com/software-commons/.github/blob/main/docs/INDEX_POLICY.md), [index repository standard](https://github.com/software-commons/.github/blob/main/docs/standards/INDEX_REPOSITORY_STANDARD.md), and [evidence standard](https://github.com/software-commons/.github/blob/main/docs/standards/EVIDENCE_STANDARD.md) govern future work. SCES adoption is required before substantive research. This charter does not claim those controls have already been implemented or passed.
+Follow [governance](docs/governance.md), the [research plan](research/plan.md)
+and the [frozen discovery boundaries](research/discovery.md). Registry candidates
+remain separate from approved identities. Check dispositions and evidence
+validity before using an exact revision. Consult the [index policy](https://github.com/software-commons/.github/blob/2db0a594e7dbc50c62659c9e306e9c2e3c48a0da/docs/INDEX_POLICY.md)
+and the pins in AGENTS.md.
 
 ## Relationship to Software Atlas
 
