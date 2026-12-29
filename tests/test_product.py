@@ -223,3 +223,66 @@ class ReleaseTests(unittest.TestCase):
         check_mapping(previous, read("history/ti-v1/knowledge/mapping.json"),
                       expected_sha256=operation["mapping_sha256"],
                       selected={(c["id"], c["revision"]) for c in report["claims"]})
+
+    def test_current_decisions(self):
+        from datetime import datetime, timezone
+        from commons_engine import package_bytes
+        from tools.kit import build
+
+        folder = ROOT / "reviews/ti-02"
+        pins = {
+            "science-decision.json": "d28f56dea164f23594bc82810b1bb191120aa6fb6b5501e1a537448605b44886",
+            "operation-review/operation-decision.json": "a1c9be95495af73686ebb014c1b655f66c3eeb5bd2719c852de214d3542dbe00",
+            "technical-decision.json": "743b54566a98b9e5efbd4e466062e3fd2604face23bf8b240b424250531f4658",
+        }
+        decisions = []
+        for name, pin in pins.items():
+            raw = (folder / name).read_bytes()
+            self.assertEqual(digest(raw), pin)
+            item = json.loads(raw)
+            self.assertLess(datetime.now(timezone.utc), datetime.fromisoformat(item["expires"]))
+            decisions.append(item)
+        self.assertEqual(len({x["execution"].split("/")[0] for x in decisions}), 3)
+        science, operation, technical = decisions
+        self.assertEqual(science["decision"], "accepted")
+        self.assertEqual(operation["decision"], "approve")
+        self.assertEqual(technical["decision"], "PASS for technical candidate only")
+        self.assertEqual(science["source_commit"], self.doc["source"])
+        self.assertEqual(operation["source_commit"], self.doc["source"])
+        self.assertEqual(technical["head"], "397bc1470cd21f523e2985133f5f6dad5e8a994d")
+        releases = ROOT / "sces/releases/ti-02"
+        for name, expected in science["sha256"].items():
+            if name.startswith("index/"):
+                path = ROOT / name[6:]
+            elif name in ("refine/qualification.json", "refine/claims.json"):
+                path = releases / name[7:]
+            elif name.startswith("refine/"):
+                path = folder / name[7:]
+            else:
+                continue  # External standards are pinned by their own protected workflows.
+            self.assertEqual(digest(path.read_bytes()), expected, name)
+        product = digest(package_bytes(self.doc))
+        for name, expected in operation["artifacts"].items():
+            if name.startswith("../../index/"):
+                path = ROOT / name[12:]
+            elif name in ("../qualification.json", "../claims.json"):
+                path = releases / name[3:]
+            elif name == "../product.zip":
+                self.assertEqual(expected, product)
+                continue
+            elif "/" not in name:
+                path = folder / "operation-review" / name
+            else:
+                continue  # External engine and policy.
+            self.assertEqual(digest(path.read_bytes()), expected, name)
+        ops = self.doc["rules"]["operations"]
+        self.assertEqual(set(operation["operations"]), set(ops))
+        for name, verdict in operation["operations"].items():
+            self.assertEqual(verdict["decision"], "approve")
+            self.assertEqual(verdict["sha256"], digest(encode(ops[name])))
+        self.assertEqual(technical["sha256"]["product.zip"], product)
+        self.assertEqual(technical["sha256"]["offline.zip"], digest(build()))
+        report = read("sces/publication.json")
+        check_mapping(self.doc, read("knowledge/mapping.json"),
+                      expected_sha256=operation["artifacts"]["../../index/knowledge/mapping.json"],
+                      selected={(c["id"], c["revision"]) for c in report["claims"]})

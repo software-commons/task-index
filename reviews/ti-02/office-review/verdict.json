@@ -1,0 +1,2456 @@
+{
+  "execution": "01a2c088-cf6d-7342-a6db-a5971d19ec63/c5c93f1a-10c1-43b9-8ea4-4bab601933bd",
+  "model": "GPT-6",
+  "started": "2026-12-29T06:42:32Z",
+  "completed": "2026-12-29T06:46:10Z",
+  "claims": [
+    {
+      "id": "path-sort-intent",
+      "claim_sha256": "ed9ccde66a0c30c46de8f517d4939eaf11da37200cbbcbf24afd5ed7c278366a",
+      "conclusion": "supported",
+      "reasoning": "One region is ordered by a column.",
+      "limitations": [
+        "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a header and a second sort key with whole-sheet sorting.",
+        "results": "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-sort-intent-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Sort data in alphabetical or numerical order and Sort an entire sheet in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. One region is ordered by a column."
+        }
+      ]
+    },
+    {
+      "id": "path-sort-method",
+      "claim_sha256": "905337662bedf5e96fa06a1d12d9d32d8d6fd3810e316368b9ac0ed12afa2f1c",
+      "conclusion": "supported",
+      "reasoning": "Range selection and whole-sheet commands differ in extent and are user-directed.",
+      "limitations": [
+        "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a header and a second sort key with whole-sheet sorting.",
+        "results": "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-sort-method-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Sort data in alphabetical or numerical order and Sort an entire sheet in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. Range selection and whole-sheet commands differ in extent and are user-directed."
+        }
+      ]
+    },
+    {
+      "id": "path-sort-information",
+      "claim_sha256": "f3f17a94b5e9aa56be1e8b72a451660cfc2789b0d7c4aa893ca2a0b53253a327",
+      "conclusion": "supported",
+      "reasoning": "A highlighted range uses a key and direction with another key optional. Whole-sheet sorting starts from the column letter.",
+      "limitations": [
+        "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a header and a second sort key with whole-sheet sorting.",
+        "results": "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-sort-information-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Sort data in alphabetical or numerical order and Sort an entire sheet in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. A highlighted range uses a key and direction with another key optional. Whole-sheet sorting starts from the column letter."
+        }
+      ]
+    },
+    {
+      "id": "path-sort-responsibility",
+      "claim_sha256": "651911ec0a17e2b4c00142161acc727ca30a14387d6052cbd709fc1ca3763d90",
+      "conclusion": "supported",
+      "reasoning": "The user checks header treatment when relevant or accesses the sheet column.",
+      "limitations": [
+        "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a header and a second sort key with whole-sheet sorting.",
+        "results": "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-sort-responsibility-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Sort data in alphabetical or numerical order and Sort an entire sheet in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. The user checks header treatment when relevant or accesses the sheet column."
+        }
+      ]
+    },
+    {
+      "id": "path-sort-success",
+      "claim_sha256": "f9ad818ea6de48d327db2e311354234c7ec08e6eff9974056a52a59e635a9805",
+      "conclusion": "supported",
+      "reasoning": "Order must hold across the requested region after applying the chosen sort.",
+      "limitations": [
+        "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a header and a second sort key with whole-sheet sorting.",
+        "results": "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-sort-success-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Sort data in alphabetical or numerical order and Sort an entire sheet in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. Order must hold across the requested region after applying the chosen sort."
+        }
+      ]
+    },
+    {
+      "id": "path-sort-exception",
+      "claim_sha256": "5ed323173504775e8e366807c673840ca7997a2fcec360f29f0282caa2d6432e",
+      "conclusion": "supported",
+      "reasoning": "The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure.",
+      "limitations": [
+        "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a header and a second sort key with whole-sheet sorting.",
+        "results": "Range-specific options do not transfer. Color sorting and changes to formulas lie outside the claim.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-sort-exception-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Sort data in alphabetical or numerical order and Sort an entire sheet in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure."
+        }
+      ]
+    },
+    {
+      "id": "path-filter-intent",
+      "claim_sha256": "9654b1e9d604e84516db75749b01d1cff4f980139766b440f308759014896a79",
+      "conclusion": "supported",
+      "reasoning": "The displayed subset is the target for one range.",
+      "limitations": [
+        "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare unavailable creation, viewer-only temporary views and ordinary filters.",
+        "results": "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-filter-intent-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create a filter, troubleshooting and filter by condition or values in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. The displayed subset is the target for one range."
+        }
+      ]
+    },
+    {
+      "id": "path-filter-method",
+      "claim_sha256": "31657e06e3baeea69ad3c954edec03260d045cc1b9febf746f0e22788eae2838",
+      "conclusion": "supported",
+      "reasoning": "Rule evaluation assists the user, while boxes select values directly.",
+      "limitations": [
+        "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare unavailable creation, viewer-only temporary views and ordinary filters.",
+        "results": "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-filter-method-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create a filter, troubleshooting and filter by condition or values in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. Rule evaluation assists the user, while boxes select values directly."
+        }
+      ]
+    },
+    {
+      "id": "path-filter-information",
+      "claim_sha256": "0079815f167dae336dff86be52e2a8c2b0be347654176737c2e33c38af603e37",
+      "conclusion": "supported",
+      "reasoning": "A condition may be custom. Value selection instead identifies the values to keep.",
+      "limitations": [
+        "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare unavailable creation, viewer-only temporary views and ordinary filters.",
+        "results": "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-filter-information-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create a filter, troubleshooting and filter by condition or values in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. A condition may be custom. Value selection instead identifies the values to keep."
+        }
+      ]
+    },
+    {
+      "id": "path-filter-responsibility",
+      "claim_sha256": "acf4e1ec30fb62f69324d1a6708d73a1a617072d393582134dc6237ad5bedd31",
+      "conclusion": "supported",
+      "reasoning": "The user needs an available filter and the criterion for the chosen branch.",
+      "limitations": [
+        "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare unavailable creation, viewer-only temporary views and ordinary filters.",
+        "results": "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-filter-responsibility-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create a filter, troubleshooting and filter by condition or values in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. The user needs an available filter and the criterion for the chosen branch."
+        }
+      ]
+    },
+    {
+      "id": "path-filter-success",
+      "claim_sha256": "9ccf557dcd973915514e2af68c4eec89b5d5329b8f5703401e2ba89cbbb2c371",
+      "conclusion": "supported",
+      "reasoning": "Displayed versus hidden rows plus the applied criterion distinguish completion from opening controls.",
+      "limitations": [
+        "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare unavailable creation, viewer-only temporary views and ordinary filters.",
+        "results": "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-filter-success-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create a filter, troubleshooting and filter by condition or values in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. Displayed versus hidden rows plus the applied criterion distinguish completion from opening controls."
+        }
+      ]
+    },
+    {
+      "id": "path-filter-exception",
+      "claim_sha256": "8673b1aadb63bbe90ec7f76f9d47efed063d3f721a18b5aecbecc24ad6f2a6ce",
+      "conclusion": "supported",
+      "reasoning": "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+      "limitations": [
+        "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare unavailable creation, viewer-only temporary views and ordinary filters.",
+        "results": "Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-filter-exception-sheet",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create a filter, troubleshooting and filter by condition or values in Google-sheet-desktop-20261229 matches the original article text despite dynamic page bytes. Access and rules are troubleshooting checks only. Ordinary filters may affect others. No private saved view is promised."
+        }
+      ]
+    },
+    {
+      "id": "path-audit-intent",
+      "claim_sha256": "45ff93095993e50bad98416b9a6f3ffb75876b250888a599a954621e2ebb3093",
+      "conclusion": "supported",
+      "reasoning": "The goal is inspection of access to one file.",
+      "limitations": [
+        "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare finding access with removing it or lowering inherited permissions.",
+        "results": "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-audit-intent-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Find who has access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. The goal is inspection of access to one file."
+        }
+      ]
+    },
+    {
+      "id": "path-audit-method",
+      "claim_sha256": "48175de1406c8ccc1391614f69594691e494a850620b436de95dda8daca14f7a",
+      "conclusion": "supported",
+      "reasoning": "The user follows file details into access management.",
+      "limitations": [
+        "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare finding access with removing it or lowering inherited permissions.",
+        "results": "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-audit-method-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Find who has access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. The user follows file details into access management."
+        }
+      ]
+    },
+    {
+      "id": "path-audit-information",
+      "claim_sha256": "d87d0e5552fc049ddc8b2f2d8842e51c6b1a01f2e79131ad8fc56a76388f13cb",
+      "conclusion": "supported",
+      "reasoning": "The file identifies the subject of the lookup.",
+      "limitations": [
+        "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare finding access with removing it or lowering inherited permissions.",
+        "results": "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-audit-information-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Find who has access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. The file identifies the subject of the lookup."
+        }
+      ]
+    },
+    {
+      "id": "path-audit-responsibility",
+      "claim_sha256": "b4223aef96d435bf401e95d883f4143c0e63e4faf9b42860ef97a6cf4ef083a9",
+      "conclusion": "supported",
+      "reasoning": "File details must be reachable for the inquiring user.",
+      "limitations": [
+        "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare finding access with removing it or lowering inherited permissions.",
+        "results": "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-audit-responsibility-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Find who has access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. File details must be reachable for the inquiring user."
+        }
+      ]
+    },
+    {
+      "id": "path-audit-success",
+      "claim_sha256": "7a8b327ce43ac2daf2a237e73d7647c2829e2c22681281f30fa68e5c554d9f69",
+      "conclusion": "supported",
+      "reasoning": "Actual inspection of the access list is the action to verify.",
+      "limitations": [
+        "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare finding access with removing it or lowering inherited permissions.",
+        "results": "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-audit-success-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Find who has access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. Actual inspection of the access list is the action to verify."
+        }
+      ]
+    },
+    {
+      "id": "path-audit-exception",
+      "claim_sha256": "d33df4745daa40d744a76a3bfba9cb83250621bc21aa410186c1f5bd20d59d12",
+      "conclusion": "supported",
+      "reasoning": "The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure.",
+      "limitations": [
+        "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare finding access with removing it or lowering inherited permissions.",
+        "results": "Inspection changes no permissions by definition and cannot establish effective rights beyond the displayed list.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-audit-exception-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Find who has access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure."
+        }
+      ]
+    },
+    {
+      "id": "path-grant-intent",
+      "claim_sha256": "015ef5eb1c02204bfa1d983904cdb9d54d6e1f92a34b85c4332c4ed9ed4c4dfa",
+      "conclusion": "supported",
+      "reasoning": "One file and one audience delimit a sharing configuration.",
+      "limitations": [
+        "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test inherited edit rights, restricted external links and use of personal accounts for organization links.",
+        "results": "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-grant-intent-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Permissions and inheritance, Share with specific people or groups and Allow general access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. One file and one audience delimit a sharing configuration."
+        }
+      ]
+    },
+    {
+      "id": "path-grant-method",
+      "claim_sha256": "33a66b47ceef07e82546833cbf35a824ffd413a76a6a778d7820321e2169a303",
+      "conclusion": "supported",
+      "reasoning": "Named selection is direct. General links let eligible recipients open the file themselves.",
+      "limitations": [
+        "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test inherited edit rights, restricted external links and use of personal accounts for organization links.",
+        "results": "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-grant-method-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Permissions and inheritance, Share with specific people or groups and Allow general access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. Named selection is direct. General links let eligible recipients open the file themselves."
+        }
+      ]
+    },
+    {
+      "id": "path-grant-information",
+      "claim_sha256": "2f345e19d3bb886eb895fd55a2cbfafa78ce48e6817a895c5bbeeee232504a1d",
+      "conclusion": "supported",
+      "reasoning": "Direct sharing needs an address or group and role with notice optional. Link paths set audience and role.",
+      "limitations": [
+        "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test inherited edit rights, restricted external links and use of personal accounts for organization links.",
+        "results": "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-grant-information-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Permissions and inheritance, Share with specific people or groups and Allow general access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. Direct sharing needs an address or group and role with notice optional. Link paths set audience and role."
+        }
+      ]
+    },
+    {
+      "id": "path-grant-responsibility",
+      "claim_sha256": "990b7b4663750a12e319095c4427e71e8e6060c70d2395968bacd86300f1caab",
+      "conclusion": "supported",
+      "reasoning": "The sharer must have permission. Organization scope requires a work or school account and allowed levels.",
+      "limitations": [
+        "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test inherited edit rights, restricted external links and use of personal accounts for organization links.",
+        "results": "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-grant-responsibility-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Permissions and inheritance, Share with specific people or groups and Allow general access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. The sharer must have permission. Organization scope requires a work or school account and allowed levels."
+        }
+      ]
+    },
+    {
+      "id": "path-grant-success",
+      "claim_sha256": "f73ac3b21891295b5261c8c8b6460f8cff2bebd51a3533dfb0fa5e6fe2fa5ee4",
+      "conclusion": "supported",
+      "reasoning": "Check audience and role plus direct application or enabled and copied link.",
+      "limitations": [
+        "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test inherited edit rights, restricted external links and use of personal accounts for organization links.",
+        "results": "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-grant-success-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Permissions and inheritance, Share with specific people or groups and Allow general access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. Check audience and role plus direct application or enabled and copied link."
+        }
+      ]
+    },
+    {
+      "id": "path-grant-exception",
+      "claim_sha256": "49fb2cb3ec1d499f8b8458498e6041e6cc1715abb0b6b0a010b22bdd1c061cfb",
+      "conclusion": "supported",
+      "reasoning": "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+      "limitations": [
+        "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test inherited edit rights, restricted external links and use of personal accounts for organization links.",
+        "results": "Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-grant-exception-drive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Permissions and inheritance, Share with specific people or groups and Allow general access in Google-drive-desktop-20261229 matches the original article text despite dynamic page bytes. Inheritance can defeat a lower role. Administrator limits matter. Public links can expose the file without sign-in and organization links can broaden internal access. Copying proves no delivery."
+        }
+      ]
+    },
+    {
+      "id": "path-contact-intent",
+      "claim_sha256": "09d436298754270bf9c306c4daad76af45eb79c512e31c75a048574ec2dc95ae",
+      "conclusion": "supported",
+      "reasoning": "The goal is opening one guest communication interface.",
+      "limitations": [
+        "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare personal-account chat, over 200 guests and an unsent composition.",
+        "results": "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-contact-intent-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Email or chat with invited guests in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. The goal is opening one guest communication interface."
+        }
+      ]
+    },
+    {
+      "id": "path-contact-method",
+      "claim_sha256": "58dfafd409a97b32e61ce6f899a341b0b13482c4387dd63c8ca4f1c059db0774",
+      "conclusion": "supported",
+      "reasoning": "Calendar opens or reuses chat, whereas the user chooses recipients and composes mail.",
+      "limitations": [
+        "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare personal-account chat, over 200 guests and an unsent composition.",
+        "results": "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-contact-method-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Email or chat with invited guests in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. Calendar opens or reuses chat, whereas the user chooses recipients and composes mail."
+        }
+      ]
+    },
+    {
+      "id": "path-contact-information",
+      "claim_sha256": "e4eca951e08e0eafa40b3a63750abe648ae7f5bf3d26ac904cf4ea08a3cef7f9",
+      "conclusion": "supported",
+      "reasoning": "Event guests identify the chat. Email offers recipient filtering, a self copy and substitution of an available delegate.",
+      "limitations": [
+        "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare personal-account chat, over 200 guests and an unsent composition.",
+        "results": "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-contact-information-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Email or chat with invited guests in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. Event guests identify the chat. Email offers recipient filtering, a self copy and substitution of an available delegate."
+        }
+      ]
+    },
+    {
+      "id": "path-contact-responsibility",
+      "claim_sha256": "7063ec87307caa71f160af542c193329e38c86e57604d1b1b2d38a180d198c38",
+      "conclusion": "supported",
+      "reasoning": "Chat depends on account type, administrator enablement and guest access. The other branch uses Gmail.",
+      "limitations": [
+        "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare personal-account chat, over 200 guests and an unsent composition.",
+        "results": "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-contact-responsibility-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Email or chat with invited guests in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. Chat depends on account type, administrator enablement and guest access. The other branch uses Gmail."
+        }
+      ]
+    },
+    {
+      "id": "path-contact-success",
+      "claim_sha256": "db027acb9db57fd702dde970bf3a76d864a3e43150219c36f1a20c5b7780ad99",
+      "conclusion": "supported",
+      "reasoning": "Opening the appropriate interface satisfies this limited action.",
+      "limitations": [
+        "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare personal-account chat, over 200 guests and an unsent composition.",
+        "results": "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-contact-success-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Email or chat with invited guests in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. Opening the appropriate interface satisfies this limited action."
+        }
+      ]
+    },
+    {
+      "id": "path-contact-exception",
+      "claim_sha256": "6cca402063bf2bc853ed504f48863a03ad50020a18b71b3fc981050cba51a5ab",
+      "conclusion": "supported",
+      "reasoning": "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+      "limitations": [
+        "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare personal-account chat, over 200 guests and an unsent composition.",
+        "results": "Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-contact-exception-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Email or chat with invited guests in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. Personal accounts lack chat and external guests can be excluded from large chats. Opening proves neither sending nor receipt."
+        }
+      ]
+    },
+    {
+      "id": "path-invite-intent",
+      "claim_sha256": "0604689f2f694440a54344b6f61ca7ea55e051b2262b67b02ac76054cc17d704",
+      "conclusion": "supported",
+      "reasoning": "The specified event gains one guest.",
+      "limitations": [
+        "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Check Gmail-generated and holiday events, the direct guest cap and missed mail.",
+        "results": "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-invite-intent-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add guests, Save and Fix issues when a guest does not receive an invitation in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. The specified event gains one guest."
+        }
+      ]
+    },
+    {
+      "id": "path-invite-method",
+      "claim_sha256": "b5cd07b3686541ae1a8f24d856187cfe3576912be53e97d6bbd686c2b51c15db",
+      "conclusion": "supported",
+      "reasoning": "The organizer enters a guest and saves.",
+      "limitations": [
+        "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Check Gmail-generated and holiday events, the direct guest cap and missed mail.",
+        "results": "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-invite-method-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add guests, Save and Fix issues when a guest does not receive an invitation in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. The organizer enters a guest and saves."
+        }
+      ]
+    },
+    {
+      "id": "path-invite-information",
+      "claim_sha256": "230c0e58e13056aaad931d46ad406124134f8f1c466a5b3ab52de211f3ac6afc",
+      "conclusion": "supported",
+      "reasoning": "The event and identifiable guest suffice as listed inputs. Optional attendance is selectable.",
+      "limitations": [
+        "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Check Gmail-generated and holiday events, the direct guest cap and missed mail.",
+        "results": "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-invite-information-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add guests, Save and Fix issues when a guest does not receive an invitation in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. The event and identifiable guest suffice as listed inputs. Optional attendance is selectable."
+        }
+      ]
+    },
+    {
+      "id": "path-invite-responsibility",
+      "claim_sha256": "25f8ed9dc94e8ba8a3daa933763ad8c0150f7f2f8693e9b4f826e8a07512fa64",
+      "conclusion": "supported",
+      "reasoning": "The organizer needs an editable event and a resolvable guest for this route.",
+      "limitations": [
+        "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Check Gmail-generated and holiday events, the direct guest cap and missed mail.",
+        "results": "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-invite-responsibility-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add guests, Save and Fix issues when a guest does not receive an invitation in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. The organizer needs an editable event and a resolvable guest for this route."
+        }
+      ]
+    },
+    {
+      "id": "path-invite-success",
+      "claim_sha256": "02e055d635360da89449112b5a112662b1fceff80c9e34ca878bb681463cd3c8",
+      "conclusion": "supported",
+      "reasoning": "A saved guest entry is the observable change.",
+      "limitations": [
+        "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Check Gmail-generated and holiday events, the direct guest cap and missed mail.",
+        "results": "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-invite-success-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add guests, Save and Fix issues when a guest does not receive an invitation in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. A saved guest entry is the observable change."
+        }
+      ]
+    },
+    {
+      "id": "path-invite-exception",
+      "claim_sha256": "6f4bf621152a5a8db2210ceabb10e708512d1f83c455882026c95cc5be873dc9",
+      "conclusion": "supported",
+      "reasoning": "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+      "limitations": [
+        "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Check Gmail-generated and holiday events, the direct guest cap and missed mail.",
+        "results": "Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-invite-exception-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add guests, Save and Fix issues when a guest does not receive an invitation in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. Only invitation-eligible events within direct limits apply. Spam and notification checks address nonreceipt after saving. No delivery or RSVP follows necessarily."
+        }
+      ]
+    },
+    {
+      "id": "path-response-intent",
+      "claim_sha256": "10390072a685cd3b39465374c3d78b6b19d38362c4b76b445ab11edb819f1166",
+      "conclusion": "supported",
+      "reasoning": "The organizer reviews responses for one event.",
+      "limitations": [
+        "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare disabled notification mail and a guest who has yet to answer.",
+        "results": "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-response-intent-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Check who has responded to your event in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. The organizer reviews responses for one event."
+        }
+      ]
+    },
+    {
+      "id": "path-response-method",
+      "claim_sha256": "f9de07bc7673a83d92fbef3c616656e934c9c99755151e7bb01449fb55c14d56",
+      "conclusion": "supported",
+      "reasoning": "The human reads statuses under event guests.",
+      "limitations": [
+        "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare disabled notification mail and a guest who has yet to answer.",
+        "results": "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-response-method-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Check who has responded to your event in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. The human reads statuses under event guests."
+        }
+      ]
+    },
+    {
+      "id": "path-response-information",
+      "claim_sha256": "4c0813efe93bef843b1713d8bcba6162a46f5e8e8f43b05bcd1ee1eb3637bc48",
+      "conclusion": "supported",
+      "reasoning": "The selected event and its guest list identify what to review.",
+      "limitations": [
+        "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare disabled notification mail and a guest who has yet to answer.",
+        "results": "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-response-information-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Check who has responded to your event in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. The selected event and its guest list identify what to review."
+        }
+      ]
+    },
+    {
+      "id": "path-response-responsibility",
+      "claim_sha256": "228881f821a987896cbcbd73ad6328087bee8195ecdc38742ecd9974db4c7c20",
+      "conclusion": "supported",
+      "reasoning": "An organizer must reach the guest list.",
+      "limitations": [
+        "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare disabled notification mail and a guest who has yet to answer.",
+        "results": "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-response-responsibility-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Check who has responded to your event in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. An organizer must reach the guest list."
+        }
+      ]
+    },
+    {
+      "id": "path-response-success",
+      "claim_sha256": "e52ffa0275b5f9a855c22a69618934c3cbe33856db6f3b50659870452ebcc92d",
+      "conclusion": "supported",
+      "reasoning": "Reading the recorded statuses is the required action.",
+      "limitations": [
+        "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare disabled notification mail and a guest who has yet to answer.",
+        "results": "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-response-success-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Check who has responded to your event in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. Reading the recorded statuses is the required action."
+        }
+      ]
+    },
+    {
+      "id": "path-response-exception",
+      "claim_sha256": "491603c6557777880574127069084b10fc3e36ad1093994ad0fb3e9be56dca06",
+      "conclusion": "supported",
+      "reasoning": "The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure.",
+      "limitations": [
+        "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare disabled notification mail and a guest who has yet to answer.",
+        "results": "Guest list review is independent of notification mail and implies neither complete response nor attendance.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-response-exception-invite",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Check who has responded to your event in Google-invite-desktop-20261229 matches the original article text despite dynamic page bytes. The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure."
+        }
+      ]
+    },
+    {
+      "id": "path-draft-intent",
+      "claim_sha256": "f4a11c462d6fe849097c9b4113acba37b8598b55c2cd1a9495bc113d3cd6c69d",
+      "conclusion": "supported",
+      "reasoning": "A teacher preserves an editable class draft.",
+      "limitations": [
+        "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare posted edits and scheduled work also listed in Classwork.",
+        "results": "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-draft-intent-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Save an assignment as a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. A teacher preserves an editable class draft."
+        }
+      ]
+    },
+    {
+      "id": "path-draft-method",
+      "claim_sha256": "84db41729f5e28bac1dc284591d94f80707c85115a3dc52832ed107f16f1d26b",
+      "conclusion": "supported",
+      "reasoning": "The manual save choice is distinct from posting or scheduling.",
+      "limitations": [
+        "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare posted edits and scheduled work also listed in Classwork.",
+        "results": "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-draft-method-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Save an assignment as a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. The manual save choice is distinct from posting or scheduling."
+        }
+      ]
+    },
+    {
+      "id": "path-draft-information",
+      "claim_sha256": "da8e80f52941e024781c14b5e6c5b85e6e61d789d0ff08a4bf70bfe8c3224820",
+      "conclusion": "supported",
+      "reasoning": "The referenced creation steps supply class and title with instructions as applicable.",
+      "limitations": [
+        "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare posted edits and scheduled work also listed in Classwork.",
+        "results": "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-draft-information-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Save an assignment as a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. The referenced creation steps supply class and title with instructions as applicable."
+        }
+      ]
+    },
+    {
+      "id": "path-draft-responsibility",
+      "claim_sha256": "cb5c70dee212807147ae54c0277442384f515e82f2f22f521444595a250f2e55",
+      "conclusion": "supported",
+      "reasoning": "An accessible class and unposted assignment define the teacher route.",
+      "limitations": [
+        "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare posted edits and scheduled work also listed in Classwork.",
+        "results": "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-draft-responsibility-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Save an assignment as a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. An accessible class and unposted assignment define the teacher route."
+        }
+      ]
+    },
+    {
+      "id": "path-draft-success",
+      "claim_sha256": "f8466433ca1cbd98af0322e61a357c841fd5baf10cca030bcfcaff39bf7146a1",
+      "conclusion": "supported",
+      "reasoning": "Selecting draft save must yield a retrievable draft in Classwork.",
+      "limitations": [
+        "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare posted edits and scheduled work also listed in Classwork.",
+        "results": "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-draft-success-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Save an assignment as a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. Selecting draft save must yield a retrievable draft in Classwork."
+        }
+      ]
+    },
+    {
+      "id": "path-draft-exception",
+      "claim_sha256": "e154485513ffc259eb8d248bbf989cd78a43223fafa6df062f4f46e44f178061",
+      "conclusion": "supported",
+      "reasoning": "The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure.",
+      "limitations": [
+        "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare posted edits and scheduled work also listed in Classwork.",
+        "results": "Classwork presence alone is ambiguous. The item must be a draft. No claim about automatic saving of later edits.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-draft-exception-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Save an assignment as a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure."
+        }
+      ]
+    },
+    {
+      "id": "path-post-intent",
+      "claim_sha256": "94066de1ff9200b13d401104764fc50d94188f80046eeece3e7924f648b3fb4e",
+      "conclusion": "supported",
+      "reasoning": "The unit is a posted assignment in one class.",
+      "limitations": [
+        "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a saved schedule, PM default and a delayed post.",
+        "results": "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-post-intent-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create an assignment and Post, schedule or save a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. The unit is a posted assignment in one class."
+        }
+      ]
+    },
+    {
+      "id": "path-post-method",
+      "claim_sha256": "e9194e0b00e20d3a2b9779f1659207837a362e6f126b8c096c7cd29fc8b3db85",
+      "conclusion": "supported",
+      "reasoning": "A teacher can assign directly or configure automatic posting.",
+      "limitations": [
+        "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a saved schedule, PM default and a delayed post.",
+        "results": "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-post-method-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create an assignment and Post, schedule or save a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. A teacher can assign directly or configure automatic posting."
+        }
+      ]
+    },
+    {
+      "id": "path-post-information",
+      "claim_sha256": "4368f3874255e86bbf9d8eda322b591c0578892209c2010d09fa48e0ee46a1d8",
+      "conclusion": "supported",
+      "reasoning": "Creation uses class and title with instructions as applicable. Scheduling adds the publication date and time.",
+      "limitations": [
+        "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a saved schedule, PM default and a delayed post.",
+        "results": "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-post-information-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create an assignment and Post, schedule or save a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. Creation uses class and title with instructions as applicable. Scheduling adds the publication date and time."
+        }
+      ]
+    },
+    {
+      "id": "path-post-responsibility",
+      "claim_sha256": "059888a5c183f6c91232d3a25205f47c07cd3beee8d4f7a6fb9404b4d1c69e02",
+      "conclusion": "supported",
+      "reasoning": "The teacher sets up ready work. The scheduler executes the timed branch.",
+      "limitations": [
+        "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a saved schedule, PM default and a delayed post.",
+        "results": "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-post-responsibility-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create an assignment and Post, schedule or save a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. The teacher sets up ready work. The scheduler executes the timed branch."
+        }
+      ]
+    },
+    {
+      "id": "path-post-success",
+      "claim_sha256": "3136c9fdbf942ce068c1e932b278fbbf034bd0b7d2abbe0e7f27ae7cf674a206",
+      "conclusion": "supported",
+      "reasoning": "A schedule must execute and produce the post. The immediate branch also requires actual posting.",
+      "limitations": [
+        "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a saved schedule, PM default and a delayed post.",
+        "results": "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-post-success-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create an assignment and Post, schedule or save a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. A schedule must execute and produce the post. The immediate branch also requires actual posting."
+        }
+      ]
+    },
+    {
+      "id": "path-post-exception",
+      "claim_sha256": "44dc160048934c807eb3e90b51e0ed06b2a4a37a709d7ba70208fd1b5198691a",
+      "conclusion": "supported",
+      "reasoning": "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+      "limitations": [
+        "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a saved schedule, PM default and a delayed post.",
+        "results": "The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-post-exception-assign",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Create an assignment and Post, schedule or save a draft in Google-assign-desktop-20261229 matches the original article text despite dynamic page bytes. The page allows five minutes of delay. Checking date and time is diagnostic only. Scheduling alone cannot certify publication."
+        }
+      ]
+    },
+    {
+      "id": "path-submit-intent",
+      "claim_sha256": "c418c60b1231275624db55bb66628a25bad2aa028f361eff9cb036805dd74252",
+      "conclusion": "supported",
+      "reasoning": "One student assignment receives a submission status.",
+      "limitations": [
+        "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test extra quiz work, submission errors, unsubmission and the competing before-deadline and late-work passages.",
+        "results": "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-submit-intent-turnin",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Turn in an assignment, quiz, Mark as done and Unsubmit in Google-turnin-desktop-20261229 matches the original article text despite dynamic page bytes. One student assignment receives a submission status."
+        }
+      ]
+    },
+    {
+      "id": "path-submit-method",
+      "claim_sha256": "bf2d41a73348a87a7fa10e5d56abbffe1c4da8a5d323fb3d570c7794159f6f52",
+      "conclusion": "supported",
+      "reasoning": "Direct confirmation, form-driven status change and student marking are distinct routes.",
+      "limitations": [
+        "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test extra quiz work, submission errors, unsubmission and the competing before-deadline and late-work passages.",
+        "results": "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-submit-method-turnin",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Turn in an assignment, quiz, Mark as done and Unsubmit in Google-turnin-desktop-20261229 matches the original article text despite dynamic page bytes. Direct confirmation, form-driven status change and student marking are distinct routes."
+        }
+      ]
+    },
+    {
+      "id": "path-submit-information",
+      "claim_sha256": "a74d01d58592091e88bc2846bf107d6ffefd7f1be7e354dc1cf08a735d5e274e",
+      "conclusion": "supported",
+      "reasoning": "Work accompanies turn-in. A quiz requires answers. Marking done identifies the assignment.",
+      "limitations": [
+        "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test extra quiz work, submission errors, unsubmission and the competing before-deadline and late-work passages.",
+        "results": "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-submit-information-turnin",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Turn in an assignment, quiz, Mark as done and Unsubmit in Google-turnin-desktop-20261229 matches the original article text despite dynamic page bytes. Work accompanies turn-in. A quiz requires answers. Marking done identifies the assignment."
+        }
+      ]
+    },
+    {
+      "id": "path-submit-responsibility",
+      "claim_sha256": "5a6aa5c1b4a2093a716a025e53ec651bc7af8bfd3f937bdad49beee0c0a39eda",
+      "conclusion": "supported",
+      "reasoning": "The student follows the offered control or a quiz constituting all required work.",
+      "limitations": [
+        "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test extra quiz work, submission errors, unsubmission and the competing before-deadline and late-work passages.",
+        "results": "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-submit-responsibility-turnin",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Turn in an assignment, quiz, Mark as done and Unsubmit in Google-turnin-desktop-20261229 matches the original article text despite dynamic page bytes. The student follows the offered control or a quiz constituting all required work."
+        }
+      ]
+    },
+    {
+      "id": "path-submit-success",
+      "claim_sha256": "48cc2e07d79b10302f237095cc591f451b827a12efd099638c9d241b025e7ac6",
+      "conclusion": "supported",
+      "reasoning": "Each route needs its action and the resulting Turned in acknowledgment.",
+      "limitations": [
+        "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test extra quiz work, submission errors, unsubmission and the competing before-deadline and late-work passages.",
+        "results": "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-submit-success-turnin",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Turn in an assignment, quiz, Mark as done and Unsubmit in Google-turnin-desktop-20261229 matches the original article text despite dynamic page bytes. Each route needs its action and the resulting Turned in acknowledgment."
+        }
+      ]
+    },
+    {
+      "id": "path-submit-exception",
+      "claim_sha256": "87e9eaf6f362c1d871a106d7d72f5a89d1325cd6a9617840658386d3b5f700b5",
+      "conclusion": "supported",
+      "reasoning": "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+      "limitations": [
+        "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Test extra quiz work, submission errors, unsubmission and the competing before-deadline and late-work passages.",
+        "results": "Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-submit-exception-turnin",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Turn in an assignment, quiz, Mark as done and Unsubmit in Google-turnin-desktop-20261229 matches the original article text despite dynamic page bytes. Extra work requires reopening the assignment. Errors warrant instructor contact. The page both limits submission to before the deadline and describes late marks. Treat timing as a warning only. Late availability is unresolved. No grading or timeliness conclusion."
+        }
+      ]
+    },
+    {
+      "id": "path-bank-intent",
+      "claim_sha256": "51e8cdf28d58c6bb5273de9ba74195c5e0835bf8111977901519123102aab04b",
+      "conclusion": "supported",
+      "reasoning": "One comment becomes available for reuse.",
+      "limitations": [
+        "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a comment posted only on work and a prepared multi-entry list.",
+        "results": "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-bank-intent-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add and save comments to use later in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. One comment becomes available for reuse."
+        }
+      ]
+    },
+    {
+      "id": "path-bank-method",
+      "claim_sha256": "85e98d1ad3e5e17bc4a0169578ee7fb4e346e412f315a8f5830940a704c40ddf",
+      "conclusion": "supported",
+      "reasoning": "The teacher adds an existing comment or types directly into the bank.",
+      "limitations": [
+        "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a comment posted only on work and a prepared multi-entry list.",
+        "results": "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-bank-method-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add and save comments to use later in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. The teacher adds an existing comment or types directly into the bank."
+        }
+      ]
+    },
+    {
+      "id": "path-bank-information",
+      "claim_sha256": "2e3a1445c321f0f74df626375386262d2d85cd53866d0c9fa5885e16fb4761d8",
+      "conclusion": "supported",
+      "reasoning": "Student work anchors both paths. Existing text can be edited or a new entry supplied.",
+      "limitations": [
+        "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a comment posted only on work and a prepared multi-entry list.",
+        "results": "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-bank-information-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add and save comments to use later in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. Student work anchors both paths. Existing text can be edited or a new entry supplied."
+        }
+      ]
+    },
+    {
+      "id": "path-bank-responsibility",
+      "claim_sha256": "2810237084849a9c3c15f07da873a622ef082ef11d39d650025b6eeee2b66dd8",
+      "conclusion": "supported",
+      "reasoning": "The teacher opens work and needs the existing comment or the direct bank control.",
+      "limitations": [
+        "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a comment posted only on work and a prepared multi-entry list.",
+        "results": "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-bank-responsibility-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add and save comments to use later in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. The teacher opens work and needs the existing comment or the direct bank control."
+        }
+      ]
+    },
+    {
+      "id": "path-bank-success",
+      "claim_sha256": "3fec80b597a9b105ff7054df5721bf8e64203e37e7d348ddf715189a870b8578",
+      "conclusion": "supported",
+      "reasoning": "Verify the chosen addition is stored in the account bank.",
+      "limitations": [
+        "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a comment posted only on work and a prepared multi-entry list.",
+        "results": "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-bank-success-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add and save comments to use later in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. Verify the chosen addition is stored in the account bank."
+        }
+      ]
+    },
+    {
+      "id": "path-bank-exception",
+      "claim_sha256": "390e34babd28022a1a83c3f4f1eec35367389258ddf923a228ba01c40a7128b4",
+      "conclusion": "supported",
+      "reasoning": "The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure.",
+      "limitations": [
+        "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Contrast a comment posted only on work and a prepared multi-entry list.",
+        "results": "Account storage is distinct from delivery. The direct path covers a single entry here.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-bank-exception-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add and save comments to use later in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure."
+        }
+      ]
+    },
+    {
+      "id": "path-comment-intent",
+      "claim_sha256": "83beae843b61a54a3667736f6084fae88cc681fe54ce3c4ac74008bcafac598f",
+      "conclusion": "supported",
+      "reasoning": "The teacher posts one item of feedback on student work.",
+      "limitations": [
+        "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare clipboard-only copying, private comments and work awaiting return.",
+        "results": "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-comment-intent-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add comments to student work and Find and use a comment in the comment bank in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. The teacher posts one item of feedback on student work."
+        }
+      ]
+    },
+    {
+      "id": "path-comment-method",
+      "claim_sha256": "2e7b216dca1737506ec75a58a47363bfd64ae8603a1bd58c0d7a91cb071e0143",
+      "conclusion": "supported",
+      "reasoning": "Free writing, hash-based bank suggestions and manual search and paste differ in how text is obtained.",
+      "limitations": [
+        "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare clipboard-only copying, private comments and work awaiting return.",
+        "results": "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-comment-method-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add comments to student work and Find and use a comment in the comment bank in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. Free writing, hash-based bank suggestions and manual search and paste differ in how text is obtained."
+        }
+      ]
+    },
+    {
+      "id": "path-comment-information",
+      "claim_sha256": "49647d574f814d25be1d26db838a88b15b85729ad10c434d575c0518e0b8fbea",
+      "conclusion": "supported",
+      "reasoning": "A passage or file receives text. Suggestions use selected text and a bank entry. Search uses a term and permits edits.",
+      "limitations": [
+        "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare clipboard-only copying, private comments and work awaiting return.",
+        "results": "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-comment-information-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add comments to student work and Find and use a comment in the comment bank in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. A passage or file receives text. Suggestions use selected text and a bank entry. Search uses a term and permits edits."
+        }
+      ]
+    },
+    {
+      "id": "path-comment-responsibility",
+      "claim_sha256": "9ca91eb4ccb972abba50a1b567239885fad266963802b8f1593796e3da9a09a7",
+      "conclusion": "supported",
+      "reasoning": "Teacher access to open work and the appropriate target or bank entry delimit these routes.",
+      "limitations": [
+        "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare clipboard-only copying, private comments and work awaiting return.",
+        "results": "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-comment-responsibility-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add comments to student work and Find and use a comment in the comment bank in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. Teacher access to open work and the appropriate target or bank entry delimit these routes."
+        }
+      ]
+    },
+    {
+      "id": "path-comment-success",
+      "claim_sha256": "a151ed0c1b5c00d58cf7e0db8f648dc0145a64303e177889c3b92a2ee0cb4f81",
+      "conclusion": "supported",
+      "reasoning": "The chosen text action must result in a posted work comment.",
+      "limitations": [
+        "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare clipboard-only copying, private comments and work awaiting return.",
+        "results": "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-comment-success-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add comments to student work and Find and use a comment in the comment bank in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. The chosen text action must result in a posted work comment."
+        }
+      ]
+    },
+    {
+      "id": "path-comment-exception",
+      "claim_sha256": "d74315d1a22425c84f85fd16468e6948a3c02bf50d6249f4094faed68521782e",
+      "conclusion": "supported",
+      "reasoning": "The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure.",
+      "limitations": [
+        "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "English desktop documentation only. Categories and proof tests are editorial. No runtime test, exhaustive coverage or redistribution of the article."
+      ],
+      "challenge": {
+        "method": "Compare clipboard-only copying, private comments and work awaiting return.",
+        "results": "Copying alone fails. Student visibility may await return. Bank suggestions here are stored text, separate from generated feedback.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-comment-exception-feedback",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Direct Google Help inspection of Add comments to student work and Find and use a comment in the comment bank in Google-feedback-desktop-20261229 matches the original article text despite dynamic page bytes. The exception arrays contain no assertions. The cited method supplies no basis for inferring immunity to failure."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "execution": "01a2c097-ff9f-7ee2-9c02-0cc66c2dc966",
+  "review": "TI-02 independently reproduced integration on Windows",
+  "harness": "Codex isolated technical_final reviewer",
+  "model": "GPT-6",
+  "head": "397bc1470cd21f523e2985133f5f6dad5e8a994d",
+  "base": "04897e085869c53657c014a8156c9fa1264fcf34",
+  "source_commit": "4a9aad35a229a6d4a9ca5ea5a9683d482f195108",
+  "expires": "2027-03-28T00:00:00Z",
+  "decision": "PASS for technical candidate only",
+  "qualification": {
+    "candidate": {
+      "approval": null,
+      "contract": "software-commons/1.0",
+      "dataset": "task-index",
+      "edition": "1.0.1",
+      "engine": "1.1.1",
+      "rules_edition": "2.0.0",
+      "rules_sha256": "f231eb76df67557124808aa36825facfcd2e66e5bf7a800e403e8f9e8200d2a2",
+      "schema": "task-profile",
+      "schema_edition": "2.0.0",
+      "schema_sha256": "24c4d96df7cb77e3b85e83e521e3ebd2be36b9c8813cea862bd404ca0430c478",
+      "sha256": "b9e65b90efa956be0a36b808b4ab4226876d5283e466e00fd92003b0bb763916",
+      "source": "4a9aad35a229a6d4a9ca5ea5a9683d482f195108"
+    },
+    "cases": 1058,
+    "cases_sha256": "15eda206a93678f5370316409da54a468b770691e3879f103f12703690464fb8",
+    "interpreter": "1.1.1",
+    "published": false,
+    "report_sha256": "9bb3733527d864a420a370fbc1278b636e3a80f9aa9967cad033fc666d2adbde",
+    "selected_bindings": 215
+  },
+  "policy": "ab26f278422772f2d9e5d4dd016407d14372a710",
+  "policy_sha256": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+  "standard": "2db0a594e7dbc50c62659c9e306e9c2e3c48a0da",
+  "engine": "a86b40ced8a6c064b47033a14bcfcbd16f16a35f",
+  "reproduction": {
+    "entries": 2033,
+    "slots": 15563,
+    "records": 430,
+    "selected": 215,
+    "cases": {
+      "find": 4,
+      "inspect": 4,
+      "compare": 4,
+      "select": 4,
+      "discover": 4,
+      "components": 4,
+      "alternatives": 4,
+      "complete": 352,
+      "assess": 440,
+      "eligible": 238
+    },
+    "alias_changes": 19,
+    "prior_ids": 36,
+    "kinds": {
+      "intent": 332,
+      "task": 29,
+      "method": 59,
+      "subgoal": 10
+    },
+    "receipt_bindings": 536,
+    "source_revisions": 21,
+    "verification_records": 430
+  },
+  "sha256": {
+    "knowledge/knowledge.json": "b9e65b90efa956be0a36b808b4ab4226876d5283e466e00fd92003b0bb763916",
+    "knowledge/cases.json": "15eda206a93678f5370316409da54a468b770691e3879f103f12703690464fb8",
+    "knowledge/mapping.json": "15b5cda1da3c202fb8e5061dfca34c20b9bd21a3f3772646c629e9f927c8a89c",
+    "sces/publication.json": "3d871f30164c0d6666312b1231835f0c0e34a63780188c873312375291b5f189",
+    "sces/adoption.json": "4c703ad8c148f84cd8464bf9349425a05479894caf970caf48840fc60c3f3a9c",
+    "sces/releases/ti-02/qualification.json": "9bb3733527d864a420a370fbc1278b636e3a80f9aa9967cad033fc666d2adbde",
+    "sces/releases/ti-02/claims.json": "9b90b15f59d0eb4f574c482576226450598a251b272112cbfaf475ab04fcbcbd",
+    "registry/coverage/current.json": "77471f771e7e2b5dca0ba173f653fe84ec71634199508ed1f6ec27bce558ef09",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "LICENSE-DATA": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "NOTICE": "d3e2906a1ce60e16d61836367330dd1b0cf7a3f7ec9729a13e04ee276c9a51f6",
+    "tools/kit.py": "038f8228d5f6132f122009977433787f7412a27d103703a8021b4d5dcd64afa8",
+    "tools/check.py": "890b52293a1f00798dbac35166d67d66ab70658606a5c61b4d8b10c37f282bd7",
+    "tools/production.py": "f2d45754323f0b6b63dcba58b0da5d2c74b5594ce8836738691643438ab5780c",
+    "tools/bindings.py": "83aefb8a4d55f63d2658e42216930d6b4e4e800ca127d3c4c75e47a0c5f2ce5c",
+    "tools/rules.py": "909709472827585de8a91bf6b6d481607dabe5b8ee95d3eaa148e08c360f21f3",
+    "examples/client.py": "377bee931743db5d998564dc56563491d0e32e7dc018037d03685e322c6b2408",
+    "tests/test_tasks.py": "122ff25744a9dfaec88f772ed2f8747e4032518c4d2c9c778ceb40a7bec9db93",
+    ".github/workflows/domain.yml": "04313f0a16b5b85cf12d53d5c13feeaafc94ecaff98f16b8b0ac9a44d8174a60",
+    ".github/workflows/knowledge-ci.yml": "95c4609809a92335d97a2174b5bc83bcaa808416010bd8e915e78b5755a2eb37",
+    ".github/workflows/sces-ci.yml": "4511a0b56cb82ced370bc86e303e04699db9d502ac5e6517df0e4201d51301b2",
+    "product.zip": "f8a71dc34e211f339888e627ae8f5d02e0ccae5fcc1ae31c3590dab67bc6a731",
+    "offline.zip": "ae75e4b523b74f51fb868741f7c39738b6a8bec0d493bd916ac84a6381d5ad32"
+  },
+  "inputs_sha256": {
+    "input.bundle": "d8aa941e04f87df0fe7f7b0bb15bbe9efe64664ff9981db8f727a20e56b893a9",
+    "../../policy/tools/sces/validate.py": "d9cc54c045722a9449f9dcdecfa0c1a73f15e7cf14a27e8b79b56cce6157822f",
+    "../../standard/tools/qualification/knowledge.py": "40b336eb833a6e783f1fed557d040ab6cacf8037d17180f9b534c1f380a7b8da",
+    "../../standard/knowledge/v1/schema.json": "ba4595425a61990a9eca639f45df3b01d77b8f029b1a18019f9fd604649397e5",
+    "run.py": "31614ffda7adb5c7ae2eb3713fab0a63d7d819b9c5bcd2b6033c2fa9520785cc",
+    "extra.py": "355ead6c7353e76ad9376354bff95c5c571a6300b18b61b650d49f12e4feefda",
+    "cli.py": "b92f6070df80d66f296cfe1dab3e576f47be538db4f7e0847a4746af8859fab4",
+    "verify.py": "8f73c497b030a51996e45216744cabf3b00d1421e7d0318c90636f5a83505742",
+    "../../engine/commons_engine/__init__.py": "1dc159544c9fd2c2d884d25a77451679cc7a7df6459977d94c6fa520ced2840c",
+    "../../engine/commons_engine/__main__.py": "d0b578acd009855bdc598d8a452630dcabdd7ba981789f7088c9a9696d5f79ba",
+    "../../engine/commons_engine/algorithms.py": "d252f493b0522028bd84f792a736c11880dd1b23eee8fd11e3830bd6f196502e",
+    "../../engine/commons_engine/definitions.py": "10badb22e6fb94d851498c3bc929796be37e777442b09141dc3c1e6f46b3680c",
+    "../../engine/commons_engine/expressions.py": "c159db247c3c539eb19b58e5fb1af79ee75c487089b7324b35beaada6ce255a3",
+    "../../engine/commons_engine/package.py": "9525e74302078c798c71c7184a34d009d9c6ca082603c8b7da7d40bf639144e3",
+    "../../engine/commons_engine/runtime.py": "d0800cfee9a6c988cb32dc9bc9df1ca3217c21d5feb499b55ee04b2a189e2382",
+    "receipts.py": "21ca8172d2ef53632189cdb1440beb6b86f0aa0904764d2a56cdfed75c78f87d"
+  },
+  "checks": [
+    "Created two independent full-history clones of a local Git bundle at ae54fc47a51a33d6470db67b85ace83ea6d4f091. Fast-forwarded both from input.bundle through the tests/test_tasks.py-only correction. Both trees clean before builds and after tests.",
+    "Inspected three read-only CI callers on PR, push main and merge group. Reviewed pinned standard and policy callers, reader version and report digest. No release path in these workflows. Confirmed immutable SCES records, artifacts, registry, domain schemas and research at source commit.",
+    "Installed engine in a separate target without networking. Compared installed Python sources. Product and kit byte-identical in both builds. Verified kit member uniqueness, checksums and equality to source files and nested product. Extracted both forms. Example output identical to standalone product. README CLI cases with isolated interpreter and external reader only remained unqualified and documented outcomes matched.",
+    "Independently reconstructed exact slot hashes and evidence identities against publication and confirmed every selected revision appears. Verified retention of all predecessor IDs and exact alias change table. Passed 25 domain tests including withdrawal, replay and order invariance, 5 shared tests, both synthetic checks and pinned conformance.",
+    "Reviewed all selected disposition pairs, verification phases, exact claim hashes, expiry, assessment and receipt dependency sets. Research and review execution sets were disjoint. Authenticity of the underlying invocations remains a separate review."
+  ],
+  "limitations": [
+    "Local technical decision only. Requires separate science, operation, invocation provenance, rights, live protected GitHub checks, trust and owner decisions. Does not authorize release. Reopen on material change, supersession, withdrawal or earlier trigger.",
+    "Windows Python 3.12.14 with supplied dependencies and setuptools 84.2.1, wheel 0.48.0 instead of CI build versions. Supplied policy, standard and interpreter source trees used locally. Their remote identities were not independently reacquired.",
+    "An exploratory Python 3.13 SCES run on candidate overlapped the test-only fast-forward and is excluded from the decision. The definitive run used replica after the update."
+  ],
+  "thread": "01a2c097-ff9f-7ee2-9c02-0cc66c2dc966",
+  "role": "/root/technical_final",
+  "runs": [
+    {
+      "cwd": ".",
+      "cmd": "-m pip install --disable-pip-version-check --no-index --no-deps --no-build-isolation --target installed ./reader",
+      "start": "2026-12-29T07:00:24.981091+00:00",
+      "end": "2026-12-29T07:00:31.235044+00:00",
+      "code": 0,
+      "log": "0",
+      "sha256": "eb4b448d4cac14e309d44e84d236451b07c0b79f747eda3e0f4adb76c11e9386"
+    },
+    {
+      "cwd": "candidate",
+      "cmd": "tools/check.py",
+      "start": "2026-12-29T07:00:31.433256+00:00",
+      "end": "2026-12-29T07:00:31.942958+00:00",
+      "code": 0,
+      "log": "1",
+      "sha256": "a7195fb7d0c27d6b4e04f219d3273af6ab644b5d08c0482e0d6466bb00984aa2"
+    },
+    {
+      "cwd": "candidate",
+      "cmd": "-m tools.production ../candidate.zip",
+      "start": "2026-12-29T07:00:31.942958+00:00",
+      "end": "2026-12-29T07:00:40.529651+00:00",
+      "code": 0,
+      "log": "2",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "candidate",
+      "cmd": "-m tools.kit ../candidate-kit.zip",
+      "start": "2026-12-29T07:00:40.530651+00:00",
+      "end": "2026-12-29T07:00:45.628394+00:00",
+      "code": 0,
+      "log": "3",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "replica",
+      "cmd": "tools/check.py",
+      "start": "2026-12-29T07:00:45.774076+00:00",
+      "end": "2026-12-29T07:00:46.345730+00:00",
+      "code": 0,
+      "log": "4",
+      "sha256": "a7195fb7d0c27d6b4e04f219d3273af6ab644b5d08c0482e0d6466bb00984aa2"
+    },
+    {
+      "cwd": "replica",
+      "cmd": "-m tools.production ../replica.zip",
+      "start": "2026-12-29T07:00:46.347239+00:00",
+      "end": "2026-12-29T07:00:52.783734+00:00",
+      "code": 0,
+      "log": "5",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "replica",
+      "cmd": "-m tools.kit ../replica-kit.zip",
+      "start": "2026-12-29T07:00:52.784291+00:00",
+      "end": "2026-12-29T07:01:00.437677+00:00",
+      "code": 0,
+      "log": "6",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "candidate",
+      "cmd": "../../../standard/tools/qualification/knowledge.py knowledge/knowledge.json knowledge/cases.json --index . --report-sha256 9bb3733527d864a420a370fbc1278b636e3a80f9aa9967cad033fc666d2adbde",
+      "start": "2026-12-29T07:01:00.438234+00:00",
+      "end": "2026-12-29T07:01:13.527445+00:00",
+      "code": 0,
+      "log": "7",
+      "sha256": "cf590ae730b5427a701411fcde29a84f0c53a9b1df738c7dc470c92c3901b0b4"
+    },
+    {
+      "cwd": "candidate",
+      "cmd": "-m unittest discover -s tests -v",
+      "start": "2026-12-29T07:01:13.527445+00:00",
+      "end": "2026-12-29T07:01:38.875528+00:00",
+      "code": 0,
+      "log": "8",
+      "sha256": "8ca28416490d79aa5267f398ae1bc60d5d7fd6542276e1d7b84243165f8f2972"
+    },
+    {
+      "cwd": "candidate",
+      "cmd": "tools/build.py ../fixture.zip",
+      "start": "2026-12-29T07:01:38.875528+00:00",
+      "end": "2026-12-29T07:01:39.721370+00:00",
+      "code": 0,
+      "log": "9",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "candidate",
+      "cmd": "examples/client.py ../fixture.zip",
+      "start": "2026-12-29T07:01:39.722386+00:00",
+      "end": "2026-12-29T07:01:40.121777+00:00",
+      "code": 0,
+      "log": "10",
+      "sha256": "871c40f7e72799684e4c5ebf480fe2b4a347c11ecdc3b64a4052a9a41fe482df"
+    },
+    {
+      "cwd": "candidate",
+      "cmd": "../../../standard/tools/qualification/knowledge.py ../fixture.zip tests/fixtures/cases.json --fixture",
+      "start": "2026-12-29T07:01:40.122514+00:00",
+      "end": "2026-12-29T07:01:41.029735+00:00",
+      "code": 0,
+      "log": "11",
+      "sha256": "df07ceec113faceb4a30362885c63453219963c1a275ea8e5eb12f5f912e0236"
+    },
+    {
+      "cwd": "candidate",
+      "cmd": "examples/client.py ../candidate.zip",
+      "start": "2026-12-29T07:01:48.511566+00:00",
+      "end": "2026-12-29T07:01:49.172771+00:00",
+      "code": 0,
+      "log": "12",
+      "sha256": "65c326ff8c3b5e7215c20620acfc156cd8301d827b3aa15b5cc4f311851005ac"
+    },
+    {
+      "cwd": "offline",
+      "cmd": "examples/client.py product.zip",
+      "start": "2026-12-29T07:01:49.172771+00:00",
+      "end": "2026-12-29T07:01:49.786830+00:00",
+      "code": 0,
+      "log": "13",
+      "sha256": "65c326ff8c3b5e7215c20620acfc156cd8301d827b3aa15b5cc4f311851005ac"
+    },
+    {
+      "cwd": "offline",
+      "cmd": "examples/client.py knowledge",
+      "start": "2026-12-29T07:01:49.786830+00:00",
+      "end": "2026-12-29T07:01:50.461208+00:00",
+      "code": 0,
+      "log": "14",
+      "sha256": "65c326ff8c3b5e7215c20620acfc156cd8301d827b3aa15b5cc4f311851005ac"
+    },
+    {
+      "cwd": "../../standard",
+      "cmd": "-B -m unittest discover -s tests/knowledge -v",
+      "start": "2026-12-29T07:02:06.972929+00:00",
+      "end": "2026-12-29T07:02:08.180842+00:00",
+      "code": 0,
+      "log": "15",
+      "sha256": "c7159caf75cc190998594d99e298b54c01a9a7688c6400cbac340cfc2d109e39"
+    },
+    {
+      "cwd": "../../standard",
+      "cmd": "-B tools/qualification/knowledge.py knowledge/v1/example knowledge/v1/example/cases.json --fixture",
+      "start": "2026-12-29T07:02:08.180842+00:00",
+      "end": "2026-12-29T07:02:09.034934+00:00",
+      "code": 0,
+      "log": "16",
+      "sha256": "0ccaf411f8fbcef5dd1d8d3a6f31f1e07858e7a59d50458582553eb7be8faef9"
+    },
+    {
+      "cwd": "../../policy",
+      "cmd": "-B tools/sces/validate.py --policy-only",
+      "start": "2026-12-29T07:02:09.035483+00:00",
+      "end": "2026-12-29T07:02:09.864342+00:00",
+      "code": 0,
+      "log": "17",
+      "sha256": "c28fb7dc1b0bf50459910bbcaa503b8e57f88d241082d7db9ae39eaff59f8e3a"
+    },
+    {
+      "cwd": "offline",
+      "cmd": [
+        "-I",
+        "-S",
+        "-B",
+        "-c",
+        "import runpy,sys;sys.path.insert(0,\"../installed\");runpy.run_module(\"commons_engine\",run_name=\"__main__\")",
+        "knowledge",
+        "discover",
+        "--input",
+        "{\"query\":\"inventory\"}"
+      ],
+      "code": 0,
+      "sha256": "71d1f19d31e6fe01f267e38836149a6359203d4973d3734827318bc92eced9cd",
+      "start": "2026-12-29T07:03:01.958378+00:00",
+      "end": "2026-12-29T07:03:02.455604+00:00"
+    },
+    {
+      "cwd": "offline",
+      "cmd": [
+        "-I",
+        "-S",
+        "-B",
+        "-c",
+        "import runpy,sys;sys.path.insert(0,\"../installed\");runpy.run_module(\"commons_engine\",run_name=\"__main__\")",
+        "knowledge",
+        "compare",
+        "--input",
+        "{\"left\":\"Keyboard entry\",\"right\":\"Scanner entry\"}"
+      ],
+      "code": 0,
+      "sha256": "b2d3c941d08b4d45c7e4f04239ce7d959405ec093a3d64063647b0605e8ccffd",
+      "start": "2026-12-29T07:03:02.455604+00:00",
+      "end": "2026-12-29T07:03:02.951346+00:00"
+    },
+    {
+      "cwd": "offline",
+      "cmd": [
+        "-I",
+        "-S",
+        "-B",
+        "-c",
+        "import runpy,sys;sys.path.insert(0,\"../installed\");runpy.run_module(\"commons_engine\",run_name=\"__main__\")",
+        "knowledge",
+        "eligible",
+        "--input",
+        "{\"id\":\"Scanner entry\",\"proved\":[\"source available\",\"scanner available\"],\"failed\":[]}"
+      ],
+      "code": 0,
+      "sha256": "a088a4510a35d855bd7aa6fe2c85c9af88673cd393aac1c869e9fe247fdd3ea3",
+      "start": "2026-12-29T07:03:02.951903+00:00",
+      "end": "2026-12-29T07:03:03.485941+00:00"
+    },
+    {
+      "cwd": "offline",
+      "cmd": [
+        "-I",
+        "-S",
+        "-B",
+        "-c",
+        "import runpy,sys;sys.path.insert(0,\"../installed\");runpy.run_module(\"commons_engine\",run_name=\"__main__\")",
+        "knowledge",
+        "complete",
+        "--input",
+        "{\"id\":\"Correct the entry\",\"proved\":[\"error identified\",\"error reported to supervisor\"],\"failed\":[]}"
+      ],
+      "code": 0,
+      "sha256": "b55a5ee5912dfd6e6658670cbf01b1a53734a55a40bca8fa68664094f74c4fcf",
+      "start": "2026-12-29T07:03:03.485941+00:00",
+      "end": "2026-12-29T07:03:03.986364+00:00"
+    }
+  ],
+  "sces": {
+    "start": "2026-12-29T07:00:42.9033623Z",
+    "end": "2026-12-29T07:05:34.4922972Z",
+    "cwd": "replica",
+    "status": 0,
+    "cmd": "python ../../../policy/tools/sces/validate.py --repo . --repository software-commons/task-index --base 04897e085869c53657c014a8156c9fa1264fcf34",
+    "result": "qualified ti-02 (215 selected claims)",
+    "sha256": "18ab860b7275340aaad559829dee25c12f0364ab9e4c6d7819a0cca585e3bc37"
+  },
+  "started_at": "2026-12-29T06:58:57.560281+00:00",
+  "completed_at": "2026-12-29T07:05:42.518515+00:00"
+}

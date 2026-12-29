@@ -1,0 +1,1844 @@
+{
+  "execution": "01a2c08b-516c-7ae1-bc3d-6071e72a81c2/d8d147b9-81d4-49e2-9bf1-17c93c5affb1",
+  "model": "GPT-6",
+  "started": "2026-12-29T06:49:45Z",
+  "completed": "2026-12-29T06:50:18Z",
+  "claims": [
+    {
+      "id": "path-archive-exception",
+      "claim_sha256": "ac129a4b42b084217ab7245da58c26593a836c26f55cf454e8d55fc28cee9dd8",
+      "conclusion": "supported",
+      "reasoning": "Neither route asserts exceptions. Export filtering remains possible.",
+      "limitations": [
+        "No reproducibility or exhaustive inclusion asserted.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check tree versus commit, format inference, stdout and export-ignore.",
+        "results": "Times and headers may differ. Ignored files may be omitted. Writing to stdout is valid.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-archive-exception-gitarchive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, format, output and Examples. Neither route asserts exceptions. Export filtering remains possible."
+        }
+      ]
+    },
+    {
+      "id": "path-archive-information",
+      "claim_sha256": "5db5b038a960cb440cc8283221d44f493920dc10a198ebda9b6ac7bb3473d5ac",
+      "conclusion": "supported",
+      "reasoning": "Tree and format specify output even with inferred format.",
+      "limitations": [
+        "No reproducibility or exhaustive inclusion asserted.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check tree versus commit, format inference, stdout and export-ignore.",
+        "results": "Times and headers may differ. Ignored files may be omitted. Writing to stdout is valid.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-archive-information-gitarchive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, format, output and Examples. Tree and format specify output even with inferred format."
+        }
+      ]
+    },
+    {
+      "id": "path-archive-intent",
+      "claim_sha256": "30df7fca5b886e23f872e42fa46df402fe597595a869811c56d0b1184e228408",
+      "conclusion": "supported",
+      "reasoning": "The named tree supplies archive content.",
+      "limitations": [
+        "No reproducibility or exhaustive inclusion asserted.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check tree versus commit, format inference, stdout and export-ignore.",
+        "results": "Times and headers may differ. Ignored files may be omitted. Writing to stdout is valid.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-archive-intent-gitarchive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, format, output and Examples. The named tree supplies archive content."
+        }
+      ]
+    },
+    {
+      "id": "path-archive-method",
+      "claim_sha256": "943eb0c39508b49860bb2c4c155deb51b1cf63420d544e77f7d4f97102c8adca",
+      "conclusion": "supported",
+      "reasoning": "Examples illustrate user selection of tar and zip.",
+      "limitations": [
+        "No reproducibility or exhaustive inclusion asserted.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check tree versus commit, format inference, stdout and export-ignore.",
+        "results": "Times and headers may differ. Ignored files may be omitted. Writing to stdout is valid.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-archive-method-gitarchive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, format, output and Examples. Examples illustrate user selection of tar and zip."
+        }
+      ]
+    },
+    {
+      "id": "path-archive-responsibility",
+      "claim_sha256": "e17a5e8d61a6677af6cad3d2ca77ec95f9a6ddcf05abc8d7c8a617b20408635a",
+      "conclusion": "supported",
+      "reasoning": "An available tree and format bound each invocation.",
+      "limitations": [
+        "No reproducibility or exhaustive inclusion asserted.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check tree versus commit, format inference, stdout and export-ignore.",
+        "results": "Times and headers may differ. Ignored files may be omitted. Writing to stdout is valid.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-archive-responsibility-gitarchive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, format, output and Examples. An available tree and format bound each invocation."
+        }
+      ]
+    },
+    {
+      "id": "path-archive-success",
+      "claim_sha256": "449f7147c380c63087424fb2b4ece0844bca09388f49b4e0251e416fbff8b1a2",
+      "conclusion": "supported",
+      "reasoning": "Writing the selected format for the tree tests completion.",
+      "limitations": [
+        "No reproducibility or exhaustive inclusion asserted.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check tree versus commit, format inference, stdout and export-ignore.",
+        "results": "Times and headers may differ. Ignored files may be omitted. Writing to stdout is valid.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-archive-success-gitarchive",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, format, output and Examples. Writing the selected format for the tree tests completion."
+        }
+      ]
+    },
+    {
+      "id": "path-copy-exception",
+      "claim_sha256": "d2da3cd83103d0e9bc2634f35feaa8cdffba61ad4e161736f5e184072fe8d4d9",
+      "conclusion": "supported",
+      "reasoning": "Errors and overwrite and metadata warnings justify destination and attribute checks.",
+      "limitations": [
+        "Regular files only. Existing output is a risk, not an absolute veto.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check same-file and basename collisions and contrast mode with unsupported metadata.",
+        "results": "Replacement is possible. Metadata loss can occur despite successful copy2.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-copy-exception-files",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Python Software Foundation Python-3.12.16 HTTPS original matched the earlier digest. File copying warning and copyfile, copy, copy2. Errors and overwrite and metadata warnings justify destination and attribute checks."
+        }
+      ]
+    },
+    {
+      "id": "path-copy-information",
+      "claim_sha256": "dca7937285e39a743b7050ea3b7abd8086c19bb76a2df5da2a6434610676cdc9",
+      "conclusion": "supported",
+      "reasoning": "copyfile requires a filename. copy uses basename and mode for directory output. copy2 consults metadata.",
+      "limitations": [
+        "Regular files only. Existing output is a risk, not an absolute veto.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check same-file and basename collisions and contrast mode with unsupported metadata.",
+        "results": "Replacement is possible. Metadata loss can occur despite successful copy2.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-copy-information-files",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Python Software Foundation Python-3.12.16 HTTPS original matched the earlier digest. File copying warning and copyfile, copy, copy2. copyfile requires a filename. copy uses basename and mode for directory output. copy2 consults metadata."
+        }
+      ]
+    },
+    {
+      "id": "path-copy-intent",
+      "claim_sha256": "75b567f883aa14530f0ae28ba946050899e588b93532b8d6aaca32c6b300c156",
+      "conclusion": "supported",
+      "reasoning": "Each operation copies regular file data.",
+      "limitations": [
+        "Regular files only. Existing output is a risk, not an absolute veto.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check same-file and basename collisions and contrast mode with unsupported metadata.",
+        "results": "Replacement is possible. Metadata loss can occur despite successful copy2.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-copy-intent-files",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Python Software Foundation Python-3.12.16 HTTPS original matched the earlier digest. File copying warning and copyfile, copy, copy2. Each operation copies regular file data."
+        }
+      ]
+    },
+    {
+      "id": "path-copy-method",
+      "claim_sha256": "4961180cb2a1d0bc8c4b691a4fd50cdc62a984522dc074e15b7d5a86995572c9",
+      "conclusion": "supported",
+      "reasoning": "The operator selects filename or directory with mode. The third operation adds best-effort metadata assistance.",
+      "limitations": [
+        "Regular files only. Existing output is a risk, not an absolute veto.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check same-file and basename collisions and contrast mode with unsupported metadata.",
+        "results": "Replacement is possible. Metadata loss can occur despite successful copy2.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-copy-method-files",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Python Software Foundation Python-3.12.16 HTTPS original matched the earlier digest. File copying warning and copyfile, copy, copy2. The operator selects filename or directory with mode. The third operation adds best-effort metadata assistance."
+        }
+      ]
+    },
+    {
+      "id": "path-copy-responsibility",
+      "claim_sha256": "52fe2eba92ab84b65057a10a6ab0d11f2f8a5dc3de1b5bbb20b0c89aad975cff",
+      "conclusion": "supported",
+      "reasoning": "Distinct writable output bounds each route. Directory destination is one use of copy.",
+      "limitations": [
+        "Regular files only. Existing output is a risk, not an absolute veto.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check same-file and basename collisions and contrast mode with unsupported metadata.",
+        "results": "Replacement is possible. Metadata loss can occur despite successful copy2.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-copy-responsibility-files",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Python Software Foundation Python-3.12.16 HTTPS original matched the earlier digest. File copying warning and copyfile, copy, copy2. Distinct writable output bounds each route. Directory destination is one use of copy."
+        }
+      ]
+    },
+    {
+      "id": "path-copy-success",
+      "claim_sha256": "beeab5e489f0ee777512e09725a77ca1db26395c0c5df4ccfea0d779f6423bf5",
+      "conclusion": "supported",
+      "reasoning": "Destination data is common. Mode is additional for copy and metadata preservation only attempted for copy2.",
+      "limitations": [
+        "Regular files only. Existing output is a risk, not an absolute veto.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check same-file and basename collisions and contrast mode with unsupported metadata.",
+        "results": "Replacement is possible. Metadata loss can occur despite successful copy2.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-copy-success-files",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Python Software Foundation Python-3.12.16 HTTPS original matched the earlier digest. File copying warning and copyfile, copy, copy2. Destination data is common. Mode is additional for copy and metadata preservation only attempted for copy2."
+        }
+      ]
+    },
+    {
+      "id": "path-diff-exception",
+      "claim_sha256": "71763b4ec738b84983d20a5f540ba1ba7041c5615f40b9f7115118a94d4ddfb3",
+      "conclusion": "supported",
+      "reasoning": "No exceptions asserted. Alternative forms remain outside the three comparisons.",
+      "limitations": [
+        "Ordinary comparisons only. A result can be empty.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare unborn HEAD, merge-base and no-index with ordinary forms.",
+        "results": "Cached comparison may lack a commit on an unborn branch. Merge-base changes the before side. Neither is the specified pair.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-diff-exception-gitdiff",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, default, cached and two commit forms. No exceptions asserted. Alternative forms remain outside the three comparisons."
+        }
+      ]
+    },
+    {
+      "id": "path-diff-information",
+      "claim_sha256": "2c717466aa74b9198d97d3c3f3f579d101fae004e826359fe2f11b5d92a1da0e",
+      "conclusion": "supported",
+      "reasoning": "Working tree and index, index and commit, and two commits are documented pairs.",
+      "limitations": [
+        "Ordinary comparisons only. A result can be empty.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare unborn HEAD, merge-base and no-index with ordinary forms.",
+        "results": "Cached comparison may lack a commit on an unborn branch. Merge-base changes the before side. Neither is the specified pair.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-diff-information-gitdiff",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, default, cached and two commit forms. Working tree and index, index and commit, and two commits are documented pairs."
+        }
+      ]
+    },
+    {
+      "id": "path-diff-intent",
+      "claim_sha256": "65b163e825b6231c45203ff715d8093761487ef959b96b0ef97665452516d36e",
+      "conclusion": "supported",
+      "reasoning": "The manual compares pairs of states.",
+      "limitations": [
+        "Ordinary comparisons only. A result can be empty.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare unborn HEAD, merge-base and no-index with ordinary forms.",
+        "results": "Cached comparison may lack a commit on an unborn branch. Merge-base changes the before side. Neither is the specified pair.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-diff-intent-gitdiff",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, default, cached and two commit forms. The manual compares pairs of states."
+        }
+      ]
+    },
+    {
+      "id": "path-diff-method",
+      "claim_sha256": "7b4d592a35833c238a7116d67d60085f8c72ea504f946125cf00d204bb6077a1",
+      "conclusion": "supported",
+      "reasoning": "User choice of default, cached or two commits determines comparison.",
+      "limitations": [
+        "Ordinary comparisons only. A result can be empty.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare unborn HEAD, merge-base and no-index with ordinary forms.",
+        "results": "Cached comparison may lack a commit on an unborn branch. Merge-base changes the before side. Neither is the specified pair.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-diff-method-gitdiff",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, default, cached and two commit forms. User choice of default, cached or two commits determines comparison."
+        }
+      ]
+    },
+    {
+      "id": "path-diff-responsibility",
+      "claim_sha256": "974a527a34a07b2c92c2255b2dfabd58bbba769a0a8418481ad9c8d98a5b92cc",
+      "conclusion": "supported",
+      "reasoning": "The available states bound each use. This cached case requires a commit.",
+      "limitations": [
+        "Ordinary comparisons only. A result can be empty.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare unborn HEAD, merge-base and no-index with ordinary forms.",
+        "results": "Cached comparison may lack a commit on an unborn branch. Merge-base changes the before side. Neither is the specified pair.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-diff-responsibility-gitdiff",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, default, cached and two commit forms. The available states bound each use. This cached case requires a commit."
+        }
+      ]
+    },
+    {
+      "id": "path-diff-success",
+      "claim_sha256": "7c2dd75d15025ca5691d4ae36c302378015a8a837bcc39540b04d2e6cab8f8aa",
+      "conclusion": "supported",
+      "reasoning": "Observing the result for the right operands establishes comparison even without changed lines.",
+      "limitations": [
+        "Ordinary comparisons only. A result can be empty.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare unborn HEAD, merge-base and no-index with ordinary forms.",
+        "results": "Cached comparison may lack a commit on an unborn branch. Merge-base changes the before side. Neither is the specified pair.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-diff-success-gitdiff",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description, default, cached and two commit forms. Observing the result for the right operands establishes comparison even without changed lines."
+        }
+      ]
+    },
+    {
+      "id": "path-dispatch-exception",
+      "claim_sha256": "cab5a8701677f6c3ac63fb6587b0d9f52c530826676b6e6e345026acae33c7ba",
+      "conclusion": "supported",
+      "reasoning": "Pending picking matters because delivery follows validated picking. Direct delivery asserts no exception.",
+      "limitations": [
+        "Full outbound order as recorded. No physical handoff inferred.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare confirmed order and completed picking against delivery with demand met.",
+        "results": "Picking reaches output only. The delivery button may expose intermediate work. Delivery validation with matching quantities is still needed.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-exception-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Deliver goods directly, Create sales order and Process delivery. Direct route only. Pending picking matters because delivery follows validated picking. Direct delivery asserts no exception."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-exception-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process picking and Process delivery. Two-step route only. Pending picking matters because delivery follows validated picking. Direct delivery asserts no exception."
+        }
+      ]
+    },
+    {
+      "id": "path-dispatch-information",
+      "claim_sha256": "ef861d7d72fa4c2191eef484bca5a8bad53bf971b07d96b2e9ff4ddd4c5dc416",
+      "conclusion": "supported",
+      "reasoning": "The order identifies delivery and demand. Indirect movement also uses picking and output location.",
+      "limitations": [
+        "Full outbound order as recorded. No physical handoff inferred.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare confirmed order and completed picking against delivery with demand met.",
+        "results": "Picking reaches output only. The delivery button may expose intermediate work. Delivery validation with matching quantities is still needed.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-information-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Deliver goods directly, Create sales order and Process delivery. Direct route only. The order identifies delivery and demand. Indirect movement also uses picking and output location."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-information-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process picking and Process delivery. Two-step route only. The order identifies delivery and demand. Indirect movement also uses picking and output location."
+        }
+      ]
+    },
+    {
+      "id": "path-dispatch-intent",
+      "claim_sha256": "48dfbb1464e62b90e1197efbec8430d4c3c804135e227b057b678cf909ef463f",
+      "conclusion": "supported",
+      "reasoning": "Recorded movement to the customer is the objective.",
+      "limitations": [
+        "Full outbound order as recorded. No physical handoff inferred.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare confirmed order and completed picking against delivery with demand met.",
+        "results": "Picking reaches output only. The delivery button may expose intermediate work. Delivery validation with matching quantities is still needed.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-intent-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Deliver goods directly, Create sales order and Process delivery. Direct route only. Recorded movement to the customer is the objective."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-intent-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process picking and Process delivery. Two-step route only. Recorded movement to the customer is the objective."
+        }
+      ]
+    },
+    {
+      "id": "path-dispatch-method",
+      "claim_sha256": "acfc7fe54ed2e4d6c2454f25b8338da7db8adf8ac5884891fdff555aba198d09",
+      "conclusion": "supported",
+      "reasoning": "Operator validation covers direct delivery or picking and subsequent delivery.",
+      "limitations": [
+        "Full outbound order as recorded. No physical handoff inferred.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare confirmed order and completed picking against delivery with demand met.",
+        "results": "Picking reaches output only. The delivery button may expose intermediate work. Delivery validation with matching quantities is still needed.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-method-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Deliver goods directly, Create sales order and Process delivery. Direct route only. Operator validation covers direct delivery or picking and subsequent delivery."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-method-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process picking and Process delivery. Two-step route only. Operator validation covers direct delivery or picking and subsequent delivery."
+        }
+      ]
+    },
+    {
+      "id": "path-dispatch-responsibility",
+      "claim_sha256": "a512edc2774bb58c4d8a7598663985f5282dcabeec8687a66f3a09b4cbdefcdb",
+      "conclusion": "supported",
+      "reasoning": "Confirmed sales order and outbound configuration define the operator route.",
+      "limitations": [
+        "Full outbound order as recorded. No physical handoff inferred.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare confirmed order and completed picking against delivery with demand met.",
+        "results": "Picking reaches output only. The delivery button may expose intermediate work. Delivery validation with matching quantities is still needed.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-responsibility-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Deliver goods directly, Create sales order and Process delivery. Direct route only. Confirmed sales order and outbound configuration define the operator route."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-responsibility-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process picking and Process delivery. Two-step route only. Confirmed sales order and outbound configuration define the operator route."
+        }
+      ]
+    },
+    {
+      "id": "path-dispatch-success",
+      "claim_sha256": "4a0742a159e17dbe8f785b104a2003aedf39d438e34f16b60b0a3748c53b60ef",
+      "conclusion": "supported",
+      "reasoning": "Detailed steps specify matching quantities and validation to Done. Picking is additional for two steps.",
+      "limitations": [
+        "Full outbound order as recorded. No physical handoff inferred.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare confirmed order and completed picking against delivery with demand met.",
+        "results": "Picking reaches output only. The delivery button may expose intermediate work. Delivery validation with matching quantities is still needed.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-success-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Deliver goods directly, Create sales order and Process delivery. Direct route only. Detailed steps specify matching quantities and validation to Done. Picking is additional for two steps."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-dispatch-success-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process picking and Process delivery. Two-step route only. Detailed steps specify matching quantities and validation to Done. Picking is additional for two steps."
+        }
+      ]
+    },
+    {
+      "id": "path-receive-exception",
+      "claim_sha256": "2470a33adbe498b625c695367ff5b93ee887c3a667328aa135f86370c2c67399",
+      "conclusion": "supported",
+      "reasoning": "Only indirect receipt asserts an exception. Quantity received differs from availability after transfer.",
+      "limitations": [
+        "Configured inbound flow. Correct input describes routing even without manual selection.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare validated receipt at Input with stock availability and check mixed routing.",
+        "results": "Received quantity can coexist with unavailable stock until linked transfer completes. Correct input matters for mixed warehouses.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-exception-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Receive goods directly, Create purchase order and Process receipt. Direct route only. Only indirect receipt asserts an exception. Quantity received differs from availability after transfer."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-exception-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process receipt and Process internal transfer. Two-step route only. Only indirect receipt asserts an exception. Quantity received differs from availability after transfer."
+        }
+      ]
+    },
+    {
+      "id": "path-receive-information",
+      "claim_sha256": "ba060ab9d6448e734a538b605a230ca5f3c03243a51c1c3891fcfc8872ee8569",
+      "conclusion": "supported",
+      "reasoning": "The order links to receipt. Input and internal transfer identify the subsequent movement for two steps.",
+      "limitations": [
+        "Configured inbound flow. Correct input describes routing even without manual selection.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare validated receipt at Input with stock availability and check mixed routing.",
+        "results": "Received quantity can coexist with unavailable stock until linked transfer completes. Correct input matters for mixed warehouses.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-information-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Receive goods directly, Create purchase order and Process receipt. Direct route only. The order links to receipt. Input and internal transfer identify the subsequent movement for two steps."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-information-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process receipt and Process internal transfer. Two-step route only. The order links to receipt. Input and internal transfer identify the subsequent movement for two steps."
+        }
+      ]
+    },
+    {
+      "id": "path-receive-intent",
+      "claim_sha256": "d3d808996a4fb43cb01f945a7bcdf4579178904097991a1b72e45f8c89702edc",
+      "conclusion": "supported",
+      "reasoning": "Both routes end in warehouse stock.",
+      "limitations": [
+        "Configured inbound flow. Correct input describes routing even without manual selection.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare validated receipt at Input with stock availability and check mixed routing.",
+        "results": "Received quantity can coexist with unavailable stock until linked transfer completes. Correct input matters for mixed warehouses.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-intent-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Receive goods directly, Create purchase order and Process receipt. Direct route only. Both routes end in warehouse stock."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-intent-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process receipt and Process internal transfer. Two-step route only. Both routes end in warehouse stock."
+        }
+      ]
+    },
+    {
+      "id": "path-receive-method",
+      "claim_sha256": "75aa70bd75881642f6f673171992df9812180ed0318e80d8a899e6f1db1e0527",
+      "conclusion": "supported",
+      "reasoning": "The operator validates directly or also processes internal transfer.",
+      "limitations": [
+        "Configured inbound flow. Correct input describes routing even without manual selection.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare validated receipt at Input with stock availability and check mixed routing.",
+        "results": "Received quantity can coexist with unavailable stock until linked transfer completes. Correct input matters for mixed warehouses.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-method-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Receive goods directly, Create purchase order and Process receipt. Direct route only. The operator validates directly or also processes internal transfer."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-method-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process receipt and Process internal transfer. Two-step route only. The operator validates directly or also processes internal transfer."
+        }
+      ]
+    },
+    {
+      "id": "path-receive-responsibility",
+      "claim_sha256": "132d91eb4e68e1a51120c5a9c0e0805b301f53a851f51fc66bbc368fc7631978",
+      "conclusion": "supported",
+      "reasoning": "Confirmed purchase and inbound setup delimit the procedure. Input must correspond to the two-step warehouse.",
+      "limitations": [
+        "Configured inbound flow. Correct input describes routing even without manual selection.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare validated receipt at Input with stock availability and check mixed routing.",
+        "results": "Received quantity can coexist with unavailable stock until linked transfer completes. Correct input matters for mixed warehouses.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-responsibility-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Receive goods directly, Create purchase order and Process receipt. Direct route only. Confirmed purchase and inbound setup delimit the procedure. Input must correspond to the two-step warehouse."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-responsibility-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process receipt and Process internal transfer. Two-step route only. Confirmed purchase and inbound setup delimit the procedure. Input must correspond to the two-step warehouse."
+        }
+      ]
+    },
+    {
+      "id": "path-receive-success",
+      "claim_sha256": "1cbebb29fe4a9c773bd99d434bed7e17acd97daf1e409a1d6ff1ef17d21cfa60",
+      "conclusion": "supported",
+      "reasoning": "Receipt Done plus stock movement tests completion. The indirect route additionally needs transfer validation.",
+      "limitations": [
+        "Configured inbound flow. Correct input describes routing even without manual selection.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Compare validated receipt at Input with stock availability and check mixed routing.",
+        "results": "Received quantity can coexist with unavailable stock until linked transfer completes. Correct input matters for mixed warehouses.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-success-one",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Receive goods directly, Create purchase order and Process receipt. Direct route only. Receipt Done plus stock movement tests completion. The indirect route additionally needs transfer validation."
+        },
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-receive-success-two",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Odoo Odoo-19.0 HTTPS original matched the earlier digest. Process receipt and Process internal transfer. Two-step route only. Receipt Done plus stock movement tests completion. The indirect route additionally needs transfer validation."
+        }
+      ]
+    },
+    {
+      "id": "path-recover-exception",
+      "claim_sha256": "0dcd1efb554cec8c8cd0052250f0b6b41132dd90811fb6e6494dc4d9b97cc902",
+      "conclusion": "supported",
+      "reasoning": "The conflict warning requires manual intervention. Checking the list matters because failed pop leaves the entry present.",
+      "limitations": [
+        "Existing listed stash only. No exact staging guarantee.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Contrast successful pop, conflicts and apply outside the stash list.",
+        "results": "Conflicted pop retains the entry and requires manual resolution and drop for removal. An arbitrary stash-like commit cannot demonstrate list retention.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-recover-exception-gitstash",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and Commands pop and apply. The conflict warning requires manual intervention. Checking the list matters because failed pop leaves the entry present."
+        }
+      ]
+    },
+    {
+      "id": "path-recover-information",
+      "claim_sha256": "e95e1c1f1ba7746493761bdd92ac7d5c1585ec57cff18e02f0e3f832b7568987",
+      "conclusion": "supported",
+      "reasoning": "Listed entry and working state are relevant operands.",
+      "limitations": [
+        "Existing listed stash only. No exact staging guarantee.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Contrast successful pop, conflicts and apply outside the stash list.",
+        "results": "Conflicted pop retains the entry and requires manual resolution and drop for removal. An arbitrary stash-like commit cannot demonstrate list retention.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-recover-information-gitstash",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and Commands pop and apply. Listed entry and working state are relevant operands."
+        }
+      ]
+    },
+    {
+      "id": "path-recover-intent",
+      "claim_sha256": "bce93e26f5100cd03ae1e3350ed1deacea7e5228c5515a43d373d532b176a10a",
+      "conclusion": "supported",
+      "reasoning": "Both commands reapply one saved state.",
+      "limitations": [
+        "Existing listed stash only. No exact staging guarantee.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Contrast successful pop, conflicts and apply outside the stash list.",
+        "results": "Conflicted pop retains the entry and requires manual resolution and drop for removal. An arbitrary stash-like commit cannot demonstrate list retention.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-recover-intent-gitstash",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and Commands pop and apply. Both commands reapply one saved state."
+        }
+      ]
+    },
+    {
+      "id": "path-recover-method",
+      "claim_sha256": "cddd4d6338b44ddf16175857b3196ed89fae88bb57f9991181aae9c8782caa9f",
+      "conclusion": "supported",
+      "reasoning": "The user chooses apply for retention or pop for removal on success.",
+      "limitations": [
+        "Existing listed stash only. No exact staging guarantee.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Contrast successful pop, conflicts and apply outside the stash list.",
+        "results": "Conflicted pop retains the entry and requires manual resolution and drop for removal. An arbitrary stash-like commit cannot demonstrate list retention.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-recover-method-gitstash",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and Commands pop and apply. The user chooses apply for retention or pop for removal on success."
+        }
+      ]
+    },
+    {
+      "id": "path-recover-responsibility",
+      "claim_sha256": "657a6d204b68c6395cdc39c38f6909cc416fcfa6143e265748c7ac4a53dbd5e8",
+      "conclusion": "supported",
+      "reasoning": "Matching tree follows pop and bounds the similar apply route. Removal intent distinguishes pop.",
+      "limitations": [
+        "Existing listed stash only. No exact staging guarantee.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Contrast successful pop, conflicts and apply outside the stash list.",
+        "results": "Conflicted pop retains the entry and requires manual resolution and drop for removal. An arbitrary stash-like commit cannot demonstrate list retention.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-recover-responsibility-gitstash",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and Commands pop and apply. Matching tree follows pop and bounds the similar apply route. Removal intent distinguishes pop."
+        }
+      ]
+    },
+    {
+      "id": "path-recover-success",
+      "claim_sha256": "1ccd8578a66a060c50557acf3d7eebbb1107245634c3004379bdc6456aa786cd",
+      "conclusion": "supported",
+      "reasoning": "Applied changes and checked entry disposition distinguish outcomes. Conflicted pop alone fails.",
+      "limitations": [
+        "Existing listed stash only. No exact staging guarantee.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Contrast successful pop, conflicts and apply outside the stash list.",
+        "results": "Conflicted pop retains the entry and requires manual resolution and drop for removal. An arbitrary stash-like commit cannot demonstrate list retention.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-recover-success-gitstash",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and Commands pop and apply. Applied changes and checked entry disposition distinguish outcomes. Conflicted pop alone fails."
+        }
+      ]
+    },
+    {
+      "id": "path-renew-exception",
+      "claim_sha256": "4e92ce5890133f8642c5742e7222a6fa69426a46b0e536557876713378ade2fc",
+      "conclusion": "supported",
+      "reasoning": "Failure messages and restrictions make a request insufficient. Date basis can affect remaining time. Branch contact is documented for questions.",
+      "limitations": [
+        "February 2023 FAQ for standard renewable loans only. No current policy or promised confirmation mechanism.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check refusal, exact remote thresholds and whether in-person implies staff processing.",
+        "results": "Five overdue items, $100 or fourteen days each rule out both remote routes. Branch availability implies no exemption. The previous delegation and staff responsibility exceeded the FAQ. Reinspection confirms 624b760 removes both.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-renew-exception-renew",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "New York Public Library NYPL-FAQ-20230227 HTTPS original matched the earlier digest. FAQ 361375 answer steps 1-4, telephone and eligibility paragraphs. Failure messages and restrictions make a request insufficient. Date basis can affect remaining time. Branch contact is documented for questions."
+        }
+      ]
+    },
+    {
+      "id": "path-renew-information",
+      "claim_sha256": "3473c9827305ec6097943459b87efc55c9fd012ff654dccb5f8a970d6ca69237",
+      "conclusion": "supported",
+      "reasoning": "The account enables selection. Telephone instructions identify card number and barcode. The item identifies the branch loan without assuming physical presentation.",
+      "limitations": [
+        "February 2023 FAQ for standard renewable loans only. No current policy or promised confirmation mechanism.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check refusal, exact remote thresholds and whether in-person implies staff processing.",
+        "results": "Five overdue items, $100 or fourteen days each rule out both remote routes. Branch availability implies no exemption. The previous delegation and staff responsibility exceeded the FAQ. Reinspection confirms 624b760 removes both.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-renew-information-renew",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "New York Public Library NYPL-FAQ-20230227 HTTPS original matched the earlier digest. FAQ 361375 answer steps 1-4, telephone and eligibility paragraphs. The account enables selection. Telephone instructions identify card number and barcode. The item identifies the branch loan without assuming physical presentation."
+        }
+      ]
+    },
+    {
+      "id": "path-renew-intent",
+      "claim_sha256": "1976845585378e58d9c18bc36713c4492f59e56f74917a25839a5871e05202d0",
+      "conclusion": "supported",
+      "reasoning": "One loan can be renewed online, by telephone or in person.",
+      "limitations": [
+        "February 2023 FAQ for standard renewable loans only. No current policy or promised confirmation mechanism.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check refusal, exact remote thresholds and whether in-person implies staff processing.",
+        "results": "Five overdue items, $100 or fourteen days each rule out both remote routes. Branch availability implies no exemption. The previous delegation and staff responsibility exceeded the FAQ. Reinspection confirms 624b760 removes both.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-renew-intent-renew",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "New York Public Library NYPL-FAQ-20230227 HTTPS original matched the earlier digest. FAQ 361375 answer steps 1-4, telephone and eligibility paragraphs. One loan can be renewed online, by telephone or in person."
+        }
+      ]
+    },
+    {
+      "id": "path-renew-method",
+      "claim_sha256": "ba0ac7c37aeae43d990b73d6ab8e69f755ac909138ed5594a211f73e0bfa25eb",
+      "conclusion": "supported",
+      "reasoning": "Online selection, catalog line assistance and in-person borrower action distinguish channels without assigning a staff role.",
+      "limitations": [
+        "February 2023 FAQ for standard renewable loans only. No current policy or promised confirmation mechanism.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check refusal, exact remote thresholds and whether in-person implies staff processing.",
+        "results": "Five overdue items, $100 or fourteen days each rule out both remote routes. Branch availability implies no exemption. The previous delegation and staff responsibility exceeded the FAQ. Reinspection confirms 624b760 removes both.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-renew-method-renew",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "New York Public Library NYPL-FAQ-20230227 HTTPS original matched the earlier digest. FAQ 361375 answer steps 1-4, telephone and eligibility paragraphs. Online selection, catalog line assistance and in-person borrower action distinguish channels without assigning a staff role."
+        }
+      ]
+    },
+    {
+      "id": "path-renew-responsibility",
+      "claim_sha256": "e67ed3e0c0ef7f93433a9c3e8a26976b73de896c0e26cbd3a13e6a4a7c61b813",
+      "conclusion": "supported",
+      "reasoning": "The borrower chooses materials. Remote limits, holds and remaining allowance are scoped to applicable channels.",
+      "limitations": [
+        "February 2023 FAQ for standard renewable loans only. No current policy or promised confirmation mechanism.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check refusal, exact remote thresholds and whether in-person implies staff processing.",
+        "results": "Five overdue items, $100 or fourteen days each rule out both remote routes. Branch availability implies no exemption. The previous delegation and staff responsibility exceeded the FAQ. Reinspection confirms 624b760 removes both.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-renew-responsibility-renew",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "New York Public Library NYPL-FAQ-20230227 HTTPS original matched the earlier digest. FAQ 361375 answer steps 1-4, telephone and eligibility paragraphs. The borrower chooses materials. Remote limits, holds and remaining allowance are scoped to applicable channels."
+        }
+      ]
+    },
+    {
+      "id": "path-renew-success",
+      "claim_sha256": "836020eda7037a40733d4872255864dd892c784421a80698bc51403fda73dbd2",
+      "conclusion": "supported",
+      "reasoning": "A new date is explicit online. Confirmation of that result for a specified channel operationalizes renewal elsewhere.",
+      "limitations": [
+        "February 2023 FAQ for standard renewable loans only. No current policy or promised confirmation mechanism.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Check refusal, exact remote thresholds and whether in-person implies staff processing.",
+        "results": "Five overdue items, $100 or fourteen days each rule out both remote routes. Branch availability implies no exemption. The previous delegation and staff responsibility exceeded the FAQ. Reinspection confirms 624b760 removes both.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-renew-success-renew",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "New York Public Library NYPL-FAQ-20230227 HTTPS original matched the earlier digest. FAQ 361375 answer steps 1-4, telephone and eligibility paragraphs. A new date is explicit online. Confirmation of that result for a specified channel operationalizes renewal elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "path-restore-exception",
+      "claim_sha256": "fd47e34860aa4dbb963c29f3b18e8641df4ec371b80523d3a3d1e671ba00fa5d",
+      "conclusion": "supported",
+      "reasoning": "Removal warning supports checking source contents before either route.",
+      "limitations": [
+        "Present tracked source and whole working file only.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Test missing source path, staged-only destination and explicit revision.",
+        "results": "Missing paths can remove tracked files. Staged alone targets the index. Neither satisfies working content restoration.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-restore-exception-gitrestore",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and source, staged and worktree options. Removal warning supports checking source contents before either route."
+        }
+      ]
+    },
+    {
+      "id": "path-restore-information",
+      "claim_sha256": "a85f4ed08ad4e332e1fdfb57a273b5794cde1662701f57cc8e914b3054e590aa",
+      "conclusion": "supported",
+      "reasoning": "Path identifies the file and index or named tree supplies content.",
+      "limitations": [
+        "Present tracked source and whole working file only.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Test missing source path, staged-only destination and explicit revision.",
+        "results": "Missing paths can remove tracked files. Staged alone targets the index. Neither satisfies working content restoration.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-restore-information-gitrestore",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and source, staged and worktree options. Path identifies the file and index or named tree supplies content."
+        }
+      ]
+    },
+    {
+      "id": "path-restore-intent",
+      "claim_sha256": "4ad1d7d6f74e6bdebb017cc2f1693e161671e71e55e7e1af2ecdee90227dceef",
+      "conclusion": "supported",
+      "reasoning": "The goal is restoring a file from present content.",
+      "limitations": [
+        "Present tracked source and whole working file only.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Test missing source path, staged-only destination and explicit revision.",
+        "results": "Missing paths can remove tracked files. Staged alone targets the index. Neither satisfies working content restoration.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-restore-intent-gitrestore",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and source, staged and worktree options. The goal is restoring a file from present content."
+        }
+      ]
+    },
+    {
+      "id": "path-restore-method",
+      "claim_sha256": "2bedd3c1651a702d699bf634d70c26b84ff8fb06e6e14597b07d78fa601bf816",
+      "conclusion": "supported",
+      "reasoning": "Users can accept default index or specify a source tree.",
+      "limitations": [
+        "Present tracked source and whole working file only.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Test missing source path, staged-only destination and explicit revision.",
+        "results": "Missing paths can remove tracked files. Staged alone targets the index. Neither satisfies working content restoration.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-restore-method-gitrestore",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and source, staged and worktree options. Users can accept default index or specify a source tree."
+        }
+      ]
+    },
+    {
+      "id": "path-restore-responsibility",
+      "claim_sha256": "e005b55855de1ac98f087e9679571f3810e738765950f3fbd4523626d22d6ffe",
+      "conclusion": "supported",
+      "reasoning": "Source must contain the path and destination must include working tree for this goal.",
+      "limitations": [
+        "Present tracked source and whole working file only.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Test missing source path, staged-only destination and explicit revision.",
+        "results": "Missing paths can remove tracked files. Staged alone targets the index. Neither satisfies working content restoration.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-restore-responsibility-gitrestore",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and source, staged and worktree options. Source must contain the path and destination must include working tree for this goal."
+        }
+      ]
+    },
+    {
+      "id": "path-restore-success",
+      "claim_sha256": "8b637dd3eed6a83016a37c0229b8816f796eaee721e73df1af95af46678e5a61",
+      "conclusion": "supported",
+      "reasoning": "Matching working contents against selected source tests full restoration.",
+      "limitations": [
+        "Present tracked source and whole working file only.",
+        "Documentation only. Forms are editorial. Private inspection and citation, no redistribution or independent corroboration claimed."
+      ],
+      "challenge": {
+        "method": "Test missing source path, staged-only destination and explicit revision.",
+        "results": "Missing paths can remove tracked files. Staged alone targets the index. Neither satisfies working content restoration.",
+        "targeted": true
+      },
+      "assessments": [
+        {
+          "dependency": {
+            "kind": "dependency",
+            "id": "path-restore-success-gitrestore",
+            "revision": 1
+          },
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          },
+          "outcome": "supports",
+          "reasoning": "Git project Git-2.51.0 HTTPS original matched the earlier digest. Description and source, staged and worktree options. Matching working contents against selected source tests full restoration."
+        }
+      ]
+    }
+  ]
+}
