@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "approval": null,
+    "contract": "software-commons/1.0",
+    "dataset": "instrument-range-example",
+    "edition": "1.0.0",
+    "engine": "1.1.1",
+    "rules_edition": "1.0.0",
+    "rules_sha256": "dc8f57ea0c03bbe6dbc39cc47f63dfa948f76a2bbf5f0250d12e5c44ddcbb561",
+    "schema": "example/sensor",
+    "schema_edition": "1.0.0",
+    "schema_sha256": "45bcc9e9a3099fe1e3497b4db5b94f46fa33d370d8d0f51495b8e4043c384d2d",
+    "sha256": "9738fa2f317f6b33cf2def3f9dae65447438c51ab4d6421692e1bc20c52a0bee",
+    "source": "2222222222222222222222222222222222222222"
+  },
+  "cases": 4,
+  "cases_sha256": "c03408264314f32c66e1f0da429539bedda93770d004e086d8b3c9895fe9c432",
+  "interpreter": "1.1.1",
+  "published": false,
+  "report_sha256": null,
+  "selected_bindings": null
+}

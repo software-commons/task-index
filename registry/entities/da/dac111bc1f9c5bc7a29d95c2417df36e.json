@@ -1,0 +1,1 @@
+{"alternative":[],"bindings":["path-receive-exception@1","path-receive-information@1","path-receive-intent@1","path-receive-responsibility@1","path-receive-success@1","structure-receive@1"],"id":"dac111bc1f9c5bc7a29d95c2417df36e","kind":"subgoal","lineage":{},"part":"Record receipt into the input location","requires":[],"state":"active"}

@@ -1,0 +1,670 @@
+{
+  "identity": {
+    "dataset": "task-index",
+    "edition": "1.0.2",
+    "source": "51ded83f525de1e83fc8d4b61541fa9d27d2ca25",
+    "sha256": "37ba0116aaee665b7edef568686271b5404338b0d6cb65af06b1ce2208909723",
+    "engine": "1.1.1",
+    "contract": "software-commons/1.0",
+    "schema": "task-profile",
+    "schema_edition": "2.1.0",
+    "schema_sha256": "b755e8c060e29ab3e1af64565d31556c20d46c9610d8b0ca04194ac31d7c8093",
+    "rules_edition": "2.1.0",
+    "rules_sha256": "09b119a87fdfa4cf9d835087a19bd0f6a36a8b6f2cf2899f9372e4d4803dc057",
+    "approval": null
+  },
+  "task": {
+    "id": "59f1bd4335d149b188d4cfc15db76e3f",
+    "label": "Reconcile invoice receipts",
+    "unit": "one invoice and its receipt set"
+  },
+  "alternatives": [
+    {
+      "id": "3f331da7df0e4e9a98c0ea611265d3ec",
+      "label": "Automatic batch matching for eligible invoices",
+      "status": "unqualified",
+      "preconditions": [
+        "strategy available",
+        "no cost discrepancy with quantity matched",
+        "no quantity discrepancy with cost matched"
+      ],
+      "options": [],
+      "criteria": [
+        "receipt available",
+        "within applicable tolerance",
+        "match executed",
+        "batch matched documents"
+      ],
+      "anyProof": [],
+      "unasserted": [
+        "activity",
+        "anyProof",
+        "authority",
+        "decomposition",
+        "description",
+        "examples",
+        "groups",
+        "methods",
+        "occupationCount",
+        "optional",
+        "options",
+        "parts",
+        "sourceKey",
+        "taskCount"
+      ],
+      "eligibility": "unknown",
+      "evaluation_status": "unqualified"
+    },
+    {
+      "id": "e0cc82b07a4341048a0975ca0b51034e",
+      "label": "Assisted receipt suggestion and confirmation",
+      "status": "unqualified",
+      "preconditions": [
+        "invoice selected",
+        "all receipts unselected"
+      ],
+      "options": [],
+      "criteria": [
+        "receipt available",
+        "within applicable tolerance",
+        "match executed",
+        "suggestion returned",
+        "user confirmed match"
+      ],
+      "anyProof": [],
+      "unasserted": [
+        "activity",
+        "anyProof",
+        "authority",
+        "decomposition",
+        "description",
+        "examples",
+        "groups",
+        "methods",
+        "occupationCount",
+        "optional",
+        "options",
+        "parts",
+        "sourceKey",
+        "taskCount"
+      ],
+      "eligibility": "unknown",
+      "evaluation_status": "unqualified"
+    },
+    {
+      "id": "ef026498c807413e8bbd9d4307a6e773",
+      "label": "Manual receipt selection",
+      "status": "unqualified",
+      "preconditions": [
+        "summary matching available",
+        "receipts selectable"
+      ],
+      "options": [],
+      "criteria": [
+        "receipt available",
+        "within applicable tolerance",
+        "match executed",
+        "selection made by user"
+      ],
+      "anyProof": [],
+      "unasserted": [
+        "activity",
+        "anyProof",
+        "authority",
+        "decomposition",
+        "description",
+        "examples",
+        "groups",
+        "methods",
+        "occupationCount",
+        "options",
+        "parts",
+        "sourceKey",
+        "taskCount"
+      ],
+      "eligibility": "unknown",
+      "evaluation_status": "unqualified"
+    }
+  ],
+  "comparison": {
+    "left": "59f1bd4335d149b188d4cfc15db76e3f",
+    "right": "3033e3606e1f48d8a4f4bb7b14a5ab80",
+    "criteria": {
+      "left": [
+        "receipt available",
+        "within applicable tolerance",
+        "match executed"
+      ],
+      "right": [
+        "manually approved status"
+      ],
+      "equal": false
+    }
+  },
+  "statuses": {
+    "selection": "unqualified",
+    "inspection": "unqualified",
+    "alternatives": "unqualified",
+    "comparison": "unqualified"
+  }
+}
+{
+  "identity": {
+    "dataset": "task-index",
+    "edition": "1.0.2",
+    "source": "51ded83f525de1e83fc8d4b61541fa9d27d2ca25",
+    "sha256": "37ba0116aaee665b7edef568686271b5404338b0d6cb65af06b1ce2208909723",
+    "engine": "1.1.1",
+    "contract": "software-commons/1.0",
+    "schema": "task-profile",
+    "schema_edition": "2.1.0",
+    "schema_sha256": "b755e8c060e29ab3e1af64565d31556c20d46c9610d8b0ca04194ac31d7c8093",
+    "rules_edition": "2.1.0",
+    "rules_sha256": "09b119a87fdfa4cf9d835087a19bd0f6a36a8b6f2cf2899f9372e4d4803dc057",
+    "approval": null
+  },
+  "task": {
+    "id": "2ca2788544d94680a3a2ee324e8990c8",
+    "label": "Verify a test set",
+    "unit": "one selected test set"
+  },
+  "alternatives": [
+    {
+      "id": "46ecb8b5610e43dc987d53d7eb939cc2",
+      "label": "Explicit test options",
+      "status": "unqualified",
+      "preconditions": [
+        "CTest available",
+        "test directory identified",
+        "explicit options available"
+      ],
+      "options": [],
+      "criteria": [
+        "nonempty selection executed",
+        "all selected tests passed",
+        "no execution error",
+        "selection from explicit options"
+      ],
+      "anyProof": [],
+      "unasserted": [
+        "activity",
+        "anyProof",
+        "authority",
+        "decomposition",
+        "description",
+        "examples",
+        "groups",
+        "methods",
+        "occupationCount",
+        "optional",
+        "options",
+        "parts",
+        "sourceKey",
+        "taskCount"
+      ],
+      "eligibility": "unknown",
+      "evaluation_status": "unqualified"
+    },
+    {
+      "id": "6962c86aace74118b49b8dcfd40bed56",
+      "label": "Test preset",
+      "status": "unqualified",
+      "preconditions": [
+        "CTest available",
+        "test preset available"
+      ],
+      "options": [],
+      "criteria": [
+        "nonempty selection executed",
+        "all selected tests passed",
+        "no execution error",
+        "preset used for test run"
+      ],
+      "anyProof": [],
+      "unasserted": [
+        "activity",
+        "anyProof",
+        "authority",
+        "decomposition",
+        "description",
+        "examples",
+        "groups",
+        "methods",
+        "occupationCount",
+        "options",
+        "parts",
+        "sourceKey",
+        "taskCount"
+      ],
+      "eligibility": "unknown",
+      "evaluation_status": "unqualified"
+    }
+  ],
+  "comparison": {
+    "left": "2ca2788544d94680a3a2ee324e8990c8",
+    "right": "02e12a36f49d4e0ba5d7c2de8668dee1",
+    "criteria": {
+      "left": [
+        "nonempty selection executed",
+        "all selected tests passed",
+        "no execution error"
+      ],
+      "right": [
+        "generated tree identified",
+        "build succeeded"
+      ],
+      "equal": false
+    }
+  },
+  "statuses": {
+    "selection": "unqualified",
+    "inspection": "unqualified",
+    "alternatives": "unqualified",
+    "comparison": "unqualified"
+  }
+}
+{
+  "attempt": "example-unknown",
+  "id": "85953caa14324b6e94c37b8f1bbca499",
+  "label": "Privileged manual approval",
+  "identity": {
+    "dataset": "task-index",
+    "edition": "1.0.2",
+    "source": "51ded83f525de1e83fc8d4b61541fa9d27d2ca25",
+    "sha256": "37ba0116aaee665b7edef568686271b5404338b0d6cb65af06b1ce2208909723",
+    "engine": "1.1.1",
+    "contract": "software-commons/1.0",
+    "schema": "task-profile",
+    "schema_edition": "2.1.0",
+    "schema_sha256": "b755e8c060e29ab3e1af64565d31556c20d46c9610d8b0ca04194ac31d7c8093",
+    "rules_edition": "2.1.0",
+    "rules_sha256": "09b119a87fdfa4cf9d835087a19bd0f6a36a8b6f2cf2899f9372e4d4803dc057",
+    "approval": null
+  },
+  "scope": "Fusion-25D",
+  "statuses": {
+    "inspect": "unqualified",
+    "eligible": "unqualified",
+    "complete": "unqualified",
+    "assess": "unqualified"
+  },
+  "evidence": [
+    "path-authorize-exception@1",
+    "path-authorize-information@1",
+    "path-authorize-intent@1",
+    "path-authorize-method@1",
+    "path-authorize-responsibility@1",
+    "path-authorize-success@1"
+  ],
+  "observations": {
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status",
+      "force approval applied"
+    ],
+    "failed": []
+  },
+  "cancelled": false,
+  "eligible": "unknown",
+  "complete": "complete",
+  "assess": "complete",
+  "eligibility_requirements": {
+    "required": [
+      "force approval enabled",
+      "force approval privilege held",
+      "workflow in use"
+    ],
+    "missing": [
+      "force approval privilege held"
+    ],
+    "failed": [],
+    "conflicting": [],
+    "one_of": {
+      "satisfied": [],
+      "failed": [],
+      "missing": []
+    }
+  },
+  "outcome_requirements": {
+    "required": [
+      "force approval applied",
+      "manually approved status"
+    ],
+    "missing": [],
+    "failed": [],
+    "conflicting": [],
+    "one_of": {
+      "satisfied": [],
+      "failed": [],
+      "missing": []
+    }
+  },
+  "eligibleCompleted": false,
+  "notice": "Caller observations only. This result grants no permission or approval."
+}
+{
+  "attempt": "example-denied",
+  "id": "85953caa14324b6e94c37b8f1bbca499",
+  "label": "Privileged manual approval",
+  "identity": {
+    "dataset": "task-index",
+    "edition": "1.0.2",
+    "source": "51ded83f525de1e83fc8d4b61541fa9d27d2ca25",
+    "sha256": "37ba0116aaee665b7edef568686271b5404338b0d6cb65af06b1ce2208909723",
+    "engine": "1.1.1",
+    "contract": "software-commons/1.0",
+    "schema": "task-profile",
+    "schema_edition": "2.1.0",
+    "schema_sha256": "b755e8c060e29ab3e1af64565d31556c20d46c9610d8b0ca04194ac31d7c8093",
+    "rules_edition": "2.1.0",
+    "rules_sha256": "09b119a87fdfa4cf9d835087a19bd0f6a36a8b6f2cf2899f9372e4d4803dc057",
+    "approval": null
+  },
+  "scope": "Fusion-25D",
+  "statuses": {
+    "inspect": "unqualified",
+    "eligible": "unqualified",
+    "complete": "unqualified",
+    "assess": "unqualified"
+  },
+  "evidence": [
+    "path-authorize-exception@1",
+    "path-authorize-information@1",
+    "path-authorize-intent@1",
+    "path-authorize-method@1",
+    "path-authorize-responsibility@1",
+    "path-authorize-success@1"
+  ],
+  "observations": {
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status",
+      "force approval applied"
+    ],
+    "failed": [
+      "force approval privilege held"
+    ]
+  },
+  "cancelled": false,
+  "eligible": "ineligible",
+  "complete": "complete",
+  "assess": "complete",
+  "eligibility_requirements": {
+    "required": [
+      "force approval enabled",
+      "force approval privilege held",
+      "workflow in use"
+    ],
+    "missing": [],
+    "failed": [
+      "force approval privilege held"
+    ],
+    "conflicting": [],
+    "one_of": {
+      "satisfied": [],
+      "failed": [],
+      "missing": []
+    }
+  },
+  "outcome_requirements": {
+    "required": [
+      "force approval applied",
+      "manually approved status"
+    ],
+    "missing": [],
+    "failed": [],
+    "conflicting": [],
+    "one_of": {
+      "satisfied": [],
+      "failed": [],
+      "missing": []
+    }
+  },
+  "eligibleCompleted": false,
+  "notice": "Caller observations only. This result grants no permission or approval."
+}
+{
+  "attempt": "example-contradictory",
+  "id": "85953caa14324b6e94c37b8f1bbca499",
+  "label": "Privileged manual approval",
+  "identity": {
+    "dataset": "task-index",
+    "edition": "1.0.2",
+    "source": "51ded83f525de1e83fc8d4b61541fa9d27d2ca25",
+    "sha256": "37ba0116aaee665b7edef568686271b5404338b0d6cb65af06b1ce2208909723",
+    "engine": "1.1.1",
+    "contract": "software-commons/1.0",
+    "schema": "task-profile",
+    "schema_edition": "2.1.0",
+    "schema_sha256": "b755e8c060e29ab3e1af64565d31556c20d46c9610d8b0ca04194ac31d7c8093",
+    "rules_edition": "2.1.0",
+    "rules_sha256": "09b119a87fdfa4cf9d835087a19bd0f6a36a8b6f2cf2899f9372e4d4803dc057",
+    "approval": null
+  },
+  "scope": "Fusion-25D",
+  "statuses": {
+    "inspect": "unqualified",
+    "eligible": "unqualified",
+    "complete": "unqualified",
+    "assess": "unqualified"
+  },
+  "evidence": [
+    "path-authorize-exception@1",
+    "path-authorize-information@1",
+    "path-authorize-intent@1",
+    "path-authorize-method@1",
+    "path-authorize-responsibility@1",
+    "path-authorize-success@1"
+  ],
+  "observations": {
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status",
+      "force approval applied",
+      "force approval privilege held"
+    ],
+    "failed": [
+      "force approval privilege held"
+    ]
+  },
+  "cancelled": false,
+  "eligible": "conflicting",
+  "complete": "complete",
+  "assess": "complete",
+  "eligibility_requirements": {
+    "required": [
+      "force approval enabled",
+      "force approval privilege held",
+      "workflow in use"
+    ],
+    "missing": [],
+    "failed": [
+      "force approval privilege held"
+    ],
+    "conflicting": [
+      "force approval privilege held"
+    ],
+    "one_of": {
+      "satisfied": [],
+      "failed": [],
+      "missing": []
+    }
+  },
+  "outcome_requirements": {
+    "required": [
+      "force approval applied",
+      "manually approved status"
+    ],
+    "missing": [],
+    "failed": [],
+    "conflicting": [],
+    "one_of": {
+      "satisfied": [],
+      "failed": [],
+      "missing": []
+    }
+  },
+  "eligibleCompleted": false,
+  "notice": "Caller observations only. This result grants no permission or approval."
+}
+{
+  "attempt": "example-supplied",
+  "id": "85953caa14324b6e94c37b8f1bbca499",
+  "label": "Privileged manual approval",
+  "identity": {
+    "dataset": "task-index",
+    "edition": "1.0.2",
+    "source": "51ded83f525de1e83fc8d4b61541fa9d27d2ca25",
+    "sha256": "37ba0116aaee665b7edef568686271b5404338b0d6cb65af06b1ce2208909723",
+    "engine": "1.1.1",
+    "contract": "software-commons/1.0",
+    "schema": "task-profile",
+    "schema_edition": "2.1.0",
+    "schema_sha256": "b755e8c060e29ab3e1af64565d31556c20d46c9610d8b0ca04194ac31d7c8093",
+    "rules_edition": "2.1.0",
+    "rules_sha256": "09b119a87fdfa4cf9d835087a19bd0f6a36a8b6f2cf2899f9372e4d4803dc057",
+    "approval": null
+  },
+  "scope": "Fusion-25D",
+  "statuses": {
+    "inspect": "unqualified",
+    "eligible": "unqualified",
+    "complete": "unqualified",
+    "assess": "unqualified"
+  },
+  "evidence": [
+    "path-authorize-exception@1",
+    "path-authorize-information@1",
+    "path-authorize-intent@1",
+    "path-authorize-method@1",
+    "path-authorize-responsibility@1",
+    "path-authorize-success@1"
+  ],
+  "observations": {
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status",
+      "force approval applied",
+      "force approval privilege held"
+    ],
+    "failed": []
+  },
+  "cancelled": false,
+  "eligible": "eligible",
+  "complete": "complete",
+  "assess": "complete",
+  "eligibility_requirements": {
+    "required": [
+      "force approval enabled",
+      "force approval privilege held",
+      "workflow in use"
+    ],
+    "missing": [],
+    "failed": [],
+    "conflicting": [],
+    "one_of": {
+      "satisfied": [],
+      "failed": [],
+      "missing": []
+    }
+  },
+  "outcome_requirements": {
+    "required": [
+      "force approval applied",
+      "manually approved status"
+    ],
+    "missing": [],
+    "failed": [],
+    "conflicting": [],
+    "one_of": {
+      "satisfied": [],
+      "failed": [],
+      "missing": []
+    }
+  },
+  "eligibleCompleted": true,
+  "notice": "Caller observations only. This result grants no permission or approval."
+}
+{
+  "attempt": "example-cancelled",
+  "id": "85953caa14324b6e94c37b8f1bbca499",
+  "label": "Privileged manual approval",
+  "identity": {
+    "dataset": "task-index",
+    "edition": "1.0.2",
+    "source": "51ded83f525de1e83fc8d4b61541fa9d27d2ca25",
+    "sha256": "37ba0116aaee665b7edef568686271b5404338b0d6cb65af06b1ce2208909723",
+    "engine": "1.1.1",
+    "contract": "software-commons/1.0",
+    "schema": "task-profile",
+    "schema_edition": "2.1.0",
+    "schema_sha256": "b755e8c060e29ab3e1af64565d31556c20d46c9610d8b0ca04194ac31d7c8093",
+    "rules_edition": "2.1.0",
+    "rules_sha256": "09b119a87fdfa4cf9d835087a19bd0f6a36a8b6f2cf2899f9372e4d4803dc057",
+    "approval": null
+  },
+  "scope": "Fusion-25D",
+  "statuses": {
+    "inspect": "unqualified",
+    "eligible": "unqualified",
+    "complete": "unqualified",
+    "assess": "unqualified"
+  },
+  "evidence": [
+    "path-authorize-exception@1",
+    "path-authorize-information@1",
+    "path-authorize-intent@1",
+    "path-authorize-method@1",
+    "path-authorize-responsibility@1",
+    "path-authorize-success@1"
+  ],
+  "observations": {
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status",
+      "force approval applied",
+      "force approval privilege held"
+    ],
+    "failed": []
+  },
+  "cancelled": true,
+  "eligible": "eligible",
+  "complete": "complete",
+  "assess": "cancelled",
+  "eligibility_requirements": {
+    "required": [
+      "force approval enabled",
+      "force approval privilege held",
+      "workflow in use"
+    ],
+    "missing": [],
+    "failed": [],
+    "conflicting": [],
+    "one_of": {
+      "satisfied": [],
+      "failed": [],
+      "missing": []
+    }
+  },
+  "outcome_requirements": {
+    "required": [
+      "force approval applied",
+      "manually approved status"
+    ],
+    "missing": [],
+    "failed": [],
+    "conflicting": [],
+    "one_of": {
+      "satisfied": [],
+      "failed": [],
+      "missing": []
+    }
+  },
+  "eligibleCompleted": false,
+  "notice": "Caller observations only. This result grants no permission or approval."
+}

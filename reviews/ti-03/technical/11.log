@@ -1,0 +1,10 @@
+test_broken_evidence_and_schema (test_knowledge.ActionQualification.test_broken_evidence_and_schema) ... ok
+test_fresh_selection_and_declared_coverage (test_knowledge.ActionQualification.test_fresh_selection_and_declared_coverage) ... ok
+test_invalid_or_partial_cases (test_knowledge.ActionQualification.test_invalid_or_partial_cases) ... ok
+test_only_the_same_active_selection_can_be_used (test_knowledge.ActionQualification.test_only_the_same_active_selection_can_be_used) ... ok
+test_shared_fixture (test_knowledge.ActionQualification.test_shared_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.193s
+
+OK

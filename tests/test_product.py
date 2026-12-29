@@ -71,7 +71,7 @@ class ReleaseTests(unittest.TestCase):
         old = read("history/ti-v1/knowledge/knowledge.json")
         self.assertTrue({r["id"] for r in old["records"]} <= records.keys())
         self.assertEqual(Counter(r["facts"]["kind"]["value"] for r in records.values()),
-                         dict(task=29, intent=332, subgoal=10, method=59))
+                         dict(task=29, intent=332, subgoal=41, method=59))
         pairs = 0
         for key, record in records.items():
             f = {k: x["value"] for k, x in record["facts"].items()}
@@ -170,7 +170,7 @@ class ReleaseTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_mapping(self.doc, mapping, expected_sha256=pin, selected=refs)
         # Synthetic expired receipt. It is never written to the release or trusted for live use.
-        receipt = encode({"status": "approved", "dataset": "task-index", "edition": "1.0.1",
+        receipt = encode({"status": "approved", "dataset": "task-index", "edition": "1.0.2",
                           "engine": "1.1.1", "document": digest(encode(self.doc)), "policy": "0"*64,
                           "report": "0"*64, "review": "0"*64, "evidence": digest(encode(self.doc["evidence"])),
                           "from": "2000-01-01T00:00:00Z", "until": "2000-01-03T00:00:00Z"})
@@ -224,7 +224,27 @@ class ReleaseTests(unittest.TestCase):
                       expected_sha256=operation["mapping_sha256"],
                       selected={(c["id"], c["revision"]) for c in report["claims"]})
 
-    def test_current_decisions(self):
+    def test_ti02_replay(self):
+        doc = read("history/ti-02/knowledge/knowledge.json")
+        prior = Engine(doc)
+        for case in read("history/ti-02/knowledge/cases.json"):
+            answer = prior.run(case["operation"], **case["inputs"])
+            expect = case["expect"]
+            self.assertEqual(answer["status"], expect["status"])
+            if "sha256" in expect:
+                self.assertEqual(digest(encode(answer["value"])), expect["sha256"])
+            else:
+                self.assertEqual(answer["value"], expect["value"])
+
+
+    def test_ti02_decisions(self):
+        import subprocess
+        from io import BytesIO
+        from zipfile import ZipFile
+        base = "8edb6de6d9c8bc3f2a021f5497431ecbac64eca9"
+        archive = ZipFile(BytesIO(subprocess.check_output(["git", "archive", "--format=zip", base], cwd=ROOT)))
+        self.addCleanup(archive.close)
+        doc = read("history/ti-02/knowledge/knowledge.json")
         from datetime import datetime, timezone
         from commons_engine import package_bytes
         from tools.kit import build
@@ -247,8 +267,8 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(science["decision"], "accepted")
         self.assertEqual(operation["decision"], "approve")
         self.assertEqual(technical["decision"], "PASS for technical candidate only")
-        self.assertEqual(science["source_commit"], self.doc["source"])
-        self.assertEqual(operation["source_commit"], self.doc["source"])
+        self.assertEqual(science["source_commit"], doc["source"])
+        self.assertEqual(operation["source_commit"], doc["source"])
         self.assertEqual(technical["head"], "397bc1470cd21f523e2985133f5f6dad5e8a994d")
         releases = ROOT / "sces/releases/ti-02"
         for name, expected in science["sha256"].items():
@@ -260,8 +280,8 @@ class ReleaseTests(unittest.TestCase):
                 path = folder / name[7:]
             else:
                 continue  # External standards are pinned by their own protected workflows.
-            self.assertEqual(digest(path.read_bytes()), expected, name)
-        product = digest(package_bytes(self.doc))
+            self.assertEqual(digest(archive.read(path.relative_to(ROOT).as_posix())), expected, name)
+        product = digest(package_bytes(doc))
         for name, expected in operation["artifacts"].items():
             if name.startswith("../../index/"):
                 path = ROOT / name[12:]
@@ -274,15 +294,117 @@ class ReleaseTests(unittest.TestCase):
                 path = folder / "operation-review" / name
             else:
                 continue  # External engine and policy.
-            self.assertEqual(digest(path.read_bytes()), expected, name)
-        ops = self.doc["rules"]["operations"]
+            self.assertEqual(digest(archive.read(path.relative_to(ROOT).as_posix())), expected, name)
+        ops = doc["rules"]["operations"]
         self.assertEqual(set(operation["operations"]), set(ops))
         for name, verdict in operation["operations"].items():
             self.assertEqual(verdict["decision"], "approve")
             self.assertEqual(verdict["sha256"], digest(encode(ops[name])))
         self.assertEqual(technical["sha256"]["product.zip"], product)
-        self.assertEqual(technical["sha256"]["offline.zip"], digest(build()))
+        self.assertEqual(technical["sha256"]["offline.zip"], "ae75e4b523b74f51fb868741f7c39738b6a8bec0d493bd916ac84a6381d5ad32")
+        report = read("history/ti-02/sces/publication.json")
+        check_mapping(doc, read("history/ti-02/knowledge/mapping.json"),
+                      expected_sha256=operation["artifacts"]["../../index/knowledge/mapping.json"],
+                      selected={(c["id"], c["revision"]) for c in report["claims"]})
+
+    def test_attempts(self):
+        from examples.client import attempt
+        cases = read("research/ti03/expected.json")
+        self.assertEqual(len(cases), 25)
+        for i, c in enumerate(cases):
+            row = self.engine.run("inspect", id=c["label"])["value"]
+            key = row["id"]
+            fields = ("proved", "failed", "cancelled")
+            args = {k: c[k] for k in fields}
+            answer = attempt(self.engine, key, str(i), **args)
+            for field in ("eligible", "complete", "assess", "eligibleCompleted", "cancelled"):
+                self.assertEqual(answer[field], c[field], (i, field))
+            self.assertEqual(answer["id"], key)
+            self.assertEqual(answer["attempt"], str(i))
+            self.assertEqual(answer["evidence"], row["evidence"])
+            self.assertEqual(set(answer["statuses"].values()), {"unqualified"})
+            self.assertEqual(answer["identity"]["sha256"], self.engine.identity["sha256"])
+            for prefix, field in [("eligibility", "preconditions"), ("outcome", "criteria")]:
+                g = answer[prefix + "_requirements"]
+                terms = row["facts"][field]["value"]
+                self.assertEqual(g["missing"], sorted(t for t in terms
+                                 if t not in c["proved"] and t not in c["failed"]))
+                self.assertEqual(g["failed"], sorted(t for t in terms if t in c["failed"]))
+            if i == 2:
+                self.assertEqual(answer["eligibility_requirements"]["conflicting"],
+                                 ["force approval privilege held"])
+        for invalid in (row["label"], row["facts"]["parents"]["value"][0]):
+            with self.assertRaises(ValueError):
+                attempt(self.engine, invalid, "test", **args)
+
+    def test_scoped_decomposition(self):
+        rows = {r["id"]: r for r in self.doc["records"]}
+        previous = read("history/ti-02/knowledge/knowledge.json")
+        old = {r["id"]: r for r in previous["records"]}
+        for key, prior in old.items():
+            for name in ("label", "aliases"):
+                self.assertEqual(rows[key][name], prior[name])
+            for name in ("preconditions", "criteria", "options", "anyProof", "methods"):
+                self.assertEqual(rows[key]["facts"][name]["value"], prior["facts"][name]["value"])
+        empty = {k for k, r in old.items() if r["facts"]["kind"]["value"] == "task"
+                 and not r["facts"]["parts"]["value"]}
+        self.assertEqual(len(empty), 20)
+        def check(key, state, names):
+            facts = rows[key]["facts"]
+            self.assertEqual(facts["decomposition"]["value"], state)
+            parts = self.engine.run("components", id=key)["value"]
+            self.assertEqual(set(parts), set(facts["parts"]["value"]))
+            self.assertEqual({rows[k]["label"] for k in parts}, names)
+            for k in parts:
+                self.assertEqual(rows[k]["facts"]["parents"]["value"], [key])
+        def labels(text):
+            return set() if text in ("", "-", "?") else set(text.split(","))
+        for line in (ROOT / "research/ti03/decisions.psv").read_text(encoding="utf8").splitlines():
+            code, state, shared, routes, _ = line.split("|")
+            ref = f"structure-{code}@1"
+            key, = [k for k in empty if ref in rows[k]["evidence"]]
+            empty.remove(key)
+            check(key, state, labels(shared))
+            methods = read(f"sces/records/claim/path-{code}-method--1.json")
+            names = json.loads(methods["value"])["shared"]["methods"]
+            for name, parts in zip(names, routes.split(";"), strict=True):
+                target, = [k for k in rows[key]["facts"]["methods"]["value"] if rows[k]["label"] == name]
+                check(target, {"?": "incomplete", "-": "atomic"}.get(parts, "documented"), labels(parts))
+        self.assertFalse(empty)
+
+    def test_ti03_decisions(self):
+        from datetime import datetime, timezone
+        from commons_engine import package_bytes
+        from tools.kit import build
+
+        folder = ROOT / "reviews/ti-03"
+        receipt = folder / "manifest.json"
+        self.assertEqual(digest(receipt.read_bytes()), "734a218a267117e81bccbd40b2b98eed3d3d680d7bcaf02416187a8e92653ed5")
+        pins = json.loads(receipt.read_bytes())
+        self.assertEqual(pins["source"], self.doc["source"])
+        for name, expected in pins["inputs"].items():
+            self.assertEqual(digest((ROOT / name).read_bytes()), expected, name)
+        reviewers = set()
+        for name, disposition in pins["verdicts"].items():
+            item = json.loads((folder / name).read_bytes())
+            self.assertEqual(item.get("decision", item.get("verdict")), disposition)
+            self.assertLess(datetime.now(timezone.utc), datetime.fromisoformat(item.get("expires", item.get("expiry"))))
+            reviewers.add(item["execution"].split("/")[0])
+        self.assertEqual(len(reviewers), 3)
+        tech = json.loads((folder / "technical/technical-decision.json").read_bytes())
+        self.assertEqual(tech["head"], pins["head"])
+        self.assertEqual(tech["sha256"]["offline.zip"], pins["offline"])
+        self.assertEqual(tech["sha256"]["product.zip"], pins["product"])
+        op = json.loads((folder / "ops-review/operation-decision.json").read_bytes())
+        self.assertEqual({k: v["sha256"] for k, v in op["verdicts"].items()}, pins["operations"])
+        science = json.loads((folder / "science-review/science-decision.json").read_bytes())
+        self.assertEqual(science["sha256"]["qualification.json"],
+                         pins["inputs"]["sces/releases/ti-03/qualification.json"])
+        self.assertEqual(pins["product"], digest(package_bytes(self.doc)))
+        self.assertEqual(pins["offline"], digest(build()))
+        self.assertEqual(pins["operations"], {k: digest(encode(op))
+                                             for k, op in self.doc["rules"]["operations"].items()})
         report = read("sces/publication.json")
         check_mapping(self.doc, read("knowledge/mapping.json"),
-                      expected_sha256=operation["artifacts"]["../../index/knowledge/mapping.json"],
+                      expected_sha256=pins["inputs"]["knowledge/mapping.json"],
                       selected={(c["id"], c["revision"]) for c in report["claims"]})

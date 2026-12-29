@@ -4,10 +4,10 @@ Task Index describes what a person needs to achieve and which facts establish
 completion. The same outcome can have different methods. Starting a request,
 matching an invoice and recording approval require different evidence.
 
-## Unpublished 1.0.1 candidate
+## Unpublished 1.0.2 candidate
 
 The [offline knowledge document](knowledge/knowledge.json) covers **29 task
-objectives, 59 methods and 10 reusable subgoals**. Another 332 activity records
+objectives, 59 methods and 41 subgoals**. Another 332 activity records
 support discovery. A matching activity title supplies no completion rule.
 Read [the coverage study](research/ti02/results.md), [operation contracts](research/ti02/operations.md)
 and [reproduction instructions](docs/release.md). No approval receipt is included.
@@ -26,7 +26,7 @@ python -m commons_engine knowledge discover --input '{"query":"inventory"}'
 python -m commons_engine knowledge compare --input '{"left":"Keyboard entry","right":"Scanner entry"}'
 python -m commons_engine knowledge eligible --input '{"id":"Scanner entry","proved":["source available","scanner available"],"failed":[]}'
 python -m commons_engine knowledge complete --input '{"id":"Correct the entry","proved":["error identified","error reported to supervisor"],"failed":[]}'
-python ../standard/tools/qualification/knowledge.py knowledge/knowledge.json knowledge/cases.json --index . --report-sha256 9bb3733527d864a420a370fbc1278b636e3a80f9aa9967cad033fc666d2adbde
+python ../standard/tools/qualification/knowledge.py knowledge/knowledge.json knowledge/cases.json --index . --report-sha256 ba30730be16965b381734a33eae4af1201c3786b521fe303bd9d702f6c462347
 ```
 
 The scanner route returns eligible. The correction remains unknown.
@@ -36,7 +36,35 @@ A reader status of unqualified means no active approval was supplied.
 The operation result is in value. A failed condition must be explicit.
 Eligibility cannot prove completion or grant access.
 
-### Migration from TI-01
+### One attempt, three answers
+
+Run the offline client above to see five variations on the same manual
+approval method. The recorded status and action establish observed
+completion in all five. They do not establish permission.
+
+| Privilege evidence | Eligibility | Assessment | eligibleCompleted |
+|---|---|---|---|
+| Missing | unknown | complete | false |
+| Denied | ineligible | complete | false |
+| Both asserted and denied | conflicting | complete | false |
+| Supplied | eligible | complete | true |
+| Supplied, attempt cancelled | eligible | cancelled | false |
+
+The example uses the stable method ID, a caller attempt ID and a single
+snapshot. Review the two requirement reports, including any conflicting
+tokens and untried alternatives. A true result describes the supplied facts.
+It grants no approval. The reader still reports its own qualification status.
+
+### Migration from 1.0.1
+
+All 430 previous identities and their aliases remain stable. Schema and rules
+2.1.0 add decomposition and bounded rule compilation. Inspect each method's
+local parts and its parent's shared parts separately. An empty list carries
+no completeness guarantee. See the [20 decisions](research/ti03/results.md).
+The original edition and client are retained in [history](history/ti-02).
+Replay that full checkout at 8edb6de6d9c8bc3f2a021f5497431ecbac64eca9.
+
+### Migration from TI-01 to TI-02
 
 All 36 original IDs survive. The profile schema and rules both advance to
 2.0.0. `complete` now returns a categorical string. Compare it explicitly

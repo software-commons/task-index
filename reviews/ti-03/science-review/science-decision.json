@@ -1,0 +1,1347 @@
+{
+  "execution": "01a2c36f-95a3-7071-a231-4dfdb5535cc1",
+  "model": "GPT-6",
+  "harness": "Codex Desktop Windows isolated science03. Same model allowed. Separate execution from research and claim review.",
+  "started": "2026-12-29T20:13:34Z",
+  "completed": "2026-12-29T20:19:25Z",
+  "expires": "2027-03-28T00:00:00Z",
+  "verdict": "pass",
+  "scope": "Scientific review only, TI-03 1.0.2 offline preflight, descriptive English snapshots at cutoff. No authorization for publication, live trust or execution.",
+  "source_commit": "51ded83f525de1e83fc8d4b61541fa9d27d2ca25",
+  "cutoff": "2026-12-29T20:12:00Z",
+  "policy_sha256": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+  "scirs": "2db0a594e7dbc50c62659c9e306e9c2e3c48a0da",
+  "sha256": {
+    "claims.json": "f7c9a91415c4fc96db339043cf50deeeabdad07966b21e613b9d3b1f9b9cc493",
+    "qualification.json": "ba30730be16965b381734a33eae4af1201c3786b521fe303bd9d702f6c462347",
+    "product.zip": "1372d51c4b8e8ef8bb4ac2fee4b98f0ef0d0fb66f7e2c282edc74062f5ef4614",
+    "knowledge/knowledge.json": "37ba0116aaee665b7edef568686271b5404338b0d6cb65af06b1ce2208909723",
+    "knowledge/cases.json": "f7db843bdf27ba10bdaf0b7542efeb06964ee6365c742cd84e5b1d4c73f1632c",
+    "knowledge/mapping.json": "af3dcccb73dd553d15a38bb431e9bbb774096e41e52a6482b28758e5471e1bda",
+    "sces/publication.json": "5055d424cb7ccd37511c1b21c5220ee4cb1ca57ffa16afe555a901814adfded5",
+    "research/ti03/decisions.psv": "0ea4eda1ac1b42b60dd84d6a997d4140393ae3d498be732f31a9a8241487b005",
+    "sces/releases/ti-02/qualification.json": "9bb3733527d864a420a370fbc1278b636e3a80f9aa9967cad033fc666d2adbde",
+    "sces/releases/ti-02/claims.json": "9b90b15f59d0eb4f574c482576226450598a251b272112cbfaf475ab04fcbcbd",
+    "NOTICE": "d3e2906a1ce60e16d61836367330dd1b0cf7a3f7ec9729a13e04ee276c9a51f6",
+    "sces/artifacts/ti03/independent.jsonl": "551ec0408678e9dc54038c552d1aa6c3b9f6ba37e6af39209fabbfa5f19ba5b9",
+    "sces/artifacts/ti03/structure.jsonl": "967964ce13d3b58e6a60b6b317ef45b5694354703234844693198cc805d4117f",
+    "science-review/check.py": "5c93b1773e7194fbd7703f27831fd9adf2da4ad975928756b75b188afd469452",
+    "science-review/reopen.jsonl": "7ed9021ec66a89041e2f416c9c317b6b9861fc0a146ad7fe9a9477a843cbc84c"
+  },
+  "endpoints": {
+    "archive": [
+      [
+        "Archive a revision",
+        "atomic",
+        [],
+        [
+          "archive created for selected tree"
+        ]
+      ],
+      [
+        "Write tar archive",
+        "atomic",
+        [],
+        [
+          "archive created for selected tree",
+          "tar archive written"
+        ]
+      ],
+      [
+        "Write zip archive",
+        "atomic",
+        [],
+        [
+          "archive created for selected tree",
+          "zip archive written"
+        ]
+      ]
+    ],
+    "audit": [
+      [
+        "Inspect file access",
+        "atomic",
+        [],
+        [
+          "access list reviewed"
+        ]
+      ],
+      [
+        "Open access details",
+        "atomic",
+        [],
+        [
+          "access list reviewed",
+          "manage access panel inspected"
+        ]
+      ]
+    ],
+    "bank": [
+      [
+        "Save reusable feedback",
+        "shared",
+        [
+          "Identify feedback content for reuse"
+        ],
+        [
+          "comment in account bank"
+        ]
+      ],
+      [
+        "Store an existing work comment",
+        "documented",
+        [
+          "Select an existing work comment"
+        ],
+        [
+          "comment in account bank",
+          "existing comment added"
+        ]
+      ],
+      [
+        "Enter a bank comment directly",
+        "documented",
+        [
+          "Supply new bank comment text"
+        ],
+        [
+          "comment in account bank",
+          "direct text added"
+        ]
+      ]
+    ],
+    "comment": [
+      [
+        "Comment on student work",
+        "shared",
+        [
+          "Prepare feedback text for the student work"
+        ],
+        [
+          "comment posted on work"
+        ]
+      ],
+      [
+        "Write a new comment",
+        "documented",
+        [
+          "Compose original feedback text"
+        ],
+        [
+          "comment posted on work",
+          "new text entered"
+        ]
+      ],
+      [
+        "Choose a comment suggestion",
+        "documented",
+        [
+          "Select a suggested feedback comment"
+        ],
+        [
+          "comment posted on work",
+          "hash suggestion selected"
+        ]
+      ],
+      [
+        "Copy a stored comment",
+        "documented",
+        [
+          "Retrieve a saved comment for pasting"
+        ],
+        [
+          "comment posted on work",
+          "bank comment copied and pasted"
+        ]
+      ]
+    ],
+    "contact": [
+      [
+        "Open an event conversation",
+        "atomic",
+        [],
+        [
+          "conversation interface opened"
+        ]
+      ],
+      [
+        "Open guest chat",
+        "atomic",
+        [],
+        [
+          "conversation interface opened",
+          "chat opened"
+        ]
+      ],
+      [
+        "Compose guest email",
+        "atomic",
+        [],
+        [
+          "conversation interface opened",
+          "email composer opened"
+        ]
+      ]
+    ],
+    "copy": [
+      [
+        "Copy file contents",
+        "method-specific",
+        [],
+        [
+          "destination contains source data"
+        ]
+      ],
+      [
+        "Copy data to an exact filename",
+        "atomic",
+        [],
+        [
+          "destination contains source data",
+          "contents copied via copyfile"
+        ]
+      ],
+      [
+        "Copy into a directory with mode",
+        "documented",
+        [
+          "Copy the source permission mode"
+        ],
+        [
+          "destination contains source data",
+          "copy used with basename",
+          "permission mode copied"
+        ]
+      ],
+      [
+        "Copy with metadata preservation attempt",
+        "documented",
+        [
+          "Attempt preservation of source metadata"
+        ],
+        [
+          "destination contains source data",
+          "copy2 used",
+          "metadata preservation attempted"
+        ]
+      ]
+    ],
+    "diff": [
+      [
+        "Compare repository changes",
+        "atomic",
+        [],
+        [
+          "specified states compared",
+          "difference result observed"
+        ]
+      ],
+      [
+        "Inspect unstaged changes",
+        "atomic",
+        [],
+        [
+          "specified states compared",
+          "difference result observed",
+          "working tree compared to index"
+        ]
+      ],
+      [
+        "Inspect staged changes against commit",
+        "atomic",
+        [],
+        [
+          "specified states compared",
+          "difference result observed",
+          "index compared to commit"
+        ]
+      ],
+      [
+        "Compare two commits",
+        "atomic",
+        [],
+        [
+          "specified states compared",
+          "difference result observed",
+          "two commit trees compared"
+        ]
+      ]
+    ],
+    "dispatch": [
+      [
+        "Record delivery to customer location",
+        "shared",
+        [
+          "Reconcile delivery quantity with demand"
+        ],
+        [
+          "delivery done",
+          "delivery quantity matches demand"
+        ]
+      ],
+      [
+        "Validate direct delivery",
+        "atomic",
+        [],
+        [
+          "delivery done",
+          "delivery quantity matches demand",
+          "direct delivery validated"
+        ]
+      ],
+      [
+        "Validate picking and delivery",
+        "documented",
+        [
+          "Validate picking to the output location"
+        ],
+        [
+          "delivery done",
+          "delivery quantity matches demand",
+          "picking validated",
+          "delivery validated"
+        ]
+      ]
+    ],
+    "draft": [
+      [
+        "Save an assignment draft",
+        "shared",
+        [
+          "Specify the draft assignment title"
+        ],
+        [
+          "draft available in Classwork"
+        ]
+      ],
+      [
+        "Save draft in Classwork",
+        "atomic",
+        [],
+        [
+          "draft available in Classwork",
+          "save draft selected"
+        ]
+      ]
+    ],
+    "filter": [
+      [
+        "Filter a spreadsheet view",
+        "shared",
+        [
+          "Define which spreadsheet rows to display"
+        ],
+        [
+          "matching rows visible",
+          "other rows hidden"
+        ]
+      ],
+      [
+        "Filter by a condition",
+        "documented",
+        [
+          "Set the filter condition"
+        ],
+        [
+          "matching rows visible",
+          "other rows hidden",
+          "condition applied"
+        ]
+      ],
+      [
+        "Filter by selected values",
+        "documented",
+        [
+          "Choose visible filter values"
+        ],
+        [
+          "matching rows visible",
+          "other rows hidden",
+          "value selection applied"
+        ]
+      ]
+    ],
+    "grant": [
+      [
+        "Share a file",
+        "shared",
+        [
+          "Choose file sharing role",
+          "Specify file sharing audience"
+        ],
+        [
+          "intended audience configured",
+          "role applied"
+        ]
+      ],
+      [
+        "Share with named recipients",
+        "documented",
+        [
+          "Identify named file recipients"
+        ],
+        [
+          "intended audience configured",
+          "role applied",
+          "direct share applied"
+        ]
+      ],
+      [
+        "Allow anyone with the link",
+        "documented",
+        [
+          "Copy the public sharing link"
+        ],
+        [
+          "intended audience configured",
+          "role applied",
+          "anyone with link enabled",
+          "link copied"
+        ]
+      ],
+      [
+        "Allow organization link access",
+        "documented",
+        [
+          "Copy the organization sharing link"
+        ],
+        [
+          "intended audience configured",
+          "role applied",
+          "organization link enabled",
+          "link copied"
+        ]
+      ]
+    ],
+    "invite": [
+      [
+        "Invite an event guest",
+        "shared",
+        [
+          "Identify the calendar guest"
+        ],
+        [
+          "event saved with guest"
+        ]
+      ],
+      [
+        "Add a calendar guest",
+        "atomic",
+        [],
+        [
+          "event saved with guest",
+          "guest list updated"
+        ]
+      ]
+    ],
+    "post": [
+      [
+        "Post a class assignment",
+        "shared",
+        [
+          "Prepare the titled class assignment"
+        ],
+        [
+          "assignment posted to class"
+        ]
+      ],
+      [
+        "Assign immediately",
+        "atomic",
+        [],
+        [
+          "assignment posted to class",
+          "immediate posting used"
+        ]
+      ],
+      [
+        "Schedule assignment posting",
+        "documented",
+        [
+          "Record the assignment publication schedule"
+        ],
+        [
+          "assignment posted to class",
+          "schedule saved",
+          "scheduled post executed"
+        ]
+      ]
+    ],
+    "receive": [
+      [
+        "Record goods in warehouse stock",
+        "shared",
+        [
+          "Validate the warehouse receipt"
+        ],
+        [
+          "stock updated",
+          "receipt done"
+        ]
+      ],
+      [
+        "Receive directly to stock",
+        "atomic",
+        [],
+        [
+          "stock updated",
+          "receipt done",
+          "direct receipt validated"
+        ]
+      ],
+      [
+        "Receive via input and internal transfer",
+        "documented",
+        [
+          "Validate the linked internal transfer to stock",
+          "Record receipt into the input location"
+        ],
+        [
+          "stock updated",
+          "receipt done",
+          "receipt validated into input",
+          "internal transfer validated"
+        ]
+      ]
+    ],
+    "recover": [
+      [
+        "Reapply saved changes",
+        "method-specific",
+        [],
+        [
+          "changes applied",
+          "conflicts absent or resolved"
+        ]
+      ],
+      [
+        "Apply and retain stash",
+        "atomic",
+        [],
+        [
+          "changes applied",
+          "conflicts absent or resolved",
+          "stash retained"
+        ]
+      ],
+      [
+        "Pop stash successfully",
+        "documented",
+        [
+          "Remove the successfully applied stash entry"
+        ],
+        [
+          "changes applied",
+          "conflicts absent or resolved",
+          "entry removed after successful application"
+        ]
+      ]
+    ],
+    "renew": [
+      [
+        "Renew a library loan",
+        "incomplete",
+        [],
+        [
+          "new due date confirmed"
+        ]
+      ],
+      [
+        "Renew selected items online",
+        "documented",
+        [
+          "Select the loan for online renewal"
+        ],
+        [
+          "new due date confirmed",
+          "new date in status column"
+        ]
+      ],
+      [
+        "Request renewal by telephone",
+        "incomplete",
+        [],
+        [
+          "new due date confirmed",
+          "phone renewal confirmed"
+        ]
+      ],
+      [
+        "Renew at a branch",
+        "incomplete",
+        [],
+        [
+          "new due date confirmed",
+          "branch renewal confirmed"
+        ]
+      ]
+    ],
+    "response": [
+      [
+        "Check event responses",
+        "atomic",
+        [],
+        [
+          "guest response list reviewed"
+        ]
+      ],
+      [
+        "Review recorded RSVPs",
+        "atomic",
+        [],
+        [
+          "guest response list reviewed",
+          "event guest statuses inspected"
+        ]
+      ]
+    ],
+    "restore": [
+      [
+        "Restore working file content",
+        "atomic",
+        [],
+        [
+          "working file matches selected source"
+        ]
+      ],
+      [
+        "Restore working file from index",
+        "atomic",
+        [],
+        [
+          "working file matches selected source",
+          "default index source used"
+        ]
+      ],
+      [
+        "Restore working file from a revision",
+        "atomic",
+        [],
+        [
+          "working file matches selected source",
+          "explicit tree source used"
+        ]
+      ]
+    ],
+    "sort": [
+      [
+        "Sort spreadsheet rows",
+        "shared",
+        [
+          "Define primary sort column and direction"
+        ],
+        [
+          "target rows in requested order"
+        ]
+      ],
+      [
+        "Sort a selected range",
+        "documented",
+        [
+          "Select the target cell range"
+        ],
+        [
+          "target rows in requested order",
+          "range sort applied"
+        ]
+      ],
+      [
+        "Sort an entire sheet",
+        "atomic",
+        [],
+        [
+          "target rows in requested order",
+          "sheet sort applied"
+        ]
+      ]
+    ],
+    "submit": [
+      [
+        "Submit classwork",
+        "method-specific",
+        [],
+        [
+          "assignment status turned in"
+        ]
+      ],
+      [
+        "Confirm turn in",
+        "atomic",
+        [],
+        [
+          "assignment status turned in",
+          "turn in confirmed"
+        ]
+      ],
+      [
+        "Submit a quiz as the only work",
+        "documented",
+        [
+          "Complete the assigned quiz form"
+        ],
+        [
+          "assignment status turned in",
+          "quiz form submitted"
+        ]
+      ],
+      [
+        "Confirm mark as done",
+        "atomic",
+        [],
+        [
+          "assignment status turned in",
+          "mark as done confirmed"
+        ]
+      ]
+    ]
+  },
+  "assessments": {
+    "structure-archive": {
+      "sha256": "19e3d4c10bba429205143feea73c17beba55c860118fa8335144e754316473b0",
+      "scope": {
+        "edition": "Git-2.51.0",
+        "language": "en",
+        "procedure": "task-archive",
+        "role": "repository-user"
+      },
+      "challenge": "One tree archive per format. Extraction and additional compression are outside scope.",
+      "bindings": [
+        {
+          "id": "structure-archive-gitarchive",
+          "source": {
+            "id": "gitarchive",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Description, format, output and Examples",
+          "sha256": "400e9dfedc85a52762c047bf281816f89e22f65a47b0713ade0341529053bd9d",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-audit": {
+      "sha256": "aa2cdac25938de38bcf9a206018ac403fb049159724ee5d230c5e28b2b30fcd0",
+      "scope": {
+        "edition": "Google-drive-desktop-20261229",
+        "language": "en",
+        "procedure": "task-audit",
+        "role": "file-user"
+      },
+      "challenge": "Manage access reveals the list. Navigation has no separate result.",
+      "bindings": [
+        {
+          "id": "structure-audit-drive",
+          "source": {
+            "id": "drive",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Find who has access",
+          "sha256": "1b39da096c33a5e4e0edb108c0c1fb1b9c8aaf8b522c169447c5fd9ed1c596fe",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-bank": {
+      "sha256": "a5606ccbd42e48fd8c0ab6ed9e401133f29a853273a87296d31bf8470587a8ae",
+      "scope": {
+        "edition": "Google-feedback-desktop-20261229",
+        "language": "en",
+        "procedure": "task-bank",
+        "role": "teacher"
+      },
+      "challenge": "Existing and direct comments both specify content. Storing does not post.",
+      "bindings": [
+        {
+          "id": "structure-bank-feedback",
+          "source": {
+            "id": "feedback",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Add and save comments to use later",
+          "sha256": "dcba2948e264e1b42859852b4046c2455e6c98451ff83f29d08144b9d55cc57b",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-comment": {
+      "sha256": "12a6db88be58deae2f701a016308042bab896aab4d9a941af949bf897505c5a5",
+      "scope": {
+        "edition": "Google-feedback-desktop-20261229",
+        "language": "en",
+        "procedure": "task-comment",
+        "role": "teacher"
+      },
+      "challenge": "Entered text, selected hash suggestion or pasted copy supplies content. Posting on work differs from student visibility.",
+      "bindings": [
+        {
+          "id": "structure-comment-feedback",
+          "source": {
+            "id": "feedback",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Add comments to student work and Find and use a comment in the comment bank",
+          "sha256": "dcba2948e264e1b42859852b4046c2455e6c98451ff83f29d08144b9d55cc57b",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-contact": {
+      "sha256": "6aacb411735af06618d8336ce5c65c502dd3b8ccda196e7eff94510e9668df03",
+      "scope": {
+        "edition": "Google-invite-desktop-20261229",
+        "language": "en",
+        "procedure": "task-contact",
+        "role": "event-participant"
+      },
+      "challenge": "Opening email or chat is enough. Chat has distinct administrator and account limits. Neither proves delivery.",
+      "bindings": [
+        {
+          "id": "structure-contact-invite",
+          "source": {
+            "id": "invite",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Email or chat with invited guests",
+          "sha256": "17447538231091b21ba8f395054825db2d775626c6e1e61800d5978674544f59",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-copy": {
+      "sha256": "54ca942f36780341303e9b4529b14bbeb452b7b67afe31e589c980add485b6db",
+      "scope": {
+        "edition": "Python-3.12.16",
+        "language": "en",
+        "procedure": "task-copy",
+        "role": "file-operator"
+      },
+      "challenge": "copyfile concerns bytes, copy adds permission mode and copy2 attempts metadata. No universal metadata success.",
+      "bindings": [
+        {
+          "id": "structure-copy-files",
+          "source": {
+            "id": "files",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "File copying warning and copyfile, copy, copy2",
+          "sha256": "b37fe0eeaeef76489a815631704bdb4d3fe2154bebdf393b8259febf25628b55",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-diff": {
+      "sha256": "acbeb9cf4463a7a2639464d089f53d114277168a3ae7efccd08854702fe3d472",
+      "scope": {
+        "edition": "Git-2.51.0",
+        "language": "en",
+        "procedure": "task-diff",
+        "role": "repository-user"
+      },
+      "challenge": "Working versus index, index versus commit and two-tree comparison each form one result even on equal content.",
+      "bindings": [
+        {
+          "id": "structure-diff-gitdiff",
+          "source": {
+            "id": "gitdiff",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Description, default, cached and two commit forms",
+          "sha256": "929703cf047c7cfe06f81e397fe77480f7a146e2673dd19208e7b45e65cc8371",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-dispatch": {
+      "sha256": "8a0174f204f296c4385b2f1a90b19673bf8ec34ee0add8e698ea3b35f5bf9a27",
+      "scope": {
+        "edition": "Odoo-19.0",
+        "language": "en",
+        "procedure": "task-dispatch",
+        "role": "warehouse-operator"
+      },
+      "challenge": "Full quantity reconciled to demand in both. Picking to output alone fails delivery. Neither demonstrates customer custody.",
+      "bindings": [
+        {
+          "id": "structure-dispatch-one",
+          "source": {
+            "id": "one",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Deliver goods directly, Create sales order and Process delivery",
+          "sha256": "1777d97591396d44ad85b8b72fb3e9b09e1da87a71de2e7b4265ba318c9f83a4",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        },
+        {
+          "id": "structure-dispatch-two",
+          "source": {
+            "id": "two",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Process picking and Process delivery",
+          "sha256": "6b0d5c53555a51a6f5f9f0649eb74314dbc1fdeab648b4d1c0ae6680f7c21e9d",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-draft": {
+      "sha256": "9f2530eac3210bc5e30c62e6b129636886e73b975784cfb6a8e54e36e5131f84",
+      "scope": {
+        "edition": "Google-assign-desktop-20261229",
+        "language": "en",
+        "procedure": "task-draft",
+        "role": "teacher"
+      },
+      "challenge": "Creation procedure supplies the title before the draft choice. No class posting required.",
+      "bindings": [
+        {
+          "id": "structure-draft-assign",
+          "source": {
+            "id": "assign",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Save an assignment as a draft",
+          "sha256": "e45b9039bd301c6a4dea3910caf88ac9fdaa9f62b2f8ed595bf09fad48cc6ccb",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-filter": {
+      "sha256": "220be3fd8753e8cabe5a6a5bca483b5fc326a71d709144880234fbc64e4132a2",
+      "scope": {
+        "edition": "Google-sheet-desktop-20261229",
+        "language": "en",
+        "procedure": "task-filter",
+        "role": "spreadsheet-user"
+      },
+      "challenge": "Condition and value exclusions each encode a visibility choice. No saved view or deletion inferred.",
+      "bindings": [
+        {
+          "id": "structure-filter-sheet",
+          "source": {
+            "id": "sheet",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Create a filter, troubleshooting and filter by condition or values",
+          "sha256": "b75cf934423f7670758c6db8195a827f8a54f4789d4c0f33bb0ca50516b36e3d",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-grant": {
+      "sha256": "fd4f770bd9fc9bf5d4cb89b356a2f2144c652881e0e5ca2c34e4e5abeea29e67",
+      "scope": {
+        "edition": "Google-drive-desktop-20261229",
+        "language": "en",
+        "procedure": "task-grant",
+        "role": "file-sharer"
+      },
+      "challenge": "Audience and role apply in named and both link forms. Only links include copy and this does not establish receipt.",
+      "bindings": [
+        {
+          "id": "structure-grant-drive",
+          "source": {
+            "id": "drive",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Permissions and inheritance, Share with specific people or groups and Allow general access",
+          "sha256": "1b39da096c33a5e4e0edb108c0c1fb1b9c8aaf8b522c169447c5fd9ed1c596fe",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-invite": {
+      "sha256": "e3bb411e6cc8b7dcf35b2fb9dcc3b6b30806fc3fe3471d97141574d8ecf97038",
+      "scope": {
+        "edition": "Google-invite-desktop-20261229",
+        "language": "en",
+        "procedure": "task-invite",
+        "role": "organizer"
+      },
+      "challenge": "Choosing a guest precedes saving. Optional availability checks and reply are outside the endpoint.",
+      "bindings": [
+        {
+          "id": "structure-invite-invite",
+          "source": {
+            "id": "invite",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Add guests, Save and Fix issues when a guest does not receive an invitation",
+          "sha256": "17447538231091b21ba8f395054825db2d775626c6e1e61800d5978674544f59",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-post": {
+      "sha256": "5770f321b20a559baddbc39f7e174f12b3d7feb120ccdac6be6283045d4da426",
+      "scope": {
+        "edition": "Google-assign-desktop-20261229",
+        "language": "en",
+        "procedure": "task-post",
+        "role": "teacher"
+      },
+      "challenge": "Title creation applies to both. Saving a schedule can precede execution and cannot prove posting.",
+      "bindings": [
+        {
+          "id": "structure-post-assign",
+          "source": {
+            "id": "assign",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Create an assignment and Post, schedule or save a draft",
+          "sha256": "e45b9039bd301c6a4dea3910caf88ac9fdaa9f62b2f8ed595bf09fad48cc6ccb",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-receive": {
+      "sha256": "635b8e8633f6af8629177cdf0609586818737247a9d65cee91ab9883ddc41cf9",
+      "scope": {
+        "edition": "Odoo-19.0",
+        "language": "en",
+        "procedure": "task-receive",
+        "role": "warehouse-operator"
+      },
+      "challenge": "One step validates directly. Two-step receipt Done at WH/Input still requires validating the associated transfer to WH/Stock. Input recording can realize shared validation without a second receipt.",
+      "bindings": [
+        {
+          "id": "structure-receive-one",
+          "source": {
+            "id": "one",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Receive goods directly, Create purchase order and Process receipt",
+          "sha256": "1777d97591396d44ad85b8b72fb3e9b09e1da87a71de2e7b4265ba318c9f83a4",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        },
+        {
+          "id": "structure-receive-two",
+          "source": {
+            "id": "two",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Process receipt and Process internal transfer",
+          "sha256": "6b0d5c53555a51a6f5f9f0649eb74314dbc1fdeab648b4d1c0ae6680f7c21e9d",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-recover": {
+      "sha256": "49fc4b7a4e9a3af769d3044ee4e791ccea8b1b8866ffa85a2ff86583eec20dd8",
+      "scope": {
+        "edition": "Git-2.51.0",
+        "language": "en",
+        "procedure": "task-recover",
+        "role": "repository-user"
+      },
+      "challenge": "Successful pop removes the entry. Apply retains it. A conflict can leave it present and remediation is conditional.",
+      "bindings": [
+        {
+          "id": "structure-recover-gitstash",
+          "source": {
+            "id": "gitstash",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Description and Commands pop and apply",
+          "sha256": "0e5c34c07fa67b535b06169ed97d7eba5ced805a2d657176492c9f91f8da443f",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-renew": {
+      "sha256": "c2b232dee7aa467d8f6040e5a18a8071fbfbbc1e540673250bbd2f9804b56cd8",
+      "scope": {
+        "edition": "NYPL-FAQ-20230227",
+        "language": "en",
+        "procedure": "task-renew",
+        "role": "library-borrower"
+      },
+      "challenge": "Selected online renewal requires choosing a loan, unlike Renew All. Telephone credentials do not specify the procedure. Branch and telephone intermediate states remain unknown. New date is a result, not proof of permission.",
+      "bindings": [
+        {
+          "id": "structure-renew-renew",
+          "source": {
+            "id": "renew",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "FAQ 361375 answer steps 1-4, telephone and eligibility paragraphs",
+          "sha256": "c919bdb57f7fedfbd07e05c00d3f2054a5336be26e08dc7739232b98d4526956",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-response": {
+      "sha256": "45c01aa37b0dfc18354496aca5cf8143682fab4d73adf4fc1cf22da5211272be",
+      "scope": {
+        "edition": "Google-invite-desktop-20261229",
+        "language": "en",
+        "procedure": "task-response",
+        "role": "organizer"
+      },
+      "challenge": "The list can be reviewed without positive RSVPs.",
+      "bindings": [
+        {
+          "id": "structure-response-invite",
+          "source": {
+            "id": "invite",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Check who has responded to your event",
+          "sha256": "17447538231091b21ba8f395054825db2d775626c6e1e61800d5978674544f59",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-restore": {
+      "sha256": "cde7aafb01d03b6d8292cb4501093c8a071a1aa76e9d5052dfa1ea6114d21173",
+      "scope": {
+        "edition": "Git-2.51.0",
+        "language": "en",
+        "procedure": "task-restore",
+        "role": "repository-user"
+      },
+      "challenge": "One working file from index or explicit revision, excluding staged changes. Selection of a source is a parameter.",
+      "bindings": [
+        {
+          "id": "structure-restore-gitrestore",
+          "source": {
+            "id": "gitrestore",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Description and source, staged and worktree options",
+          "sha256": "52ce5fdd6921705f570f4042163124764b5c7573596b33abcd569eefc2e196b6",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-sort": {
+      "sha256": "5fade7b86ac2d0e7772730ed9cd7a2191a93544e3d4e790c0ebe17ff86b99153",
+      "scope": {
+        "edition": "Google-sheet-desktop-20261229",
+        "language": "en",
+        "procedure": "task-sort",
+        "role": "spreadsheet-user"
+      },
+      "challenge": "Primary column and direction apply even to sheet sort. Range selection is local and further keys optional.",
+      "bindings": [
+        {
+          "id": "structure-sort-sheet",
+          "source": {
+            "id": "sheet",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Sort data in alphabetical or numerical order and Sort an entire sheet",
+          "sha256": "b75cf934423f7670758c6db8195a827f8a54f4789d4c0f33bb0ca50516b36e3d",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    },
+    "structure-submit": {
+      "sha256": "3abc378eeb78b4da3a086b2aae7c14fea3058dfea1b3a0d73f8eb1a1e2b5ddf7",
+      "scope": {
+        "edition": "Google-turnin-desktop-20261229",
+        "language": "en",
+        "procedure": "task-submit",
+        "role": "student"
+      },
+      "challenge": "Only sole-work quiz submission suffices on the quiz route. More work defeats this inference. Both manual confirmations can change status without a quiz.",
+      "bindings": [
+        {
+          "id": "structure-submit-turnin",
+          "source": {
+            "id": "turnin",
+            "kind": "source",
+            "revision": 1
+          },
+          "section": "Turn in an assignment, quiz, Mark as done and Unsubmit",
+          "sha256": "54de40608bea829f58a1617a3f69510ae16b6e814fce62b0739db79ef3b45ba7",
+          "checks": {
+            "authenticity": "pass",
+            "integrity": "pass",
+            "relevance": "pass",
+            "interpretation": "pass",
+            "applicability": "pass",
+            "contradiction": "pass"
+          }
+        }
+      ]
+    }
+  },
+  "findings": [
+    "195 selected claims identical to TI-02 including dependencies and prior reviews. Reuse frozen determinations only. 20 method projections replaced for this edition. 430 verification hashes and 536 phase bindings checked against traces. 21 sources reopened with original capture metadata. Changed profiles agree with official publisher locations, cited text and snapshot hashes. No independent corroboration inferred from shared lineage.",
+    "10 shared, 3 method-specific, 6 atomic and 1 incomplete. Local states 21 atomic, 19 documented, 2 incomplete. 31 linked parts. Parent requirements remain applicable. Routes joined by identity, not package order. Nine earlier objective states remain unasserted. Empty fields never establish absence.",
+    "Oracle force approval requires privilege and enabling the option. A manually approved result can be observed independently of eligibility. No operation certification here.",
+    "Original synthesis and citation only for procedure documents. NOTICE credits O*NET editions, modifications and nonendorsement under CC BY 4.0. Carry attribution and terms with transfers. Standalone zip contains only knowledge.json. Do not redistribute source pages or infer rights to excluded content."
+  ],
+  "limits": [
+    "No live reacquisition, remote attestation, independent census rerun, workflow ordering, legal opinion, runtime behavior or protected CI decision. Historical replay does not refresh authority. Snapshot identity rests on retained tool captures.",
+    "Recheck changed bytes, inputs, scope, editions, evidence, contradictions, challenges, rights, policy, interpreter or expiry. No automatic transfer to new source commits, editions or downstream approvals."
+  ],
+  "replay": "python work/follow/science-review/check.py from workspace with original inputs. Initial checker assumptions corrected for policy pseudoentry and unordered method identifiers."
+}

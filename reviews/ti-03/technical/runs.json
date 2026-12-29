@@ -1,0 +1,107 @@
+[
+  {
+    "cwd": "one",
+    "cmd": "tools/check.py",
+    "exit": 0,
+    "seconds": 0.68,
+    "output_sha256": "a7195fb7d0c27d6b4e04f219d3273af6ab644b5d08c0482e0d6466bb00984aa2"
+  },
+  {
+    "cwd": "one",
+    "cmd": "-m tools.production ../one.zip",
+    "exit": 0,
+    "seconds": 10.12,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "cwd": "one",
+    "cmd": "-m tools.kit ../one-kit.zip",
+    "exit": 0,
+    "seconds": 19.26,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "cwd": "one",
+    "cmd": "-m unittest discover -s tests -v",
+    "exit": 0,
+    "seconds": 49.03,
+    "output_sha256": "a7fa05a5a64d19549822be3a51e1b1a1cc6a49d3d9fc55c893166678cfea2e40"
+  },
+  {
+    "cwd": "one",
+    "cmd": "tools/build.py ../fixture.zip",
+    "exit": 0,
+    "seconds": 0.68,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "cwd": "one",
+    "cmd": "examples/client.py ../fixture.zip",
+    "exit": 0,
+    "seconds": 0.32,
+    "output_sha256": "871c40f7e72799684e4c5ebf480fe2b4a347c11ecdc3b64a4052a9a41fe482df"
+  },
+  {
+    "cwd": "one",
+    "cmd": "../../../standard/tools/qualification/knowledge.py ../fixture.zip tests/fixtures/cases.json --fixture",
+    "exit": 0,
+    "seconds": 0.72,
+    "output_sha256": "df07ceec113faceb4a30362885c63453219963c1a275ea8e5eb12f5f912e0236"
+  },
+  {
+    "cwd": "one",
+    "cmd": "../../../standard/tools/qualification/knowledge.py knowledge/knowledge.json knowledge/cases.json --index . --report-sha256 ba30730be16965b381734a33eae4af1201c3786b521fe303bd9d702f6c462347",
+    "exit": 0,
+    "seconds": 11.79,
+    "output_sha256": "51f38e2289197b879e61ac8fa43b933b7c4c525275f1f5081b8b11baf0effabf"
+  },
+  {
+    "cwd": "one",
+    "cmd": "examples/client.py ../one.zip",
+    "exit": 0,
+    "seconds": 0.67,
+    "output_sha256": "4efd28e26a7ad4fdcbf69ca86bdf0bc72afd541b091853e688a1dfc3a47b5878"
+  },
+  {
+    "cwd": "two",
+    "cmd": "-m tools.production ../two.zip",
+    "exit": 0,
+    "seconds": 7.52,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "cwd": "two",
+    "cmd": "-m tools.kit ../two-kit.zip",
+    "exit": 0,
+    "seconds": 13.56,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "cwd": "../../standard",
+    "cmd": "-m unittest discover -s tests/knowledge -v",
+    "exit": 0,
+    "seconds": 0.85,
+    "output_sha256": "94b13c28d10894329d4eed02ae803dc3b54bf5c46ec7e561c6a71633d8e1cca3"
+  },
+  {
+    "cwd": "../../standard",
+    "cmd": "tools/qualification/knowledge.py knowledge/v1/example knowledge/v1/example/cases.json --fixture",
+    "exit": 0,
+    "seconds": 0.64,
+    "output_sha256": "0ccaf411f8fbcef5dd1d8d3a6f31f1e07858e7a59d50458582553eb7be8faef9"
+  },
+  {
+    "cwd": ".",
+    "cmd": "../../policy/tools/sces/validate.py --policy-only",
+    "exit": 0,
+    "seconds": 0.62,
+    "output_sha256": "c28fb7dc1b0bf50459910bbcaa503b8e57f88d241082d7db9ae39eaff59f8e3a"
+  },
+  {
+    "cwd": ".",
+    "cmd": "batch.py",
+    "exit": 0,
+    "seconds": 7.33,
+    "output_sha256": "9daad322b33eabfb3897735f8647ab2c43a7eb0489ed9a669b97bc1573c9ee78"
+  }
+]

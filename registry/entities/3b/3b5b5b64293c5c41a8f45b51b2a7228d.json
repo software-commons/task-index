@@ -1,0 +1,1 @@
+{"alternative":[],"bindings":["path-recover-exception@1","path-recover-information@1","path-recover-intent@1","path-recover-responsibility@1","path-recover-success@1","structure-recover@1"],"id":"3b5b5b64293c5c41a8f45b51b2a7228d","kind":"subgoal","lineage":{},"part":"Remove the successfully applied stash entry","requires":[],"state":"active"}

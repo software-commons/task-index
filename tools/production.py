@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PREDICATES = set("intent responsibility information success exception method".split())
 FIELDS = {
     "string": "kind state unit outcome initiator accountable trigger authority object output scope "
-              "domain form sourceKey activity description",
+              "domain form sourceKey activity description decomposition",
     "strings": "inputs preconditions optional criteria blockers remedies harms methods parts parents "
                "options anyProof patterns examples groups unasserted",
     "integer": "occupationCount taskCount",
@@ -70,7 +70,7 @@ def load_registry():
 def check_coverage(rows, selected):
     coverage = read("registry/coverage/current.json")
     validator("coverage").validate(coverage)
-    snapshot = f"registry/coverage/snapshots/ti-02.json"
+    snapshot = f"registry/coverage/snapshots/ti-03.json"
     require(read(snapshot) == coverage, "coverage snapshot mismatch")
     validate = validator("candidate").validate
     counts = Counter()
@@ -124,8 +124,10 @@ def project(row, selected, rows, parents):
             values[ref] = parse(selected[ref]["value"].encode())
         require(set(groups) == PREDICATES, f"incomplete profile {key}")
         if kind == "subgoal":
-            require(parents[key] and all(label in values[r]["shared"]["parts"]
-                                        for r in groups["method"]), "unbound component")
+            require(parents[key] and all(
+                label in values[r]["shared"]["parts"] or
+                any(label in path.get("localParts", []) for path in values[r]["routes"])
+                for r in groups["method"]), "unbound component")
         else:
             require(len(basis) == len(PREDICATES) and
                     len({selected[b]["subject"] for b in basis}) == 1, "mixed procedure")
@@ -144,7 +146,11 @@ def project(row, selected, rows, parents):
                     add(name, value, refs)
                 if route is not None:
                     for name, value in data["routes"][route].items():
-                        if name == "anyCondition":
+                        if name == "localParts":
+                            continue  # Validated as identity links below.
+                        if name == "localDecomposition":
+                            add("decomposition", value, refs)
+                        elif name == "anyCondition":
                             add("options", value + data["routes"][route]["anyChange"], refs)
                         elif name not in {"label", "aliases", "criteria", "anyChange"}:
                             add(name, value, refs)
@@ -159,9 +165,15 @@ def project(row, selected, rows, parents):
             if route is None:
                 add("output", facts["outcome"]["value"], groups["intent"])
             for rel, field in [("requires", "parts"), ("alternative", "methods")]:
+                structure = values[groups["method"][0]]
                 if route is None:
-                    require(sorted(rows[t]["part"] for t in row[rel]) ==
-                            sorted(values[groups["method"][0]]["shared"][field]), "missing path")
+                    expected = structure["shared"][field]
+                elif rel == "requires":
+                    expected = structure["routes"][route].get("localParts", [])
+                else:
+                    expected = []
+                require(sorted(rows[t]["part"] for t in row[rel]) == sorted(expected),
+                        "missing or misplaced component")
                 add(field, sorted(row[rel]), groups["method"])
                 for target in row[rel]:
                     require(set(basis) <= set(rows[target]["bindings"]), "unbound component")
@@ -183,7 +195,7 @@ def compile_product():
             and all(report[k] == v for k, v in publication.items()), "wrong selection")
     require(not (ROOT / "sces/advisories" / (release + ".json")).exists(), "withdrawn")
     selected = {}
-    ledger = {"policy": dict(status="policy", locator="TI-02/decision-policy", revision="2")}
+    ledger = {"policy": dict(status="policy", locator="TI-03/decision-policy", revision="3")}
     for ref in report["claims"]:
         name = ref["id"]
         rev = str(ref["revision"])
@@ -208,7 +220,7 @@ def compile_product():
     doc = dict(contract="software-commons/1.0", dataset=report["dataset"], edition=report["dataset_version"],
                source=report["source_commit"], requires=sorted({op["kind"] for op in ops.values()}),
                schema=dict(id="task-profile", edition=report["schema_version"], fields=TYPES),
-               rules=dict(edition="2.0.0", operations=ops), evidence=ledger, records=records,
+               rules=dict(edition="2.1.0", operations=ops), evidence=ledger, records=records,
                coverage=dict(scope=report["scope"], limitations=report["limitations"],
                              exclusions=dict(rank="No measured cost or preference evidence",
                                              compose="No ordered workflow or document generation")))

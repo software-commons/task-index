@@ -1,0 +1,427 @@
+[
+  {
+    "label": "Privileged manual approval",
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status",
+      "force approval applied"
+    ],
+    "failed": [],
+    "cancelled": false,
+    "eligible": "unknown",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Privileged manual approval",
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status",
+      "force approval applied"
+    ],
+    "failed": [
+      "force approval privilege held"
+    ],
+    "cancelled": false,
+    "eligible": "ineligible",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Privileged manual approval",
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status",
+      "force approval applied",
+      "force approval privilege held"
+    ],
+    "failed": [
+      "force approval privilege held"
+    ],
+    "cancelled": false,
+    "eligible": "conflicting",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Privileged manual approval",
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status",
+      "force approval applied",
+      "force approval privilege held"
+    ],
+    "failed": [],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": true
+  },
+  {
+    "label": "Privileged manual approval",
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status",
+      "force approval applied",
+      "force approval privilege held"
+    ],
+    "failed": [],
+    "cancelled": true,
+    "eligible": "eligible",
+    "complete": "complete",
+    "assess": "cancelled",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Privileged manual approval",
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status",
+      "force approval applied",
+      "force approval privilege held"
+    ],
+    "failed": [
+      "force approval applied"
+    ],
+    "cancelled": true,
+    "eligible": "eligible",
+    "complete": "conflicting",
+    "assess": "conflicting",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Privileged manual approval",
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "manually approved status"
+    ],
+    "failed": [
+      "force approval applied"
+    ],
+    "cancelled": true,
+    "eligible": "unknown",
+    "complete": "failed",
+    "assess": "cancelled",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Privileged manual approval",
+    "proved": [
+      "workflow in use",
+      "force approval enabled",
+      "force approval privilege held"
+    ],
+    "failed": [],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "unknown",
+    "assess": "unknown",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Privileged manual approval",
+    "proved": [],
+    "failed": [],
+    "cancelled": false,
+    "eligible": "unknown",
+    "complete": "unknown",
+    "assess": "unknown",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Automatic batch matching for eligible invoices",
+    "proved": [
+      "strategy available",
+      "no cost discrepancy with quantity matched",
+      "no quantity discrepancy with cost matched",
+      "receipt available",
+      "within applicable tolerance"
+    ],
+    "failed": [],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "unknown",
+    "assess": "partial",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Automatic batch matching for eligible invoices",
+    "proved": [
+      "strategy available",
+      "no cost discrepancy with quantity matched",
+      "receipt available",
+      "within applicable tolerance"
+    ],
+    "failed": [
+      "no quantity discrepancy with cost matched"
+    ],
+    "cancelled": false,
+    "eligible": "ineligible",
+    "complete": "unknown",
+    "assess": "partial",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Automatic batch matching for eligible invoices",
+    "proved": [
+      "strategy available",
+      "no quantity discrepancy with cost matched",
+      "receipt available",
+      "within applicable tolerance"
+    ],
+    "failed": [
+      "no cost discrepancy with quantity matched",
+      "match executed"
+    ],
+    "cancelled": false,
+    "eligible": "ineligible",
+    "complete": "failed",
+    "assess": "failed",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Assisted receipt suggestion and confirmation",
+    "proved": [
+      "invoice selected",
+      "all receipts unselected",
+      "receipt available",
+      "within applicable tolerance",
+      "suggestion returned"
+    ],
+    "failed": [],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "unknown",
+    "assess": "partial",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Correct the entry",
+    "proved": [
+      "error located",
+      "correct value known",
+      "error identified",
+      "error reported to supervisor"
+    ],
+    "failed": [],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "unknown",
+    "assess": "partial",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Correct the entry",
+    "proved": [
+      "error located",
+      "correct value known",
+      "error identified",
+      "error reported to supervisor"
+    ],
+    "failed": [
+      "value corrected"
+    ],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "failed",
+    "assess": "failed",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Correct the entry",
+    "proved": [
+      "error located",
+      "correct value known",
+      "error identified",
+      "value corrected"
+    ],
+    "failed": [
+      "error reported to supervisor"
+    ],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": true
+  },
+  {
+    "label": "Report to supervisor",
+    "proved": [
+      "error located",
+      "supervisor identified",
+      "error identified",
+      "error reported to supervisor"
+    ],
+    "failed": [
+      "value corrected"
+    ],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": true
+  },
+  {
+    "label": "Report to supervisor",
+    "proved": [
+      "error located",
+      "supervisor identified",
+      "error identified",
+      "value corrected"
+    ],
+    "failed": [],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "unknown",
+    "assess": "partial",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Receive via input and internal transfer",
+    "proved": [
+      "two step receiving configured",
+      "purchase order confirmed",
+      "correct input location selected",
+      "receipt done",
+      "receipt validated into input"
+    ],
+    "failed": [],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "unknown",
+    "assess": "partial",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Receive via input and internal transfer",
+    "proved": [
+      "two step receiving configured",
+      "purchase order confirmed",
+      "correct input location selected",
+      "receipt done",
+      "receipt validated into input",
+      "stock updated",
+      "internal transfer validated"
+    ],
+    "failed": [],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": true
+  },
+  {
+    "label": "Resubmit approved invoice after listed change",
+    "proved": [
+      "workflow in use",
+      "workflow or manually approved",
+      "request resubmitted",
+      "qualifying change confirmed"
+    ],
+    "failed": [
+      "invoice amount changed",
+      "line amount changed",
+      "distribution combination changed",
+      "distribution set changed",
+      "tax amount changed",
+      "line added"
+    ],
+    "cancelled": false,
+    "eligible": "unknown",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Resubmit approved invoice after listed change",
+    "proved": [
+      "workflow in use",
+      "workflow or manually approved",
+      "request resubmitted",
+      "qualifying change confirmed"
+    ],
+    "failed": [
+      "invoice amount changed",
+      "line amount changed",
+      "distribution combination changed",
+      "distribution set changed",
+      "tax amount changed",
+      "line added",
+      "line canceled"
+    ],
+    "cancelled": false,
+    "eligible": "ineligible",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Resubmit approved invoice after listed change",
+    "proved": [
+      "workflow in use",
+      "workflow or manually approved",
+      "request resubmitted",
+      "qualifying change confirmed",
+      "line canceled"
+    ],
+    "failed": [
+      "invoice amount changed",
+      "line amount changed",
+      "distribution combination changed",
+      "distribution set changed",
+      "tax amount changed",
+      "line added"
+    ],
+    "cancelled": false,
+    "eligible": "eligible",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": true
+  },
+  {
+    "label": "Resubmit approved invoice after listed change",
+    "proved": [
+      "workflow in use",
+      "workflow or manually approved",
+      "request resubmitted",
+      "qualifying change confirmed",
+      "invoice amount changed",
+      "line canceled"
+    ],
+    "failed": [
+      "invoice amount changed"
+    ],
+    "cancelled": false,
+    "eligible": "conflicting",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": false
+  },
+  {
+    "label": "Resubmit approved invoice after listed change",
+    "proved": [
+      "workflow in use",
+      "workflow or manually approved",
+      "request resubmitted",
+      "qualifying change confirmed",
+      "withdrawn"
+    ],
+    "failed": [],
+    "cancelled": false,
+    "eligible": "unknown",
+    "complete": "complete",
+    "assess": "complete",
+    "eligibleCompleted": false
+  }
+]

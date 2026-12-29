@@ -1,0 +1,235 @@
+{
+  "execution": "01a2c373-1efb-7452-9188-995a16f816a1",
+  "harness": "Codex /root/technical03",
+  "model": "GPT-6",
+  "review_start_marker_utc": "2026-12-29T20:17:42Z",
+  "completed": "2026-12-29T20:21:36.368962+00:00",
+  "expires": "2027-03-28T00:00:00Z",
+  "head": "325c8545cec35b4c2e740611818f2d0c5a1350df",
+  "base": "8edb6de6d9c8bc3f2a021f5497431ecbac64eca9",
+  "source_commit": "51ded83f525de1e83fc8d4b61541fa9d27d2ca25",
+  "decision": "PASS for technical candidate only",
+  "scope": "TI-03 frozen candidate. Technical reproduction, offline replay, CI review and evidence selection integrity. Refresh on any material change or withdrawal and by the predecessor review deadline.",
+  "limits": [
+    "No scientific or publication authorization, live trust, hosted check or landed commit assessment.",
+    "Windows Python 3.13.5 with fresh venv and pure Python reader copied to site-packages. No setuptools wheel build or Linux Python 3.12 run locally. Pinned dependencies from work/deps for checks only.",
+    "Initial direct Git clone failed. Two detached clean clones from git bundle create frozen.bundle HEAD passed git fsck --full. Git ls-tree blob comparisons allow Windows text line endings.",
+    "SCES validator git show blob reads served via git cat-file --batch. Unchanged policy files and validation logic."
+  ],
+  "qualification": {
+    "candidate": {
+      "approval": null,
+      "contract": "software-commons/1.0",
+      "dataset": "task-index",
+      "edition": "1.0.2",
+      "engine": "1.1.1",
+      "rules_edition": "2.1.0",
+      "rules_sha256": "09b119a87fdfa4cf9d835087a19bd0f6a36a8b6f2cf2899f9372e4d4803dc057",
+      "schema": "task-profile",
+      "schema_edition": "2.1.0",
+      "schema_sha256": "b755e8c060e29ab3e1af64565d31556c20d46c9610d8b0ca04194ac31d7c8093",
+      "sha256": "37ba0116aaee665b7edef568686271b5404338b0d6cb65af06b1ce2208909723",
+      "source": "51ded83f525de1e83fc8d4b61541fa9d27d2ca25"
+    },
+    "cases": 1223,
+    "cases_sha256": "f7db843bdf27ba10bdaf0b7542efeb06964ee6365c742cd84e5b1d4c73f1632c",
+    "interpreter": "1.1.1",
+    "published": false,
+    "report_sha256": "ba30730be16965b381734a33eae4af1201c3786b521fe303bd9d702f6c462347",
+    "selected_bindings": 215
+  },
+  "policy_sha256": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+  "pins": {
+    "policy": {
+      "commit": "ab26f278422772f2d9e5d4dd016407d14372a710",
+      "matched": 31
+    },
+    "standard": {
+      "commit": "2db0a594e7dbc50c62659c9e306e9c2e3c48a0da",
+      "matched": 65
+    },
+    "engine": {
+      "commit": "a86b40ced8a6c064b47033a14bcfcbd16f16a35f",
+      "matched": 19
+    }
+  },
+  "policy": "ab26f278422772f2d9e5d4dd016407d14372a710",
+  "standard": "2db0a594e7dbc50c62659c9e306e9c2e3c48a0da",
+  "engine": "a86b40ced8a6c064b47033a14bcfcbd16f16a35f",
+  "sha256": {
+    "knowledge/cases.json": "f7db843bdf27ba10bdaf0b7542efeb06964ee6365c742cd84e5b1d4c73f1632c",
+    "knowledge/knowledge.json": "37ba0116aaee665b7edef568686271b5404338b0d6cb65af06b1ce2208909723",
+    "knowledge/mapping.json": "af3dcccb73dd553d15a38bb431e9bbb774096e41e52a6482b28758e5471e1bda",
+    "sces/adoption.json": "4c703ad8c148f84cd8464bf9349425a05479894caf970caf48840fc60c3f3a9c",
+    "sces/publication.json": "5055d424cb7ccd37511c1b21c5220ee4cb1ca57ffa16afe555a901814adfded5",
+    "sces/releases/ti-03/claims.json": "f7c9a91415c4fc96db339043cf50deeeabdad07966b21e613b9d3b1f9b9cc493",
+    "sces/releases/ti-03/qualification.json": "ba30730be16965b381734a33eae4af1201c3786b521fe303bd9d702f6c462347",
+    "tools/bindings.py": "83aefb8a4d55f63d2658e42216930d6b4e4e800ca127d3c4c75e47a0c5f2ce5c",
+    "tools/build.py": "d2b471e572c8b9156ae905033a4757d1816939f055a0ebd1245fa36955778b72",
+    "tools/check.py": "4b5e61917e4334c675dda982d2b557c3dcbfc9de02659192587f2abf0013a4b4",
+    "tools/kit.py": "038f8228d5f6132f122009977433787f7412a27d103703a8021b4d5dcd64afa8",
+    "tools/population.py": "25e8334dda73b87a028f9f5fb0b931b800490a68b28697aad1e7102a44ac84a0",
+    "tools/production.py": "ab52181b41dc4883da5a81f2a10dd30f81f70764d0b8833190a420f936e1083a",
+    "tools/rules.py": "8509586c41781ca455360f96bf81c6cfe6806c6d4761df64da4fdc21acbd864b",
+    "tests/test_bindings.py": "bc442a7e75981d55a7cd8c4f7d6e1620e1286cfc227ff26837d7ed7644e998e1",
+    "tests/test_expansion.py": "cf8bad01e4af513ef9e88bfbeecf4a3edfba16045e4523fd9aabd03deaf7fd97",
+    "tests/test_product.py": "bc98c23edbba51f5a843b349823bc02b486bce711a0cf960a110decee48d0e88",
+    "tests/test_tasks.py": "122ff25744a9dfaec88f772ed2f8747e4032518c4d2c9c778ceb40a7bec9db93",
+    "examples/client.py": "c9f030cf717edda107e091899263164c24042d44fb1084c20f40c20019870ec7",
+    ".github/workflows/domain.yml": "e016aa4425a26b8c606fb01dc8a907b408adc26a9394d9673e9cee544a15c62c",
+    ".github/workflows/knowledge-ci.yml": "350426f3bd977cad94b5c29c29606c2d12ab811d0bb618e4e36c98e453fc3381",
+    ".github/workflows/sces-ci.yml": "4511a0b56cb82ced370bc86e303e04699db9d502ac5e6517df0e4201d51301b2",
+    "research/ti03/.gitattributes": "5d3a787a705cd92aa28f31a2b1d04bced9435ad99373f67a01b69bdce3b3a5fd",
+    "research/ti03/baseline.py": "d62f7c5450ab29c93035accfba292c8fa69d2417ca03462582e737a71130212e",
+    "research/ti03/baseline.txt": "a69f298bbc6d54994c62ca3db15b157e945d1d803b0efaaa6c2ac3b7f66f0e3c",
+    "research/ti03/brief.md": "679d9916a711c43e22ec7e12d1d5a9f89187ec1b0aad9e00346a6660c67b2223",
+    "research/ti03/decisions.psv": "0ea4eda1ac1b42b60dd84d6a997d4140393ae3d498be732f31a9a8241487b005",
+    "research/ti03/expected.json": "d57eaeef3056af825e4e7f052f805623834b2465e5269d8f03f95f5a74081239",
+    "research/ti03/expected.md": "05b311bc53cb874eb90f37a1f0930957556dc96cffdbd788af51e62390571cd8",
+    "research/ti03/results.md": "1a56583535321117e6158ecdd8e725f2ebee41d9b268bf97731a96a03cd2ef58",
+    "research/ti03/verdict.json": "19de0e7b8a986d8a28b18012a8dfc066017f8c8388528a54079e4f22be38a64f",
+    "registry/coverage/current.json": "2c46065b31c9c657c240379edafbf957ffb53f82e175e4c58dfbc2d8df1617e0",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "LICENSE-DATA": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "NOTICE": "d3e2906a1ce60e16d61836367330dd1b0cf7a3f7ec9729a13e04ee276c9a51f6",
+    "product.zip": "1372d51c4b8e8ef8bb4ac2fee4b98f0ef0d0fb66f7e2c282edc74062f5ef4614",
+    "offline.zip": "8256624997e20f3268e032251b7c5178cfe0b2b63481cd65d89413320ef4aa17"
+  },
+  "commands": [
+    {
+      "cwd": "one",
+      "cmd": "tools/check.py",
+      "exit": 0,
+      "seconds": 0.68,
+      "output_sha256": "a7195fb7d0c27d6b4e04f219d3273af6ab644b5d08c0482e0d6466bb00984aa2"
+    },
+    {
+      "cwd": "one",
+      "cmd": "-m tools.production ../one.zip",
+      "exit": 0,
+      "seconds": 10.12,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "one",
+      "cmd": "-m tools.kit ../one-kit.zip",
+      "exit": 0,
+      "seconds": 19.26,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "one",
+      "cmd": "-m unittest discover -s tests -v",
+      "exit": 0,
+      "seconds": 49.03,
+      "output_sha256": "a7fa05a5a64d19549822be3a51e1b1a1cc6a49d3d9fc55c893166678cfea2e40"
+    },
+    {
+      "cwd": "one",
+      "cmd": "tools/build.py ../fixture.zip",
+      "exit": 0,
+      "seconds": 0.68,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "one",
+      "cmd": "examples/client.py ../fixture.zip",
+      "exit": 0,
+      "seconds": 0.32,
+      "output_sha256": "871c40f7e72799684e4c5ebf480fe2b4a347c11ecdc3b64a4052a9a41fe482df"
+    },
+    {
+      "cwd": "one",
+      "cmd": "../../../standard/tools/qualification/knowledge.py ../fixture.zip tests/fixtures/cases.json --fixture",
+      "exit": 0,
+      "seconds": 0.72,
+      "output_sha256": "df07ceec113faceb4a30362885c63453219963c1a275ea8e5eb12f5f912e0236"
+    },
+    {
+      "cwd": "one",
+      "cmd": "../../../standard/tools/qualification/knowledge.py knowledge/knowledge.json knowledge/cases.json --index . --report-sha256 ba30730be16965b381734a33eae4af1201c3786b521fe303bd9d702f6c462347",
+      "exit": 0,
+      "seconds": 11.79,
+      "output_sha256": "51f38e2289197b879e61ac8fa43b933b7c4c525275f1f5081b8b11baf0effabf"
+    },
+    {
+      "cwd": "one",
+      "cmd": "examples/client.py ../one.zip",
+      "exit": 0,
+      "seconds": 0.67,
+      "output_sha256": "4efd28e26a7ad4fdcbf69ca86bdf0bc72afd541b091853e688a1dfc3a47b5878"
+    },
+    {
+      "cwd": "two",
+      "cmd": "-m tools.production ../two.zip",
+      "exit": 0,
+      "seconds": 7.52,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "two",
+      "cmd": "-m tools.kit ../two-kit.zip",
+      "exit": 0,
+      "seconds": 13.56,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cwd": "../../standard",
+      "cmd": "-m unittest discover -s tests/knowledge -v",
+      "exit": 0,
+      "seconds": 0.85,
+      "output_sha256": "94b13c28d10894329d4eed02ae803dc3b54bf5c46ec7e561c6a71633d8e1cca3"
+    },
+    {
+      "cwd": "../../standard",
+      "cmd": "tools/qualification/knowledge.py knowledge/v1/example knowledge/v1/example/cases.json --fixture",
+      "exit": 0,
+      "seconds": 0.64,
+      "output_sha256": "0ccaf411f8fbcef5dd1d8d3a6f31f1e07858e7a59d50458582553eb7be8faef9"
+    },
+    {
+      "cwd": ".",
+      "cmd": "../../policy/tools/sces/validate.py --policy-only",
+      "exit": 0,
+      "seconds": 0.62,
+      "output_sha256": "c28fb7dc1b0bf50459910bbcaa503b8e57f88d241082d7db9ae39eaff59f8e3a"
+    },
+    {
+      "cwd": ".",
+      "cmd": "batch.py",
+      "exit": 0,
+      "seconds": 7.33,
+      "output_sha256": "9daad322b33eabfb3897735f8647ab2c43a7eb0489ed9a669b97bc1573c9ee78"
+    }
+  ],
+  "extra_commands": [
+    "python pins.py",
+    "env/Scripts/python.exe -I offline.py",
+    "python decision.py"
+  ],
+  "scripts": {
+    "pins.py": "d7c2c316dcbed8217f356c52c06c36a20fb232d217e5cc182ccfa862b22ebf49",
+    "offline.py": "f6c15f48553750ec451fdbc2a2d7c7ef84e12533f6179fd1f2ffcf3e3cbd1a94",
+    "run.py": "f8251bd72344ecb633e5e57b3022858f36f9fe95ca083681f189e39ed6e830b6",
+    "batch.py": "e4e21c11f3adbc8450f743e48dab903e831ca102da58eabec46bcf91c7acee2c",
+    "decision.py": "cf2767e101199a6548e79138bbae6c4b564e319c77ba6a7c7f7fa706b5ab1151"
+  },
+  "reproduction": {
+    "members": 2201,
+    "client_output_sha256": "4efd28e26a7ad4fdcbf69ca86bdf0bc72afd541b091853e688a1dfc3a47b5878",
+    "reversed_attempts": 25,
+    "cases": {
+      "knowledge": 1223,
+      "history/ti-02/knowledge": 1058,
+      "history/ti-v1/knowledge": 100
+    },
+    "slots": 17171,
+    "bindings": 215,
+    "tests": 30,
+    "shared_tests": 5,
+    "builds_byte_identical": true,
+    "sces": "qualified ti-03 (215 selected claims)\n3764 blob reads",
+    "ci_review": "domain.yml adds synthetic expansion testing. knowledge-ci.yml binds the rebuilt qualification report. SCES, standard and engine pins remain fixed.",
+    "expansion": "eligible, complete, assess forward and reverse. 255, 256, 257, 1024 combined terms, both mandatory and alternative heavy and mandatory only. No larger limit asserted."
+  }
+}

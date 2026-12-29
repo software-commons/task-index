@@ -1,6 +1,6 @@
-# Task Index 1.0.1 candidate
+# Task Index 1.0.2 candidate
 
-See research/ti02/results.md for coverage, research/ti02/operations.md for
+See research/ti03/results.md and research/ti02/results.md for coverage, research/ti02/operations.md for
 proof semantics and README.md for migration. The active document is
 knowledge/knowledge.json. Use Commons Engine 1.1.1 at
 a86b40ced8a6c064b47033a14bcfcbd16f16a35f. No approval receipt is supplied.
@@ -18,7 +18,7 @@ wheel 0.45.1. The executable reader is installed separately.
 ```sh
 python -m pip install --no-index --find-links ../wheels -r ../policy/tools/sces/requirements.txt setuptools==80.9.0 wheel==0.45.1
 python -m pip install --no-index --no-deps --no-build-isolation ../reader
-python ../policy/tools/sces/validate.py --repo . --repository software-commons/task-index --base 04897e085869c53657c014a8156c9fa1264fcf34
+python ../policy/tools/sces/validate.py --repo . --repository software-commons/task-index --base 8edb6de6d9c8bc3f2a021f5497431ecbac64eca9
 python tools/check.py
 python -m tools.production product.zip
 python -m unittest discover -s tests -v
