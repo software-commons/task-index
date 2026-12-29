@@ -1,6 +1,6 @@
 from pathlib import Path
 import json,sys,subprocess,itertools,hashlib
-root=Path('D:/Projects/software-commons/task-index')
+root=Path.cwd()  # Run this script from a clean 8edb6de checkout.
 sys.path.insert(0,str(root))
 from tools.rules import decide
 from commons_engine import Engine,encode,digest,DataError

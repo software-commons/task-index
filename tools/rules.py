@@ -10,6 +10,17 @@ def choose(test, value, fallback):
     return {"if": [test, literal(value), fallback]}
 
 
+def bounded(operator, operands):
+    """Group associative three-valued all/any without changing evaluation order."""
+    if not operands:
+        return literal(operator == "all")
+    width = 256
+    while len(operands) > width:
+        operands = [{operator: operands[i:i + width]}
+                    for i in range(0, len(operands), width)]
+    return {operator: operands}
+
+
 def decide(records, eligibility, assessment):
     required, choice = ("preconditions", "options") if eligibility else ("criteria", "anyProof")
     success, negative = ("eligible", "ineligible") if eligibility else ("complete", "failed")
@@ -30,16 +41,16 @@ def decide(records, eligibility, assessment):
                 refused.append({"any": [{"not": [needed]}, failed]})
         if options:
             empty = eq(choice, [])
-            met.append({"any": [empty, {"any": options}]})
-            denied.append({"all": [{"not": [empty]}, {"all": refused}]})
+            met.append({"any": [empty, bounded("any", options)]})
+            denied.append({"all": [{"not": [empty]}, bounded("all", refused)]})
     result = literal("unknown")
     if assessment:
-        result = choose({"any": progress}, "partial", result)
-    result = choose({"all": met}, success, result)
-    result = choose({"any": denied}, negative, result)
+        result = choose(bounded("any", progress), "partial", result)
+    result = choose(bounded("all", met), success, result)
+    result = choose(bounded("any", denied), negative, result)
     if assessment:
         result = choose({"input": "cancelled"}, "cancelled", result)
-    result = choose({"any": conflict}, "conflicting", result)
+    result = choose(bounded("any", conflict), "conflicting", result)
     kinds = ["method"] if eligibility else ["task", "method"]
     applies = {"any": [eq("kind", k) for k in kinds]}
     result = choose({"not": [applies]}, "inapplicable", result)
