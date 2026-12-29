@@ -1,0 +1,20 @@
+sort|shared|Define primary sort column and direction|Select the target cell range;-|The range and sheet procedures both require a primary key and direction. Additional keys are optional. Only the range procedure marks out cells.
+filter|shared|Define which spreadsheet rows to display|Set the filter condition;Choose visible filter values|Condition and value selection each define the inclusion rule. No deletion or saved personal view is implied.
+grant|shared|Specify file sharing audience,Choose file sharing role|Identify named file recipients;Copy the public sharing link;Copy the organization sharing link|Audience and role are common results. Named sharing uses addresses or groups. The two documented link procedures include copying. This does not prove delivery.
+audit|atomic||-|Scope is inspecting the access list. Opening details and navigating to the panel have no separate requested result.
+invite|shared|Identify the calendar guest|-|A name or address identifies the guest before saving. Guest response and availability checks are not required.
+response|atomic||-|Reading the recorded guest list is the unit. No response or attendance is necessary.
+contact|atomic||-;-|Opening the selected conversation interface is the sole result. Recipient options and sending are outside this unit.
+post|shared|Prepare the titled class assignment|-;Record the assignment publication schedule|The creation procedure supplies the title in both cases. Only the deferred route records a publication schedule. A scheduled item is not evidence of posting.
+draft|shared|Specify the draft assignment title|-|The draft procedure refers back to creating a titled assignment. Instructions and actual posting are separate.
+submit|method-specific||-;Complete the assigned quiz form;-|The sole-work quiz requires answering the form. Other assignments depend on the available control. No universal attachment or deadline veto is inferred.
+comment|shared|Prepare feedback text for the student work|Compose original feedback text;Select a suggested feedback comment;Retrieve a saved comment for pasting|Each procedure prepares text for posting. Reuse routes select a suggestion or copy a stored comment. Editing is optional.
+bank|shared|Identify feedback content for reuse|Select an existing work comment;Supply new bank comment text|The saved content comes from a work comment or direct input. Saving does not give feedback to a student.
+renew|incomplete||Select the loan for online renewal;?;?|The selected-item web route specifies selecting the loan. Telephone and branch channels are named without sufficient procedure detail to infer their required intermediate results.
+receive|shared|Validate the warehouse receipt|-;Record receipt into the input location,Validate the linked internal transfer to stock|Receipt validation is common. Only the two-step route has a separate input location and internal transfer. Receipt Done does not alone prove stock there.
+dispatch|shared|Reconcile delivery quantity with demand|-;Validate picking to the output location|Both full delivery forms match quantity to demand. Only the two-step form requires validated picking. Neither proves customer receipt.
+restore|atomic||-;-|One working file is restored from the specified source. Source selection is a parameter. Index restoration is outside this scope.
+recover|method-specific||-;Remove the successfully applied stash entry|Apply retains the entry. A successful pop includes removal. A conflict can leave the entry in place. Conditional remediation is not mandatory for every attempt.
+archive|atomic||-;-|Both formats produce one archive of a named tree. No separate compression or extraction objective is assumed.
+diff|atomic||-;-;-|Each comparison has one specified pair of endpoints. A difference need not exist.
+copy|method-specific||-;Copy the source permission mode;Attempt preservation of source metadata|Data copying is the shared objective. Mode and best-effort metadata behavior differ. Never infer preservation of all attributes.
