@@ -1,0 +1,148 @@
+{
+  "execution": "01a2c05e-aa5b-7a01-9c03-dfaaed631fb0",
+  "review": "independent technical release reproduction",
+  "head": "cb8bf7561bab83a1e2f026aa6ca237edf8243e01",
+  "base": "231b0139c35bc751bac2b2c0d7b71493d2c99800",
+  "decision": "PASS for technical candidate only",
+  "completed_at": "2026-12-29T06:00:19.788311+00:00",
+  "sces": {
+    "policy": "ab26f278422772f2d9e5d4dd016407d14372a710",
+    "bundle": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+    "seconds": 117.080108,
+    "started_at": "2026-12-29T05:56:45.248531Z",
+    "ended_at": "2026-12-29T05:58:42.328639Z",
+    "python": "3.13.5",
+    "status": 0,
+    "result": "qualified ti-v1 (54 selected claims)",
+    "command": "python ../policy/tools/sces/validate.py --repo . --repository software-commons/task-index --base 231b0139c35bc751bac2b2c0d7b71493d2c99800"
+  },
+  "standard": "2db0a594e7dbc50c62659c9e306e9c2e3c48a0da",
+  "engine": "a86b40ced8a6c064b47033a14bcfcbd16f16a35f",
+  "qualification": {
+    "candidate": {
+      "approval": null,
+      "contract": "software-commons/1.0",
+      "dataset": "task-index",
+      "edition": "1.0.0",
+      "engine": "1.1.1",
+      "rules_edition": "1.0.0",
+      "rules_sha256": "0befe375433c440ed417cbfa9f50ecb6f84feb175c8241379ea5eddc88f9f2ae",
+      "schema": "task-profile",
+      "schema_edition": "1.0.0",
+      "schema_sha256": "5d339e6b7b906a2dc7d672b6d5c1a6e53a43624a0b06c541e310c10e15fcb369",
+      "sha256": "19606f9db79ef581ee0d630502c7f54a6768efba8956a128187b6be997d4c7c6",
+      "source": "dd0a5a56e2bb7110c260bea7b9b06410900302f8"
+    },
+    "cases": 100,
+    "cases_sha256": "9516683d6bbc360d488ec2275f728ac994a8b2d91b12f1b8df48b60aed66d1e8",
+    "interpreter": "1.1.1",
+    "published": false,
+    "report_sha256": "bcbb0189de84cd60e00eae63ed542348eca0dc758efcf807191aa71329b6c699",
+    "selected_bindings": 54
+  },
+  "runs": [
+    {
+      "cmd": "tools/check.py",
+      "cwd": ".",
+      "status": 0,
+      "time_seconds": 0.516
+    },
+    {
+      "cmd": "-m unittest discover -s tests -v",
+      "cwd": ".",
+      "status": 0,
+      "time_seconds": 4.719
+    },
+    {
+      "cmd": "tools/build.py ../rep-fixture.zip",
+      "cwd": ".",
+      "status": 0,
+      "time_seconds": 1.328
+    },
+    {
+      "cmd": "examples/client.py ../rep-fixture.zip",
+      "cwd": ".",
+      "status": 0,
+      "time_seconds": 0.531
+    },
+    {
+      "cmd": "../standard/tools/qualification/knowledge.py ../rep-fixture.zip tests/fixtures/cases.json --fixture",
+      "cwd": ".",
+      "status": 0,
+      "time_seconds": 1.5
+    },
+    {
+      "cmd": "-m tools.production ../rep-product.zip",
+      "cwd": ".",
+      "status": 0,
+      "time_seconds": 2.015
+    },
+    {
+      "cmd": "examples/client.py ../rep-product.zip",
+      "cwd": ".",
+      "status": 0,
+      "time_seconds": 0.531
+    },
+    {
+      "cmd": "-m tools.kit ../rep-one.zip",
+      "cwd": ".",
+      "status": 0,
+      "time_seconds": 2.813
+    },
+    {
+      "cmd": "-m tools.kit ../rep-two.zip",
+      "cwd": ".",
+      "status": 0,
+      "time_seconds": 2.844
+    },
+    {
+      "cmd": "../standard/tools/qualification/knowledge.py knowledge/knowledge.json knowledge/cases.json --index . --report-sha256 bcbb0189de84cd60e00eae63ed542348eca0dc758efcf807191aa71329b6c699",
+      "cwd": ".",
+      "status": 0,
+      "time_seconds": 2.0
+    },
+    {
+      "cmd": "-m unittest discover -s tests/knowledge -v",
+      "cwd": "../standard",
+      "status": 0,
+      "time_seconds": 1.937
+    },
+    {
+      "cmd": "tools/qualification/knowledge.py knowledge/v1/example knowledge/v1/example/cases.json --fixture",
+      "cwd": "../standard",
+      "status": 0,
+      "time_seconds": 1.328
+    }
+  ],
+  "sha256": {
+    "../candidate.bundle": "dfb6388e9e829a4a8075aedde0ee8da69280d002aa405cc71b1d0fed3dbe9044",
+    "../rep-product.zip": "1597277fd56a99a19cbd06fd915696361c203492cbc319ccff6f19ebd9f7219f",
+    "../rep-one.zip": "b2346e69952ccdcf39ada69c405bd4e2084627cee17e709ad2614b3b7e4811ab",
+    "../rep-two.zip": "b2346e69952ccdcf39ada69c405bd4e2084627cee17e709ad2614b3b7e4811ab",
+    "knowledge/knowledge.json": "19606f9db79ef581ee0d630502c7f54a6768efba8956a128187b6be997d4c7c6",
+    "knowledge/cases.json": "9516683d6bbc360d488ec2275f728ac994a8b2d91b12f1b8df48b60aed66d1e8",
+    "knowledge/mapping.json": "e695edc51627198ba3542facdb6d9a477cae7cc0059175c23d6b6d0101ebd081",
+    "sces/releases/ti-v1/qualification.json": "bcbb0189de84cd60e00eae63ed542348eca0dc758efcf807191aa71329b6c699",
+    "sces/releases/ti-v1/claims.json": "188214cf1161630b0ab22eb214766729e0a3027297d1451ab512ebd0320aaecc",
+    "registry/coverage/current.json": "01e8bcb57a9c7c429a242fd91e7e22e3f4161cec23a66de4db1d6d275aca2a01",
+    "../policy/tools/sces/validate.py": "d9cc54c045722a9449f9dcdecfa0c1a73f15e7cf14a27e8b79b56cce6157822f",
+    "../standard/tools/qualification/knowledge.py": "40b336eb833a6e783f1fed557d040ab6cacf8037d17180f9b534c1f380a7b8da"
+  },
+  "reproduction": {
+    "seconds": 10.157,
+    "kit_entries": 380,
+    "proof_vectors": 1626,
+    "slots": 903,
+    "checks": [
+      "Verified byte equality, every ZIP entry, manifest and both extracted clients against standalone product output",
+      "Independently recomputed slot hashes and concrete profile field values against claims. Checked exact reviewed mapping and all 54 correction impacts across eight operations.",
+      "Exhaustive per-record positive, missing, failed and contradictory criterion combinations including cancellation. Simulated advisory rejected. Unit tests cover stale selection, corrupt package, bad graphs and expired versus historical receipt.",
+      "Coverage reconciled 18 cells, 9 admissions, 11 challenges and 4 inaccessible. 20 local and 5 standard tests passed. Full-history domain build, report pin and shared callers inspected. Working tree clean."
+    ]
+  },
+  "limitations": [
+    "No scientific, invocation provenance, publication, GitHub check or trust decision. Supplied policy, standard and reader trees used locally. Their remote commit origin was not independently reacquired.",
+    "Windows 3.12.14 with offline copied reader installed using --no-index --no-build-isolation --no-deps and supplied deps. Available setuptools 84.2.1 and wheel 0.48.0 differ from CI. Initial Python 3.13 install lacked setuptools. SCES ran with Python 3.13.5.",
+    "Withdrawal and historical replay simulated. No live authorization, owner receipt or external trust store exercised. Scope and proof validity depend on the caller."
+  ]
+}

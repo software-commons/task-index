@@ -97,3 +97,40 @@ class ReleaseTests(unittest.TestCase):
         replay = Engine(self.doc, approval=historical)
         self.assertNotEqual(replay.run("find", query="review")["status"], "qualified")
         self.assertIsNone(self.engine.identity["approval"])
+
+    def test_independent_decisions(self):
+        from datetime import datetime, timezone
+        from tools.kit import build
+        from commons_engine import package_bytes
+
+        directory = ROOT / "reviews/ti-v1"
+        pins = {
+            "science": "5a9ed6ccdd44f99034d26279a9ecead45b504b5a42cb7df7369e4cdfcb68c184",
+            "operation": "b63ed586289319dc6d72b30adb4d96f3cefef1c5351484b976ecdd98c8e393fc",
+            "technical": "f781d1593a92fadc1b8513b09f509bac33252197fb2a8230029130b0817278f2",
+        }
+        decisions = {}
+        for role, pin in pins.items():
+            path = directory / f"{role}-decision.json"
+            self.assertEqual(digest(path.read_bytes()), pin)
+            # These pinned reviewer logs include fractional timings outside the SCES registry.
+            decisions[role] = json.loads(path.read_bytes())
+        self.assertEqual(len({v["execution"] for v in decisions.values()}), 3)
+        science, operation, technical = (decisions[role] for role in pins)
+        self.assertEqual(science["decision"], "accepted")
+        self.assertEqual(operation["decision"], "supported for the eight scoped operations only")
+        self.assertEqual(technical["decision"], "PASS for technical candidate only")
+        self.assertEqual(science["expires"], operation["expires"])
+        self.assertLess(datetime.now(timezone.utc), datetime.fromisoformat(science["expires"]))
+        for name, expected in science["sha256"].items():
+            self.assertEqual(digest((ROOT / name).read_bytes()), expected, name)
+        for name, expected in operation["artifacts_sha256"].items():
+            self.assertEqual(digest((directory / name).read_bytes()), expected, name)
+        self.assertEqual(operation["qualification"], technical["qualification"])
+        self.assertEqual(operation["package_sha256"], digest(package_bytes(self.doc)))
+        self.assertEqual(technical["sha256"]["../rep-one.zip"], digest(build()))
+        self.assertEqual(technical["sha256"]["../rep-product.zip"], operation["package_sha256"])
+        report = read("sces/publication.json")
+        check_mapping(self.doc, read("knowledge/mapping.json"),
+                      expected_sha256=operation["mapping_sha256"],
+                      selected={(c["id"], c["revision"]) for c in report["claims"]})
