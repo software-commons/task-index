@@ -1,0 +1,30 @@
+name: Task Index
+on:
+  pull_request:
+  merge_group:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  domain:
+    name: Task domain validation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          repository: software-commons/commons-engine
+          ref: a86b40ced8a6c064b47033a14bcfcbd16f16a35f
+          path: reader
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - name: Validate adoption and development boundary
+        env:
+          PYTHONPATH: reader
+        run: python tools/check.py
