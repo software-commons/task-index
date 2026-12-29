@@ -1,0 +1,86 @@
+{
+  "policy": "SCES-1.0",
+  "policy_sha256": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+  "repository": "software-commons/task-index",
+  "mode": "index",
+  "predicates": {
+    "intent": {
+      "scope_dimensions": [
+        "edition",
+        "procedure",
+        "role"
+      ],
+      "categories": [
+        "normative",
+        "documented",
+        "historical"
+      ],
+      "targeted_review": false
+    },
+    "responsibility": {
+      "scope_dimensions": [
+        "edition",
+        "procedure",
+        "role"
+      ],
+      "categories": [
+        "normative",
+        "documented",
+        "historical"
+      ],
+      "targeted_review": true
+    },
+    "information": {
+      "scope_dimensions": [
+        "edition",
+        "procedure",
+        "role"
+      ],
+      "categories": [
+        "normative",
+        "documented",
+        "historical"
+      ],
+      "targeted_review": true
+    },
+    "success": {
+      "scope_dimensions": [
+        "edition",
+        "procedure",
+        "role"
+      ],
+      "categories": [
+        "normative",
+        "documented",
+        "historical"
+      ],
+      "targeted_review": true
+    },
+    "exception": {
+      "scope_dimensions": [
+        "edition",
+        "procedure",
+        "role"
+      ],
+      "categories": [
+        "normative",
+        "documented",
+        "historical"
+      ],
+      "targeted_review": true
+    },
+    "method": {
+      "scope_dimensions": [
+        "edition",
+        "procedure",
+        "role"
+      ],
+      "categories": [
+        "normative",
+        "documented",
+        "historical"
+      ],
+      "targeted_review": true
+    }
+  }
+}
