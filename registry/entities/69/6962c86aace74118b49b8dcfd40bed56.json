@@ -1,1 +1,1 @@
-{"alternative":[],"bindings":["test-exception@1","test-information@1","test-intent@1","test-method@1","test-responsibility@1","test-success@1"],"id":"6962c86aace74118b49b8dcfd40bed56","kind":"method","lineage":{},"part":"Test preset","requires":[],"state":"active"}
+{"alternative":[],"bindings":["path-test-exception@1","path-test-information@1","path-test-intent@1","path-test-method@1","path-test-responsibility@1","path-test-success@1"],"id":"6962c86aace74118b49b8dcfd40bed56","kind":"method","lineage":{},"part":"Test preset","requires":[],"state":"active"}

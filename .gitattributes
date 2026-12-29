@@ -1,2 +1,4 @@
 * text=auto eol=lf
 sces/** -text
+research/ti02/holdouts/** -text
+research/ti02/transfer/** -text

@@ -1,1 +1,1 @@
-{"alternative":[],"bindings":["enter-exception@1","enter-information@1","enter-intent@1","enter-method@1","enter-responsibility@1","enter-success@1"],"id":"4beb85ec5e564c0ead976bea5a72c83c","kind":"method","lineage":{},"part":"Scanner entry","requires":[],"state":"active"}
+{"alternative":[],"bindings":["path-enter-exception@1","path-enter-information@1","path-enter-intent@1","path-enter-method@1","path-enter-responsibility@1","path-enter-success@1"],"id":"4beb85ec5e564c0ead976bea5a72c83c","kind":"method","lineage":{},"part":"Scanner entry","requires":[],"state":"active"}

@@ -1,0 +1,20 @@
+00012|E|2.b.4.a|U|Strategic direction fits goal setting. Invoice authorization cannot establish corporate purpose.
+00012|P|4.b.1.c|U|External representation fits coordination, but appointing a proxy changes the actor. Routing an approval proves no mandate.
+14111|E|4.c.1.a|P|Clerical intake fits. Reading and entering an identifier could evidence registration under enter-success, but cannot establish receipt or a particular capture route.
+14111|P|4.c.1.a|U|Processing library items approximates collection upkeep. Entering values cannot show continued media stewardship.
+21232|P|2.b.2.b|P|Software design fits creative development. Testing and repair add distinct checks. A nonempty successful run under test-success could cover one testing component, with neither CMake nor that success threshold specified.
+21232|E|3.b.6.i|U|Technical documentation fits directly. A successful build cannot establish documentation delivery.
+33103|E|2.a.2.a|U|Completeness screening fits data quality. A comparison of entered values against an incomplete source could pass verify-success. No clinical judgment inferred.
+33103|P|3.a.2.ak|U|Optional shelving fits stocking, pricing remains separate. Matching an invoice cannot show either shelf state or posted price.
+41220|E|3.b.6.l|U|Instructional preparation fits, subject to curriculum alignment. No TI-01 check tests that alignment.
+41220|E|4.b.4.a|U|Optional trainee oversight fits supervision. No TI-01 evidence of oversight.
+52120|E|4.a.2.j|U|Designer elicitation fits client needs discussion. Data entry cannot show consultation.
+52120|E|2.b.2.o|U|Optional illustrator revision fits visual creation. Error correction on keyed values cannot show creative adaptation.
+64100|P|4.a.2.j|U|Sales staff eliciting customer needs fits client discussion, leaving greeting separate. Recording an order cannot establish that exchange.
+64100|P|3.a.2.h|U|Merchandiser lighting contributes to display arrangement. Console operation also misses installation. No TI-01 lighting check.
+75101|E|3.a.1.j|U|Loading and movement fit physical transport including adjacent key 3.a.1.f. Recording a receipt cannot show handling.
+75101|P|4.c.3.g|U|Optional inventory work fits counting but opening containers and fulfilling orders extend beyond it. Invoice matching cannot show fulfillment.
+85101|E|3.a.1.q|U|Field preparation and watering fit cultivation. No TI-01 check of field condition.
+85101|E|3.b.6.h|U|Optional daily harvest reporting fits operational records. Entering a value does not demonstrate production of a daily report.
+95109|E|3.a.1.j|U|In-plant transfer fits physical movement regardless of propulsion. No TI-01 destination check.
+95109|U|-|U|Residual manual work names no discriminating action or object. A generic physical label supplies no testable intent or proof.

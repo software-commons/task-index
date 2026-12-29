@@ -1,0 +1,117 @@
+{
+  "ha1": {
+    "start": "2026-12-29T06:46:20Z",
+    "final": "https://support.mozilla.org/en-US/kb/how-print-web-pages-firefox",
+    "title": "Client Challenge"
+  },
+  "ha2": {
+    "start": "2026-12-29T06:46:20Z",
+    "final": "https://support.mozilla.org/en-US/kb/bookmarks-firefox",
+    "title": "Client Challenge"
+  },
+  "ha3": {
+    "start": "2026-12-29T06:46:20Z",
+    "final": "https://support.mozilla.org/en-US/kb/how-do-i-restore-my-tabs-last-time",
+    "title": "Client Challenge"
+  },
+  "ha4": {
+    "start": "2026-12-29T06:46:20Z",
+    "final": "https://support.mozilla.org/en-US/kb/pinned-tabs-keep-favorite-websites-open",
+    "title": "Client Challenge"
+  },
+  "ha5": {
+    "start": "2026-12-29T06:46:20Z",
+    "final": "https://support.mozilla.org/en-US/kb/how-save-web-page",
+    "title": "Client Challenge"
+  },
+  "ha6": {
+    "start": "2026-12-29T06:47:11Z",
+    "final": "https://support.mozilla.org/en-US/kb/customize-firefox-controls-buttons-and-toolbars",
+    "title": "Client Challenge"
+  },
+  "ha7": {
+    "start": "2026-12-29T06:47:11Z",
+    "final": "https://support.mozilla.org/en-US/kb/font-size-and-zoom-increase-size-of-web-pages",
+    "title": "Client Challenge"
+  },
+  "hb1": {
+    "start": "2026-12-29T06:46:20Z",
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/File-characteristic-tests.html",
+    "title": "File characteristic tests (GNU Coreutils 9.13)"
+  },
+  "hb2": {
+    "start": "2026-12-29T06:46:20Z",
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/cut-invocation.html",
+    "title": "cut invocation (GNU Coreutils 9.13)"
+  },
+  "hb3": {
+    "start": "2026-12-29T06:46:20Z",
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/sort-invocation.html",
+    "title": "sort invocation (GNU Coreutils 9.13)"
+  },
+  "hb4": {
+    "start": "2026-12-29T06:46:20Z",
+    "final": "https://www.gnu.org/software/coreutils/manual/html_node/split-invocation.html",
+    "title": "split invocation (GNU Coreutils 9.13)"
+  },
+  "hc1": {
+    "start": "2026-12-29T06:47:11Z",
+    "final": "https://www.postgresql.org/docs/17/sql-createtable.html",
+    "title": "PostgreSQL: Documentation: 17: CREATE TABLE"
+  },
+  "hc2": {
+    "start": "2026-12-29T06:47:12Z",
+    "final": "https://www.postgresql.org/docs/17/sql-insert.html",
+    "title": "PostgreSQL: Documentation: 17: INSERT"
+  },
+  "hc3": {
+    "start": "2026-12-29T06:47:13Z",
+    "final": "https://www.postgresql.org/docs/17/sql-update.html",
+    "title": "PostgreSQL: Documentation: 17: UPDATE"
+  },
+  "hc4": {
+    "start": "2026-12-29T06:47:14Z",
+    "final": "https://www.postgresql.org/docs/17/sql-select.html",
+    "title": "PostgreSQL: Documentation: 17: SELECT"
+  },
+  "hc5": {
+    "start": "2026-12-29T06:47:14Z",
+    "final": "https://www.postgresql.org/docs/17/sql-commit.html",
+    "title": "PostgreSQL: Documentation: 17: COMMIT"
+  },
+  "hd1": {
+    "start": "2026-12-29T06:48:32Z",
+    "final": "https://help.libreoffice.org/latest/en-US/text/scalc/guide/autofilter.html",
+    "title": "Applying AutoFilter"
+  },
+  "hd2": {
+    "start": "2026-12-29T06:48:32Z",
+    "final": "https://help.libreoffice.org/latest/en-US/text/scalc/01/12050000.html",
+    "title": "Subtotals"
+  },
+  "hd3": {
+    "start": "2026-12-29T06:48:32Z",
+    "final": "https://help.libreoffice.org/latest/en-US/text/scalc/guide/database_sort.html",
+    "title": "Sorting Data"
+  },
+  "hd4": {
+    "start": "2026-12-29T06:48:32Z",
+    "final": "https://help.libreoffice.org/latest/en-US/text/scalc/guide/line_fix.html",
+    "title": "Freezing Rows or Columns as Headers"
+  },
+  "hd5": {
+    "start": "2026-12-29T06:48:32Z",
+    "final": "https://help.libreoffice.org/latest/en-US/text/shared/guide/chart_insert.html",
+    "title": "Inserting Charts"
+  },
+  "hd6": {
+    "start": "2026-12-29T06:48:32Z",
+    "final": "https://help.libreoffice.org/latest/en-US/text/scalc/guide/text_numbers.html",
+    "title": "Formatting Numbers as Text"
+  },
+  "hd7": {
+    "start": "2026-12-29T06:48:33Z",
+    "final": "https://help.libreoffice.org/latest/en-US/text/scalc/guide/value_with_name.html",
+    "title": "Naming Cells"
+  }
+}

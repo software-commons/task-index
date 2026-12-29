@@ -1,0 +1,265 @@
+{
+  "commit": "fa9065564edc3b044505ffde6f9eaf75868531da",
+  "domains": [
+    "assess",
+    "create",
+    "decide",
+    "find",
+    "maintain",
+    "move",
+    "plan",
+    "record",
+    "serve",
+    "share",
+    "teach"
+  ],
+  "forms": [
+    "assisted",
+    "automated",
+    "delegated",
+    "human",
+    "self-service"
+  ],
+  "patterns": [
+    "acknowledgment",
+    "action",
+    "choice",
+    "comparison",
+    "set",
+    "state"
+  ],
+  "claims": {
+    "archive": {
+      "exception": "ac129a4b42b084217ab7245da58c26593a836c26f55cf454e8d55fc28cee9dd8",
+      "information": "5db5b038a960cb440cc8283221d44f493920dc10a198ebda9b6ac7bb3473d5ac",
+      "intent": "30df7fca5b886e23f872e42fa46df402fe597595a869811c56d0b1184e228408",
+      "method": "943eb0c39508b49860bb2c4c155deb51b1cf63420d544e77f7d4f97102c8adca",
+      "responsibility": "e17a5e8d61a6677af6cad3d2ca77ec95f9a6ddcf05abc8d7c8a617b20408635a",
+      "success": "449f7147c380c63087424fb2b4ece0844bca09388f49b4e0251e416fbff8b1a2"
+    },
+    "audit": {
+      "exception": "d33df4745daa40d744a76a3bfba9cb83250621bc21aa410186c1f5bd20d59d12",
+      "information": "d87d0e5552fc049ddc8b2f2d8842e51c6b1a01f2e79131ad8fc56a76388f13cb",
+      "intent": "45ff93095993e50bad98416b9a6f3ffb75876b250888a599a954621e2ebb3093",
+      "method": "48175de1406c8ccc1391614f69594691e494a850620b436de95dda8daca14f7a",
+      "responsibility": "b4223aef96d435bf401e95d883f4143c0e63e4faf9b42860ef97a6cf4ef083a9",
+      "success": "7a8b327ce43ac2daf2a237e73d7647c2829e2c22681281f30fa68e5c554d9f69"
+    },
+    "authorize": {
+      "exception": "549f11b53c8888c87745363b8519fd9d83d417f64ce88ce8ce90ec39a1cacd20",
+      "information": "5d88756f50a6e544a91cb70484b78898a89506a312b008143f34afce593db536",
+      "intent": "aee091f7b27186c977515e3041f41679987da6f075ace49bd16b4cfa1c22c88b",
+      "method": "67d71c4dc4ad34d2cff07675e4a30642c9b110c634158789b9d6ef747984a864",
+      "responsibility": "3f48348a3d0d385a2dd8286e2512b6e131cab347834c209341ebe698aba4c85c",
+      "success": "731002300347483223c386580ead343798b88d081879bc25030d5d82ff992bc5"
+    },
+    "bank": {
+      "exception": "390e34babd28022a1a83c3f4f1eec35367389258ddf923a228ba01c40a7128b4",
+      "information": "2e3a1445c321f0f74df626375386262d2d85cd53866d0c9fa5885e16fb4761d8",
+      "intent": "51e8cdf28d58c6bb5273de9ba74195c5e0835bf8111977901519123102aab04b",
+      "method": "85e98d1ad3e5e17bc4a0169578ee7fb4e346e412f315a8f5830940a704c40ddf",
+      "responsibility": "2810237084849a9c3c15f07da873a622ef082ef11d39d650025b6eeee2b66dd8",
+      "success": "3fec80b597a9b105ff7054df5721bf8e64203e37e7d348ddf715189a870b8578"
+    },
+    "build": {
+      "exception": "9d68ffc7adc55d4b52d5596d822ac8ff07f91103d3b0251f839eac3abe38b138",
+      "information": "2a891f5f20bc4a2a3b6a0a31b6a0d6a0626c4c6fa408397b502420baa626d3fb",
+      "intent": "8d6de649f8f22e299cb3269e089f3c8539f2b097f0560797d526843a41efa673",
+      "method": "86ebba12531272cc6bc52befced6de6a712a00b33a159ed06e043239353ebae9",
+      "responsibility": "ca8ec3d0c75aed468a2b89bc333a83f9fc499d2e2f2cdd3bc2f0850823800e6c",
+      "success": "06de3e1d26f13bae3b7f198ed9e9c7acab2af9dc8219ff43c6b8ddbcbdcdea2f"
+    },
+    "comment": {
+      "exception": "d74315d1a22425c84f85fd16468e6948a3c02bf50d6249f4094faed68521782e",
+      "information": "49647d574f814d25be1d26db838a88b15b85729ad10c434d575c0518e0b8fbea",
+      "intent": "83beae843b61a54a3667736f6084fae88cc681fe54ce3c4ac74008bcafac598f",
+      "method": "2e7b216dca1737506ec75a58a47363bfd64ae8603a1bd58c0d7a91cb071e0143",
+      "responsibility": "9ca91eb4ccb972abba50a1b567239885fad266963802b8f1593796e3da9a09a7",
+      "success": "a151ed0c1b5c00d58cf7e0db8f648dc0145a64303e177889c3b92a2ee0cb4f81"
+    },
+    "contact": {
+      "exception": "6cca402063bf2bc853ed504f48863a03ad50020a18b71b3fc981050cba51a5ab",
+      "information": "e4eca951e08e0eafa40b3a63750abe648ae7f5bf3d26ac904cf4ea08a3cef7f9",
+      "intent": "09d436298754270bf9c306c4daad76af45eb79c512e31c75a048574ec2dc95ae",
+      "method": "58dfafd409a97b32e61ce6f899a341b0b13482c4387dd63c8ca4f1c059db0774",
+      "responsibility": "7063ec87307caa71f160af542c193329e38c86e57604d1b1b2d38a180d198c38",
+      "success": "db027acb9db57fd702dde970bf3a76d864a3e43150219c36f1a20c5b7780ad99"
+    },
+    "copy": {
+      "exception": "d2da3cd83103d0e9bc2634f35feaa8cdffba61ad4e161736f5e184072fe8d4d9",
+      "information": "dca7937285e39a743b7050ea3b7abd8086c19bb76a2df5da2a6434610676cdc9",
+      "intent": "75b567f883aa14530f0ae28ba946050899e588b93532b8d6aaca32c6b300c156",
+      "method": "4961180cb2a1d0bc8c4b691a4fd50cdc62a984522dc074e15b7d5a86995572c9",
+      "responsibility": "52fe2eba92ab84b65057a10a6ab0d11f2f8a5dc3de1b5bbb20b0c89aad975cff",
+      "success": "beeab5e489f0ee777512e09725a77ca1db26395c0c5df4ccfea0d779f6423bf5"
+    },
+    "correct": {
+      "exception": "0379365cde02f39207b114535c9857a002995f2947d42fe9279131fe2a815a8e",
+      "information": "b168cd65dc8e9fa60509201e5ad9dc1fccaf31310b06157a1ada9affbbe20f0b",
+      "intent": "8167b7dfe27069a4a47471570ec04678d164faf97a6b4c8335d7de3c6cde18c2",
+      "method": "f505e0edfb825733d6f27a3e5a5df789bd16bdd1136683fc8c9e5b9494fcd5a5",
+      "responsibility": "a46d129c5d08da37fb09ebf48b3ccadb224deb70c604af0b23e0f7a74095cc07",
+      "success": "f5eeed21ac59ab9d11e85b959060039defae2bd4dd641bf1c8417a9f42cccf39"
+    },
+    "diff": {
+      "exception": "71763b4ec738b84983d20a5f540ba1ba7041c5615f40b9f7115118a94d4ddfb3",
+      "information": "2c717466aa74b9198d97d3c3f3f579d101fae004e826359fe2f11b5d92a1da0e",
+      "intent": "65b163e825b6231c45203ff715d8093761487ef959b96b0ef97665452516d36e",
+      "method": "7b4d592a35833c238a7116d67d60085f8c72ea504f946125cf00d204bb6077a1",
+      "responsibility": "974a527a34a07b2c92c2255b2dfabd58bbba769a0a8418481ad9c8d98a5b92cc",
+      "success": "7c2dd75d15025ca5691d4ae36c302378015a8a837bcc39540b04d2e6cab8f8aa"
+    },
+    "dispatch": {
+      "exception": "cab5a8701677f6c3ac63fb6587b0d9f52c530826676b6e6e345026acae33c7ba",
+      "information": "ef861d7d72fa4c2191eef484bca5a8bad53bf971b07d96b2e9ff4ddd4c5dc416",
+      "intent": "48dfbb1464e62b90e1197efbec8430d4c3c804135e227b057b678cf909ef463f",
+      "method": "acfc7fe54ed2e4d6c2454f25b8338da7db8adf8ac5884891fdff555aba198d09",
+      "responsibility": "a512edc2774bb58c4d8a7598663985f5282dcabeec8687a66f3a09b4cbdefcdb",
+      "success": "4a0742a159e17dbe8f785b104a2003aedf39d438e34f16b60b0a3748c53b60ef"
+    },
+    "draft": {
+      "exception": "e154485513ffc259eb8d248bbf989cd78a43223fafa6df062f4f46e44f178061",
+      "information": "da8e80f52941e024781c14b5e6c5b85e6e61d789d0ff08a4bf70bfe8c3224820",
+      "intent": "f4a11c462d6fe849097c9b4113acba37b8598b55c2cd1a9495bc113d3cd6c69d",
+      "method": "84db41729f5e28bac1dc284591d94f80707c85115a3dc52832ed107f16f1d26b",
+      "responsibility": "cb5c70dee212807147ae54c0277442384f515e82f2f22f521444595a250f2e55",
+      "success": "f8466433ca1cbd98af0322e61a357c841fd5baf10cca030bcfcaff39bf7146a1"
+    },
+    "enter": {
+      "exception": "903e4fc38f1ca9927b7302c1999120128c50dd6e55b0e04048f4d96c18bf2708",
+      "information": "aa3031aa89ce81b72976a98f3d856270da9a7fca1545528fc276209948ea1010",
+      "intent": "719b4f94660c70f902f88d5628da91f9fdd06bf8046b5319da1ef69cd69b2a45",
+      "method": "90144ac52aec0f326a3728c88050eef85a10fffee888dc16cec476423d8709f6",
+      "responsibility": "25aabb71a2833f85235ed76b1ec6ca602d24121bd05bc4306d4bbed666cb9a3a",
+      "success": "5f6ba27f6dea67a969aa0cf5394d404689b5a2dd005b1e114d831a53440af873"
+    },
+    "filter": {
+      "exception": "8673b1aadb63bbe90ec7f76f9d47efed063d3f721a18b5aecbecc24ad6f2a6ce",
+      "information": "0079815f167dae336dff86be52e2a8c2b0be347654176737c2e33c38af603e37",
+      "intent": "9654b1e9d604e84516db75749b01d1cff4f980139766b440f308759014896a79",
+      "method": "31657e06e3baeea69ad3c954edec03260d045cc1b9febf746f0e22788eae2838",
+      "responsibility": "acf4e1ec30fb62f69324d1a6708d73a1a617072d393582134dc6237ad5bedd31",
+      "success": "9ccf557dcd973915514e2af68c4eec89b5d5329b8f5703401e2ba89cbbb2c371"
+    },
+    "grant": {
+      "exception": "49fb2cb3ec1d499f8b8458498e6041e6cc1715abb0b6b0a010b22bdd1c061cfb",
+      "information": "2f345e19d3bb886eb895fd55a2cbfafa78ce48e6817a895c5bbeeee232504a1d",
+      "intent": "015ef5eb1c02204bfa1d983904cdb9d54d6e1f92a34b85c4332c4ed9ed4c4dfa",
+      "method": "33a66b47ceef07e82546833cbf35a824ffd413a76a6a778d7820321e2169a303",
+      "responsibility": "990b7b4663750a12e319095c4427e71e8e6060c70d2395968bacd86300f1caab",
+      "success": "f73ac3b21891295b5261c8c8b6460f8cff2bebd51a3533dfb0fa5e6fe2fa5ee4"
+    },
+    "invite": {
+      "exception": "6f4bf621152a5a8db2210ceabb10e708512d1f83c455882026c95cc5be873dc9",
+      "information": "230c0e58e13056aaad931d46ad406124134f8f1c466a5b3ab52de211f3ac6afc",
+      "intent": "0604689f2f694440a54344b6f61ca7ea55e051b2262b67b02ac76054cc17d704",
+      "method": "b5cd07b3686541ae1a8f24d856187cfe3576912be53e97d6bbd686c2b51c15db",
+      "responsibility": "25f8ed9dc94e8ba8a3daa933763ad8c0150f7f2f8693e9b4f826e8a07512fa64",
+      "success": "02e055d635360da89449112b5a112662b1fceff80c9e34ca878bb681463cd3c8"
+    },
+    "post": {
+      "exception": "44dc160048934c807eb3e90b51e0ed06b2a4a37a709d7ba70208fd1b5198691a",
+      "information": "4368f3874255e86bbf9d8eda322b591c0578892209c2010d09fa48e0ee46a1d8",
+      "intent": "94066de1ff9200b13d401104764fc50d94188f80046eeece3e7924f648b3fb4e",
+      "method": "e9194e0b00e20d3a2b9779f1659207837a362e6f126b8c096c7cd29fc8b3db85",
+      "responsibility": "059888a5c183f6c91232d3a25205f47c07cd3beee8d4f7a6fb9404b4d1c69e02",
+      "success": "3136c9fdbf942ce068c1e932b278fbbf034bd0b7d2abbe0e7f27ae7cf674a206"
+    },
+    "receive": {
+      "exception": "2470a33adbe498b625c695367ff5b93ee887c3a667328aa135f86370c2c67399",
+      "information": "ba060ab9d6448e734a538b605a230ca5f3c03243a51c1c3891fcfc8872ee8569",
+      "intent": "d3d808996a4fb43cb01f945a7bcdf4579178904097991a1b72e45f8c89702edc",
+      "method": "75aa70bd75881642f6f673171992df9812180ed0318e80d8a899e6f1db1e0527",
+      "responsibility": "132d91eb4e68e1a51120c5a9c0e0805b301f53a851f51fc66bbc368fc7631978",
+      "success": "1cbebb29fe4a9c773bd99d434bed7e17acd97daf1e409a1d6ff1ef17d21cfa60"
+    },
+    "reconcile": {
+      "exception": "159023cffeca6bd0a9cad249e839af786b39f3f68881d2946b75023489581b68",
+      "information": "5f007640d03f3f7ba04ca73fd14b2649b602326bc46837edf1eb0387cd28835a",
+      "intent": "b45c5d130a6b9b32c5186d29ad29c774fa9327e33c07697151c11dde3d242dc0",
+      "method": "320ffedcd868a604514cd38813dc19596949b63ad9ad5096929e50d3988d00a0",
+      "responsibility": "c2bc3d6a76f3415706e8a5577875f19f4f3b584c9873db76477e75a71bef0a6e",
+      "success": "37fcd3fe9ac40a1d4cd9cf439f301eb53a7e233f76a672ff0e77d7c32e829632"
+    },
+    "recover": {
+      "exception": "0dcd1efb554cec8c8cd0052250f0b6b41132dd90811fb6e6494dc4d9b97cc902",
+      "information": "e95e1c1f1ba7746493761bdd92ac7d5c1585ec57cff18e02f0e3f832b7568987",
+      "intent": "bce93e26f5100cd03ae1e3350ed1deacea7e5228c5515a43d373d532b176a10a",
+      "method": "cddd4d6338b44ddf16175857b3196ed89fae88bb57f9991181aae9c8782caa9f",
+      "responsibility": "657a6d204b68c6395cdc39c38f6909cc416fcfa6143e265748c7ac4a53dbd5e8",
+      "success": "1ccd8578a66a060c50557acf3d7eebbb1107245634c3004379bdc6456aa786cd"
+    },
+    "renew": {
+      "exception": "4e92ce5890133f8642c5742e7222a6fa69426a46b0e536557876713378ade2fc",
+      "information": "3473c9827305ec6097943459b87efc55c9fd012ff654dccb5f8a970d6ca69237",
+      "intent": "1976845585378e58d9c18bc36713c4492f59e56f74917a25839a5871e05202d0",
+      "method": "2d0c8499609fb8a365d7a0c21ed25fd379ef5b359bb53e84a8b50bb3181c79e0",
+      "responsibility": "f9bbe49609da0145c3369a056aac46d294ddc705219b3b0bceb51b2c998e0abf",
+      "success": "836020eda7037a40733d4872255864dd892c784421a80698bc51403fda73dbd2"
+    },
+    "response": {
+      "exception": "491603c6557777880574127069084b10fc3e36ad1093994ad0fb3e9be56dca06",
+      "information": "4c0813efe93bef843b1713d8bcba6162a46f5e8e8f43b05bcd1ee1eb3637bc48",
+      "intent": "10390072a685cd3b39465374c3d78b6b19d38362c4b76b445ab11edb819f1166",
+      "method": "f9de07bc7673a83d92fbef3c616656e934c9c99755151e7bb01449fb55c14d56",
+      "responsibility": "228881f821a987896cbcbd73ad6328087bee8195ecdc38742ecd9974db4c7c20",
+      "success": "e52ffa0275b5f9a855c22a69618934c3cbe33856db6f3b50659870452ebcc92d"
+    },
+    "restore": {
+      "exception": "fd47e34860aa4dbb963c29f3b18e8641df4ec371b80523d3a3d1e671ba00fa5d",
+      "information": "a85f4ed08ad4e332e1fdfb57a273b5794cde1662701f57cc8e914b3054e590aa",
+      "intent": "4ad1d7d6f74e6bdebb017cc2f1693e161671e71e55e7e1af2ecdee90227dceef",
+      "method": "2bedd3c1651a702d699bf634d70c26b84ff8fb06e6e14597b07d78fa601bf816",
+      "responsibility": "e005b55855de1ac98f087e9679571f3810e738765950f3fbd4523626d22d6ffe",
+      "success": "8b637dd3eed6a83016a37c0229b8816f796eaee721e73df1af95af46678e5a61"
+    },
+    "resubmit": {
+      "exception": "13d113f9f98a6ad1dba9116937b3d7d37dc15c492dabca2fb5eb50b220286832",
+      "information": "37c1bda9031f80a8be8ea567c27d6cf9fc69b46fee9fb0f80536c42a7c47975a",
+      "intent": "7859da8eaad271aa7c6797da92e2a454e6830c657b1b5ae94eec2a47c82aaa5f",
+      "method": "7786d7d3ad219ceb1753a5445b43fec858e01a470e369340c6f10f94a09dcdeb",
+      "responsibility": "796073ced90a66ab32c39d16a16e6474d09ca5f3f3aa020ff82f252536878fa6",
+      "success": "e8ff0899b7a2dc6ab321755d08f030255f843b06919db2c4a77af61fffb57b5c"
+    },
+    "sort": {
+      "exception": "5ed323173504775e8e366807c673840ca7997a2fcec360f29f0282caa2d6432e",
+      "information": "f3f17a94b5e9aa56be1e8b72a451660cfc2789b0d7c4aa893ca2a0b53253a327",
+      "intent": "ed9ccde66a0c30c46de8f517d4939eaf11da37200cbbcbf24afd5ed7c278366a",
+      "method": "905337662bedf5e96fa06a1d12d9d32d8d6fd3810e316368b9ac0ed12afa2f1c",
+      "responsibility": "651911ec0a17e2b4c00142161acc727ca30a14387d6052cbd709fc1ca3763d90",
+      "success": "f9ad818ea6de48d327db2e311354234c7ec08e6eff9974056a52a59e635a9805"
+    },
+    "start": {
+      "exception": "23fbab3070511178d3c63bb2b212a436e5123c50d582a75335732542f9e705bb",
+      "information": "c82deb527bfcd74ca3ab824f4d5868b91df1ac67e443910fbd233fb02b7762a4",
+      "intent": "e3a5f5682be669b1a4d5f59ee726d48c60c5bffb87fc213686c53650b1a8be59",
+      "method": "74ae955b8566c1d80d540380d0ffaf06be51fbbd298204467090af0c5b994620",
+      "responsibility": "6bd9f5d12dd03a2ed15d7ccf46d01be44a279856d960f4c1a34ad7eae8703104",
+      "success": "9de21dee20d5c4d05f3d71c404c994b147942037647ff0577778ba4fade56b92"
+    },
+    "submit": {
+      "exception": "87e9eaf6f362c1d871a106d7d72f5a89d1325cd6a9617840658386d3b5f700b5",
+      "information": "a74d01d58592091e88bc2846bf107d6ffefd7f1be7e354dc1cf08a735d5e274e",
+      "intent": "c418c60b1231275624db55bb66628a25bad2aa028f361eff9cb036805dd74252",
+      "method": "bf2d41a73348a87a7fa10e5d56abbffe1c4da8a5d323fb3d570c7794159f6f52",
+      "responsibility": "5a6aa5c1b4a2093a716a025e53ec651bc7af8bfd3f937bdad49beee0c0a39eda",
+      "success": "48cc2e07d79b10302f237095cc591f451b827a12efd099638c9d241b025e7ac6"
+    },
+    "test": {
+      "exception": "44940b838377a9acf965864c382f6a71fe98a34eea83982b316876067d53171e",
+      "information": "2e4ca7de6c5471e282281eb9ea3b392bbd47a3bb5f33ed5e1045ed9aa2d78805",
+      "intent": "b53fd8101f70601b9ecc5915aaafb189de7d3e3a0909a9ca0211046de63ed4ec",
+      "method": "a72afc0f2be3d0b6eea87ca461a36f96802d30525cb64a3c1231c7b70cefd343",
+      "responsibility": "c5265fa2ae22d6a1e8d4dcd9118e9f8a47550424252abd3fef3d38efbace4996",
+      "success": "0c3c3b117bcb087372e7eb11ded962a4a3205bd2d6e1d165bd303ffb63bde1fb"
+    },
+    "verify": {
+      "exception": "bf3d502197d0bee10633dba2fc2edd8cd069cc1e37e22bec4f06fa928eaa13b0",
+      "information": "e55873f1e7b19d0573cff6ef0643b5b326aa03c4b4388b9eef280d1083e1d305",
+      "intent": "cd226ff15cd1e5f4ed2cc81914d2bb5d6c8c68def55e49ea07115ed897928dd2",
+      "method": "148ad5c2df0a59ca16c562c8139a7156d06b7cb3122b9688a238f046470826ae",
+      "responsibility": "70a2a543f81819e357f1b4b7fcc0be89f41bc339dbc656e1389bdc7db05e1a31",
+      "success": "5e28ab2b54bce1713eaea579334a37202f4ecbe66b3e55dc69386817a542d886"
+    }
+  }
+}
