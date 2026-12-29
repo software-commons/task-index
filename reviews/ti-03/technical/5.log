@@ -1,0 +1,108 @@
+{
+  "identity": {
+    "dataset": "task-index-synthetic",
+    "edition": "0.1.0",
+    "source": "6d8424a971447ff4f0d0598bd9a7e6796cbfa3483be1144a985637e15159732d",
+    "sha256": "2f03de17e7ad07d3181804ab56b28db4c86dfa51045c59783ef15ca23650356b",
+    "engine": "1.1.1",
+    "contract": "software-commons/1.0",
+    "schema": "task-profile",
+    "schema_edition": "0.1.0",
+    "schema_sha256": "77ad420c370351a0cb2451390b30a7e9e3895cb2dd43c3b89076b864a893d5c5",
+    "rules_edition": "0.1.0",
+    "rules_sha256": "78b5cb4f46a3a2797567fe22a60003877b0392e2f6a4f1c925fc49ebea53377a",
+    "approval": null
+  },
+  "task": {
+    "id": "acabb39a7044425f8d5fe03e8a6e649f",
+    "label": "Match invoice",
+    "unit": "one invoice"
+  },
+  "alternatives": [
+    {
+      "id": "6b9b1574d932420d9a2b03e1b9762b03",
+      "label": "Software-assisted comparison",
+      "status": "unresolved"
+    },
+    {
+      "id": "9a6306a2a2254bc686f5e7249f0204aa",
+      "label": "Manual comparison",
+      "status": "unresolved"
+    }
+  ],
+  "comparison": {
+    "left": "acabb39a7044425f8d5fe03e8a6e649f",
+    "right": "af6e58c5f9b645f59940632e5439fc81",
+    "criteria": {
+      "left": [
+        "support",
+        "agreement"
+      ],
+      "right": [
+        "support",
+        "authority",
+        "approval"
+      ],
+      "equal": false
+    }
+  },
+  "statuses": {
+    "selection": "unqualified",
+    "inspection": "unresolved",
+    "alternatives": "unqualified",
+    "comparison": "unqualified"
+  }
+}
+{
+  "identity": {
+    "dataset": "task-index-synthetic",
+    "edition": "0.1.0",
+    "source": "6d8424a971447ff4f0d0598bd9a7e6796cbfa3483be1144a985637e15159732d",
+    "sha256": "2f03de17e7ad07d3181804ab56b28db4c86dfa51045c59783ef15ca23650356b",
+    "engine": "1.1.1",
+    "contract": "software-commons/1.0",
+    "schema": "task-profile",
+    "schema_edition": "0.1.0",
+    "schema_sha256": "77ad420c370351a0cb2451390b30a7e9e3895cb2dd43c3b89076b864a893d5c5",
+    "rules_edition": "0.1.0",
+    "rules_sha256": "78b5cb4f46a3a2797567fe22a60003877b0392e2f6a4f1c925fc49ebea53377a",
+    "approval": null
+  },
+  "task": {
+    "id": "ba6e2495d739453b9a0ae6c7d71d7c6c",
+    "label": "Test revision",
+    "unit": "one revision"
+  },
+  "alternatives": [
+    {
+      "id": "855f9eabb608493e80d1ddb9a9bab248",
+      "label": "Automated checks",
+      "status": "unresolved"
+    },
+    {
+      "id": "fcdec6226cf648ddb9d21eefad416da2",
+      "label": "Manual checks",
+      "status": "unresolved"
+    }
+  ],
+  "comparison": {
+    "left": "ba6e2495d739453b9a0ae6c7d71d7c6c",
+    "right": "cfbfd3f3ca9b4a919efb57fad7abdd62",
+    "criteria": {
+      "left": [
+        "executed",
+        "passed"
+      ],
+      "right": [
+        "built"
+      ],
+      "equal": false
+    }
+  },
+  "statuses": {
+    "selection": "unqualified",
+    "inspection": "unresolved",
+    "alternatives": "unqualified",
+    "comparison": "unqualified"
+  }
+}

@@ -1,0 +1,35 @@
+test_fixture_cannot_qualify (test_bindings.MappingTests.test_fixture_cannot_qualify) ... ok
+test_material_drift_and_rewritten_map (test_bindings.MappingTests.test_material_drift_and_rewritten_map) ... ok
+test_missing_proof_cannot_be_defaulted (test_bindings.MappingTests.test_missing_proof_cannot_be_defaulted) ... ok
+test_unselected_and_stale (test_bindings.MappingTests.test_unselected_and_stale) ... ok
+test_withdrawal (test_bindings.MappingTests.test_withdrawal) ... ok
+test_expansion (test_expansion.ExpansionTests.test_expansion) ... ok
+test_attempts (test_product.ReleaseTests.test_attempts) ... ok
+test_condition_matrix (test_product.ReleaseTests.test_condition_matrix) ... ok
+test_conformance (test_product.ReleaseTests.test_conformance) ... ok
+test_historical_replay (test_product.ReleaseTests.test_historical_replay) ... ok
+test_identity_ignores_presentation (test_product.ReleaseTests.test_identity_ignores_presentation) ... ok
+test_independent_decisions (test_product.ReleaseTests.test_independent_decisions) ... ok
+test_invoice (test_product.ReleaseTests.test_invoice) ... ok
+test_outcome_boundaries (test_product.ReleaseTests.test_outcome_boundaries) ... ok
+test_population (test_product.ReleaseTests.test_population) ... ok
+test_reader_errors (test_product.ReleaseTests.test_reader_errors) ... ok
+test_scoped_decomposition (test_product.ReleaseTests.test_scoped_decomposition) ... ok
+test_ti02_decisions (test_product.ReleaseTests.test_ti02_decisions) ... ok
+test_ti02_replay (test_product.ReleaseTests.test_ti02_replay) ... ok
+test_withdrawal_and_replay (test_product.ReleaseTests.test_withdrawal_and_replay) ... ok
+test_bad_records (test_tasks.TaskTests.test_bad_records) ... ok
+test_compatible_extension (test_tasks.TaskTests.test_compatible_extension) ... ok
+test_corrupt_kit (test_tasks.TaskTests.test_corrupt_kit) ... ok
+test_dispositions (test_tasks.TaskTests.test_dispositions) ... ok
+test_distinctions (test_tasks.TaskTests.test_distinctions) ... ok
+test_graph_and_read_only (test_tasks.TaskTests.test_graph_and_read_only) ... ok
+test_history (test_tasks.TaskTests.test_history) ... ok
+test_invoice (test_tasks.TaskTests.test_invoice) ... ok
+test_offline_consumer (test_tasks.TaskTests.test_offline_consumer) ... ok
+test_replay (test_tasks.TaskTests.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 48.192s
+
+OK

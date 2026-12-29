@@ -1,0 +1,17 @@
+historical ambiguity review
+historical ambiguity review
+historical ambiguity Compare with source
+historical ambiguity review
+historical ambiguity compare with source
+../../product.zip 1.0.0 87 1597277fd56a99a19cbd06fd915696361c203492cbc319ccff6f19ebd9f7219f
+../../refine/product.zip 1.0.1 871 f8a71dc34e211f339888e627ae8f5d02e0ccae5fcc1ae31c3590dab67bc6a731
+criteria {'inspect': 'unresolved', 'eligible': 'unresolved', 'complete': 'unresolved', 'assess': 'unresolved'} False
+preconditions {'inspect': 'unresolved', 'eligible': 'unresolved', 'complete': 'unresolved', 'assess': 'unresolved'} False
+ValueError An exact method ID is required
+ValueError A nonblank attempt ID is required
+DataError assess.cancelled: expected boolean
+DataError unknown identifier: 'bad-id'
+UnsupportedOperation unsupported interpretation contract 'software-commons/2.0'
+DataError ambiguous identifier: 'Privileged manual approval'
+DataError operation components: cyclic dependency at 000869ff12d159daa640e76931070697
+2026-12-29T20:20:46Z 1234

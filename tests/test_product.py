@@ -371,3 +371,40 @@ class ReleaseTests(unittest.TestCase):
                 target, = [k for k in rows[key]["facts"]["methods"]["value"] if rows[k]["label"] == name]
                 check(target, {"?": "incomplete", "-": "atomic"}.get(parts, "documented"), labels(parts))
         self.assertFalse(empty)
+
+    def test_ti03_decisions(self):
+        from datetime import datetime, timezone
+        from commons_engine import package_bytes
+        from tools.kit import build
+
+        folder = ROOT / "reviews/ti-03"
+        receipt = folder / "manifest.json"
+        self.assertEqual(digest(receipt.read_bytes()), "734a218a267117e81bccbd40b2b98eed3d3d680d7bcaf02416187a8e92653ed5")
+        pins = json.loads(receipt.read_bytes())
+        self.assertEqual(pins["source"], self.doc["source"])
+        for name, expected in pins["inputs"].items():
+            self.assertEqual(digest((ROOT / name).read_bytes()), expected, name)
+        reviewers = set()
+        for name, disposition in pins["verdicts"].items():
+            item = json.loads((folder / name).read_bytes())
+            self.assertEqual(item.get("decision", item.get("verdict")), disposition)
+            self.assertLess(datetime.now(timezone.utc), datetime.fromisoformat(item.get("expires", item.get("expiry"))))
+            reviewers.add(item["execution"].split("/")[0])
+        self.assertEqual(len(reviewers), 3)
+        tech = json.loads((folder / "technical/technical-decision.json").read_bytes())
+        self.assertEqual(tech["head"], pins["head"])
+        self.assertEqual(tech["sha256"]["offline.zip"], pins["offline"])
+        self.assertEqual(tech["sha256"]["product.zip"], pins["product"])
+        op = json.loads((folder / "ops-review/operation-decision.json").read_bytes())
+        self.assertEqual({k: v["sha256"] for k, v in op["verdicts"].items()}, pins["operations"])
+        science = json.loads((folder / "science-review/science-decision.json").read_bytes())
+        self.assertEqual(science["sha256"]["qualification.json"],
+                         pins["inputs"]["sces/releases/ti-03/qualification.json"])
+        self.assertEqual(pins["product"], digest(package_bytes(self.doc)))
+        self.assertEqual(pins["offline"], digest(build()))
+        self.assertEqual(pins["operations"], {k: digest(encode(op))
+                                             for k, op in self.doc["rules"]["operations"].items()})
+        report = read("sces/publication.json")
+        check_mapping(self.doc, read("knowledge/mapping.json"),
+                      expected_sha256=pins["inputs"]["knowledge/mapping.json"],
+                      selected={(c["id"], c["revision"]) for c in report["claims"]})

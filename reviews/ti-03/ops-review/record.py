@@ -1,0 +1,44 @@
+from oracle import *
+import platform
+inspection={x['source']['id']:x for x in map(json.loads,open('receipts.jsonl'))}
+notes={
+'approve':'Force Approve configuration and privilege differ from Manually approved status. Initiate requires routing. Resubmission needs an allowed status or prior approval plus at least one of seven changes.',
+'entry':'Keyboard and scanner, comparison and reentry, correction and reporting are alternatives within each unit. Reporting does not change the value.',
+'earlier':'A suggested match can be outside tolerance. Require the actual match and route proof in addition to applicable tolerance.',
+'build':'A generated project and driver or direct invocation alone do not imply a successful build.',
+'test':'Preset or explicit options select tests. Empty execution and failed runs cannot prove success.',
+'assign':'Title required at creation. Saved draft and scheduled publication differ from posted assignment. Schedule can be delayed.',
+'drive':'Role and audience are scoped to permitted sharing. Copying links cannot establish receipt. Viewing an access list is distinct.',
+'feedback':'Suggestion, original and pasted feedback require posting. Saving a bank item alone does not post feedback.',
+'invite':'Saving guest, inspecting responses and opening contact controls are separate. Chat has account and admin conditions. No attendance or send proof.',
+'sheet':'Range differs from whole sheet. Column and direction are shared. Filter conditions and selected values differ. No deletion inferred.',
+'turnin':'Submitting a quiz changes assignment status when sole work. Turn in and mark done require confirmation. Late work is possible.',
+'files':'Content copying, mode preservation and metadata attempt differ. Full metadata preservation is not assured.',
+'one':'Direct receipt and delivery validation are administrative results, not evidence of physical transfer.',
+'two':'WH/Input receipt before internal transfer into stock and picking before delivery disprove intermediate completion. Parts do not supply proof tokens.',
+'renew':'Online date in status, phone and branch confirmation are bounded to the named loan. Fines and overdue conditions differ by channel. No exhaustive phone or branch breakdown.',
+'gitdiff':'Working tree, staged and two-commit comparisons use distinct baselines. A zero difference remains a result.',
+'gitarchive':'The same selected tree supports different output formats. Format or tree choice alone does not establish written archive.',
+'gitrestore':'Default index and explicit tree differ for a worktree destination. Staged-only restoration excluded.',
+'gitstash':'Apply retains, successful pop removes. A conflict can leave the stash retained. Check outcome explicitly.',
+'onet30':'Earlier data independently joined as drift check only. Same inventory counts do not establish current occupation demand.',
+'onet31':'IWA activity and DWA examples checked against hierarchy. Count distinct SOC-task pairs per IWA and SOC prefixes. Shared tasks preclude summing across IWAs.'}
+with open('bindings.jsonl','wb') as out:
+ for item in c:
+  x=item['claim']
+  for dep in item['dependencies']:
+   ref=dep['basis'];s=read(reg(ref));k=s['id'];e=inspection[k]
+   assert e['source']==ref and e['locator']==s['locator']
+   assert s['release']==x['scope']['edition'] or k=='onet30'
+   out.write(enc(dict(receipt=e,dependency=dep,claim_sha256=sha(reg(x).read_bytes()),authenticity=[s['publisher'],s['origin'],s['role']],integrity=e['sha256'],relevance=[x['subject'],x['predicate'],dep['citation']],interpretation=notes[k],applicability=[x['scope'],s['release'],x['conditions'],x['limitations']],contradiction='No defeating conflict found within these bounds. '+notes[k],reuse=s['reuse'])))
+def digest(f):return sha(Path(f).read_bytes())
+files=[R/'knowledge'/f for f in ['knowledge.json','mapping.json','cases.json']]+[R/f for f in ['sces/publication.json','examples/client.py','tools/rules.py','research/ti02/operations.md','research/ti03/brief.md','research/ti03/results.md','research/ti03/decisions.psv']]+[Path('../'+x) for x in ['claims.json','qualification.json','product.zip']]+list(Path('../../engine/commons_engine').glob('*.py'))+[Path('../../policy/tools/sces/validate.py')]
+tests=list(map(json.loads,open('oracle.jsonl')))
+results=list(map(json.loads,open('checks.jsonl')))
+assert len(tests)==len(results)==8460 and all(x[2]==y[1] and y[0]==i for i,(x,y) in enumerate(zip(tests,results)))
+ex=list(map(json.loads,open('expansion.jsonl')))
+assert len(ex)==792 and len(list(open('events.jsonl')))==1234
+scope={'compare':'All fields including decomposition. Equality of padding is structural only.','inspect':'All 461 IDs and labels plus aliases. Preserve scope and missing fields.','alternatives':'Direct links as stored. Neither ranking nor claim-array index.','components':'Local requires closure only. All children terminal. Parent parts consulted separately.','select':'Exact active task object and outcome, including whitespace challenge.','find':'Case folded substring, alias and empty queries.','discover':'Active inventory only. All 332 keys and fixture fragments.','eligible':'Method conditions and applicable choice. Approval prerequisites remain independent.','complete':'Criteria with anyProof where present. Route-specific observations required.','assess':'Relevant contradiction before cancellation before denial before success before partial.'}
+verdicts={op:dict(verdict='pass within scope',scope=scope[op],explanation=defn['explanation'],sha256=sha(enc(defn)),fixtures=sum(t[0]==op for t in tests[:1223]),additional=sum(t[0]==op for t in tests[1223:]),synthetic=sum(t[3]==op for t in ex),ungraded=0) for op,defn in d['rules']['operations'].items()}
+put('operation-decision.json',dict(**read('start.json'),completed=now(),model='GPT-6',harness='Codex independent operations03 agent, Windows PowerShell and Python '+platform.python_version(),source=d['source'],dataset='task-index 1.0.2',schema='task-profile 2.1.0',rules='2.1.0',contract=d['contract'],engine='1.1.1 a86b40ced8a6c064b47033a14bcfcbd16f16a35f',SCES='ab26f278422772f2d9e5d4dd016407d14372a710',policy_sha256=read('../qualification.json')['policy_sha256'],SCIRS='2db0a594e7dbc50c62659c9e306e9c2e3c48a0da',decision='Accept scoped operation behavior for candidate review only. No protected CI, merge, publication, rights, authentication or trust decision.',expiry='2027-03-28T00:00:00Z',invalidate='Earlier change to source, artifact, interpretation, evidence, rights, engine, adverse finding or scope. Reconfirm unchanged selection at protected integration.',verdicts=verdicts,excluded=d['coverage']['exclusions'],checks=dict(preflight='Exact report and claims reproduced with pinned validator and batched git show reads',bindings=sum(1 for _ in open('bindings.jsonl')),slots=17171,selected=215,source_count=len(notes),events=1234,expansion=[255,256,257,1024],max_depth_observed=max(x[4] for x in ex),offline='Repackaged document byte-identical. Old editions replayed independently. Withdrawals prevent affirmative client flag. See adverse.log.',client='Pass. Both predicates and uncancelled complete assessment required. Caller supplies one valid observation snapshot. Unqualified is not approval.'),limitations=['Offline reinspection of retained publisher bytes and prior acquisition provenance, no live refresh or independent authentication of network origin. No redistributed pages.','No survey outside selected documentation. User assertions, time boundaries, token validity and permissions remain caller responsibilities. No workflow or exhaustive decomposition.','Synthetic cases exercise all required, split and all optional vocabularies in both orders. No capacity claim above observed cases. No live approval path exercised.','Historical ambiguous review and compare with source remain ambiguous on 1.0.0. Three objectives have link order differing from method claim order. Match by ID, never infer ordering.'],rework=['Initial checker assumed hash-only fixture expectations and sorted route IDs. Corrected for literal values and declared link order. Concurrent intermediate replay interrupted by oracle rewrite. Final isolated logs reconciled line by line.','Mapping verifier corrected fact hash to value and removed uncontracted route-order constraint. Historical alias probe now checks expected ambiguity. No product edits.'],replay='In a fresh sibling directory copy scripts, use retained workspace layout and PYTHONPATH ../../deps and ../../engine, run python -B on base.py under new Codex execution, qualify.py, mapping.py, oracle.py, check.py, expand.py and adverse.py in sequence. Never replace original receipts.',inputs={str(f):digest(f) for f in files},records={f.name:digest(f) for f in Path('.').iterdir() if f.is_file() and f.name!='operation-decision.json'}))
+print(now(),digest('operation-decision.json'),read('operation-decision.json')['checks'])
