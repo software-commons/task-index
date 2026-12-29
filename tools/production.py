@@ -170,6 +170,10 @@ def compile_product():
             fallback = {"field": "missingProof"} if name == "complete" else {"const": "unknown"}
             op["expression"] = {"if": [eq("kind", "task"), op["expression"], fallback]}
             op["explanation"] += " Evaluate the task ID with scoped facts. Components alone cannot certify it."
+    # The engine evaluates every conjunct. Skip out-of-scope rows before
+    # reading nullable subgoal fields, or a known exclusion taints the result.
+    select = ops["select"]
+    select["expression"] = {"if": [eq("kind", "task"), select["expression"], {"const": False}]}
     ops["compare"]["fields"].extend(["scope", "kind", "methods", "blockers", "remedies"])
     doc = dict(contract="software-commons/1.0", dataset=report["dataset"], edition=report["dataset_version"],
                source=report["source_commit"], requires=sorted({op["kind"] for op in ops.values()}),

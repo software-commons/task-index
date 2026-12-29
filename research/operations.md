@@ -44,3 +44,12 @@ withdrawal and malformed graphs separately. Cases are invented requests
 over real scoped records. Assessment results and limits belong in the
 independent candidate decision. Exact source locations, terms and receipt
 hashes are in sces/records. No sibling data or installed adapter is needed.
+
+## Rejected projection
+
+The first local projection from 32630638bafc4f328217799faf7e07ac139b7535
+returned the expected sets in all four selection controls, but reported
+unresolved for all four. Conjunction evaluation read nullable subgoal
+fields even though those rows could not qualify as tasks. Guard the
+comparison with a task-kind conditional. The same 100 precomputed case
+expectations then passed. No first-build selection or approval was published.
