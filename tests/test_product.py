@@ -404,6 +404,32 @@ class ReleaseTests(unittest.TestCase):
         with patch.object(Path, "read_bytes", replay):
             self.assertEqual(digest(build()), pins["offline"])
 
+    def test_attribution_companion(self):
+        from io import BytesIO
+        from zipfile import ZipFile
+
+        from examples.with_credits import build
+        from tools.kit import build as offline_kit
+
+        kit = offline_kit()
+        credit = (ROOT / "ATTRIBUTION.md").read_bytes()
+        self.assertIn(b"Software Commons Task Index contributors", credit)
+        raw = build(kit, credit)
+        self.assertEqual(raw, build(kit, credit))
+        files = {"offline.zip": kit, "ATTRIBUTION.md": credit}
+        for name in ("LICENSE", "LICENSE-DATA", "NOTICE"):
+            files[name] = (ROOT / name).read_bytes()
+        with ZipFile(BytesIO(raw)) as archive:
+            self.assertEqual(archive.namelist(), sorted([*files, "SHA256SUMS"]))
+            for name, expected in files.items():
+                self.assertEqual(archive.read(name), expected, name)
+            expected = "".join(f"{digest(data)}  {name}\n" for name, data in sorted(files.items()))
+            self.assertEqual(archive.read("SHA256SUMS"), expected.encode())
+        with self.assertRaisesRegex(ValueError, "offline kit"):
+            build(kit + b" ", credit)
+        with self.assertRaisesRegex(ValueError, "attribution guide"):
+            build(kit, credit[:-1])
+
     def test_ti03_decisions(self):
         from datetime import datetime, timezone
         from commons_engine import package_bytes

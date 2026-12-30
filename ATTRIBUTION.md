@@ -25,3 +25,20 @@ notices and the terms supplied with earlier releases remain in effect.
 This notice grants no rights in third-party works, source captures,
 private evidence or marks. Exclude material with unresolved permission
 from distribution. No endorsement or release approval is implied.
+
+## Offline review copies
+
+The reviewed TI-03 kit predates this guide. From the repository root,
+use the pinned environment and checks in docs/release.md to produce
+`offline.zip`. Pair that file with this guide for internal review.
+
+```sh
+python -I -B examples/with_credits.py offline.zip task-review.zip
+```
+
+The output must be a new file. Extract it to find the guide, both
+license texts, the original notice, checksums and the unchanged kit.
+Keep them together. The kit's own product and historical reviews stay
+at their original revisions. No review decision or publication approval
+transfers to the outer ZIP. Recheck rights, evidence currency and release
+authorization before distribution.
