@@ -372,10 +372,41 @@ class ReleaseTests(unittest.TestCase):
                 check(target, {"?": "incomplete", "-": "atomic"}.get(parts, "documented"), labels(parts))
         self.assertFalse(empty)
 
+    def check_offline_kits(self, pins, reviewers):
+        from datetime import datetime, timezone
+        from pathlib import Path
+        import subprocess
+        from unittest.mock import patch
+        from tools.kit import build
+
+        # A separate technical decision covers the README-only repack.
+        raw = (ROOT / "reviews/ti-03-readme/technical-decision.json").read_bytes()
+        self.assertEqual(digest(raw), "7327b7079987f8bfd7095a8dea52688afe2ad80c35609a00ed3de2d64b5a72fc")
+        review = json.loads(raw)
+        self.assertEqual(review["decision"], "PASS")
+        self.assertNotIn(review["execution"].split("/")[0], reviewers)
+        self.assertLess(datetime.now(timezone.utc), datetime.fromisoformat(review["expires"]))
+        self.assertEqual(review["product_sha256"], pins["product"])
+        self.assertEqual(review["original_offline_sha256"], pins["offline"])
+        readme = ROOT / "README.md"
+        self.assertEqual(digest(readme.read_bytes()), review["readme_sha256"])
+        self.assertEqual(digest(build()), review["offline_sha256"])
+
+        # Replay TI-03 with just the original README from the PR base.
+        # Every other input and the kit builder stay identical in both runs.
+        original = subprocess.check_output(["git", "show", review["base"] + ":README.md"], cwd=ROOT)
+        self.assertEqual(digest(original), review["original_readme_sha256"])
+        read_bytes = Path.read_bytes
+
+        def replay(path):
+            return original if path == readme else read_bytes(path)
+
+        with patch.object(Path, "read_bytes", replay):
+            self.assertEqual(digest(build()), pins["offline"])
+
     def test_ti03_decisions(self):
         from datetime import datetime, timezone
         from commons_engine import package_bytes
-        from tools.kit import build
 
         folder = ROOT / "reviews/ti-03"
         receipt = folder / "manifest.json"
@@ -401,7 +432,7 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(science["sha256"]["qualification.json"],
                          pins["inputs"]["sces/releases/ti-03/qualification.json"])
         self.assertEqual(pins["product"], digest(package_bytes(self.doc)))
-        self.assertEqual(pins["offline"], digest(build()))
+        self.check_offline_kits(pins, reviewers)
         self.assertEqual(pins["operations"], {k: digest(encode(op))
                                              for k, op in self.doc["rules"]["operations"].items()})
         report = read("sces/publication.json")
