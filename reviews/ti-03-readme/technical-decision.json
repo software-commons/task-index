@@ -1,0 +1,28 @@
+{
+  "execution": "01a2c759-74da-72c1-a785-812adc91def4",
+  "harness": "Codex /root/task_archive",
+  "model": "GPT-6",
+  "base": "3da046fa0b6f36713d5c8249a8edeac4a4891067",
+  "head": "ea68e686403ea0e7b567e08b8cd76cd6a06b097e",
+  "decision": "PASS",
+  "scope": "Task Index PR #6 README-only offline repack of TI-03 candidate. No release or scientific authorization.",
+  "expires": "2027-03-28T00:00:00Z",
+  "original_offline_sha256": "8256624997e20f3268e032251b7c5178cfe0b2b63481cd65d89413320ef4aa17",
+  "offline_sha256": "c1d13f0891c89c46e9b4787230417284726eccbb460d95e936fdb7bcdb29c6fd",
+  "original_readme_sha256": "a89477122de0a4b93dfb875aa7d5d7be129dbcc53d387133e6a360d3cd1924a3",
+  "readme_sha256": "e19e7b9513c4f0399f120864c6197f18bdbd8526b7a6ed13d011301e0b2ff526",
+  "product_sha256": "1372d51c4b8e8ef8bb4ac2fee4b98f0ef0d0fb66f7e2c282edc74062f5ef4614",
+  "members": 2201,
+  "checks": [
+    "Only README.md changes in Git. Scope exclusions remain explicit and scientific and operational inputs are unchanged.",
+    "Verified local reader files against commons-engine a86b40ced8a6c064b47033a14bcfcbd16f16a35f and rebuilt product.zip from both Git projections.",
+    "Reconstructed both archives from Git blobs with deterministic ZIP metadata. Base archive and both products match reviews/ti-03/technical/technical-decision.json.",
+    "Read every ZIP member back. Same unique sorted names. Only README.md and its SHA256SUMS row change."
+  ],
+  "limits": [
+    "Windows Python 3.13.5. Independent reconstruction from tracked projections. No full production compilation, hosted checks, live link verification, protected branch or landed revision assessment.",
+    "Refresh for material changes or withdrawal."
+  ],
+  "reconstruction_started": "2026-12-30T14:41:14.230384+00:00",
+  "completed": "2026-12-30T14:41:19.945061+00:00"
+}
