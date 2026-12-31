@@ -566,3 +566,79 @@ class ReleaseTests(unittest.TestCase):
         prior = Engine.open(ROOT / "history/ti-02/knowledge")
         with self.assertRaises(ValueError):
             snapshot(prior, scanner, "case", proved=[], failed=[], cancelled=False)
+
+
+class ReviewHoldTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from examples.review_hold import Review
+
+        cls.review = Review(ROOT / "knowledge")
+        cls.scan = dict(method_id="4beb85ec5e564c0ead976bea5a72c83c", attempt_id="scan-1",
+                        proved=["source available", "scanner available"], failed=[], cancelled=False)
+
+    def test_shared_rules(self):
+        success, role = "path-grant-success@1", "path-grant-responsibility@1"
+        for holds, expected in [
+            ([], ("eligible", "unknown", "unknown")),
+            (["path-grant-information@1"], ("eligible", "unknown", "unknown")),
+            ([success], ("eligible", None, None)),
+            ([role], (None, "unknown", "unknown")),
+            ([role, success], (None, None, None)),
+        ]:
+            attempt = encode(self.scan)
+            result = self.review.view(attempt, encode(holds))
+            self.assertEqual(result, self.review.view(attempt, encode(holds[::-1])))
+            self.assertEqual(result["attempt_sha256"], digest(attempt))
+            self.assertEqual(result["holds"], sorted(holds))
+            self.assertEqual(result["method_holds"], [])
+            self.assertIsNone(result["identity"]["approval"])
+            for name, value in zip(("eligible", "complete", "assess"), expected):
+                key = role if name == "eligible" else success
+                self.assertEqual(result["decisions"][name], {
+                    "value": value, "reader_status": "unqualified" if value else None,
+                    "rule_holds": [key] if key in holds else [],
+                })
+
+    def test_direct_hold(self):
+        attempt = encode(self.scan | {"proved": self.scan["proved"] + [
+            "source read", "value entered", "value entered by scanner"]})
+        baseline = self.review.view(attempt, b"[]")
+        self.assertEqual(baseline["decisions"]["complete"]["value"], "complete")
+        for key in ("path-enter-information@1", "path-enter-success@1"):
+            result = self.review.view(attempt, encode([key]))
+            self.assertEqual(set(result), {"identity", "method_id", "attempt_sha256", "holds",
+                                           "method_holds", "decisions", "notice"})
+            self.assertEqual(result["method_holds"], [key])
+            for name in ("eligible", "complete", "assess"):
+                shared = key == "path-enter-success@1" and name != "eligible"
+                self.assertEqual(result["decisions"][name], {
+                    "value": None, "reader_status": None, "rule_holds": [key] if shared else [],
+                })
+            for text in (b"Scanner entry", b"scanner available", b"scan-1", b"source read"):
+                self.assertNotIn(text, encode(result))
+        self.assertEqual(self.review.view(attempt, b"[]"), baseline)
+
+    def test_outcomes_and_input_errors(self):
+        from examples.review_hold import Review
+
+        for updates, expected in [
+            ({"cancelled": True}, "cancelled"),
+            ({"proved": ["source read"]}, "partial"),
+            ({"failed": ["source read"]}, "failed"),
+            ({"proved": ["source read"], "failed": ["source read"], "cancelled": True}, "conflicting"),
+        ]:
+            result = self.review.view(encode(self.scan | updates), b"[]")
+            self.assertEqual(result["decisions"]["assess"]["value"], expected)
+        key = "path-enter-information@1"
+        for invalid in (None, {}, key, [key, key], [key, None], ["policy"], ["path-grant-success@2"]):
+            with self.assertRaises(ValueError):
+                self.review.view(encode(self.scan), encode(invalid))
+        for invalid in ({"method_id": "Scanner entry"}, {"failed": [False]}, {"cancelled": 1},
+                        {"proved": None}, {"attempt_id": " "}, {"other": []}):
+            with self.assertRaises(ValueError):
+                self.review.view(encode(self.scan | invalid), encode([key]))
+        with self.assertRaises(ValueError):
+            self.review.view(b'{"proved":[],' + encode(self.scan)[1:], b"[]")
+        with self.assertRaises(ValueError):
+            Review(ROOT / "history/ti-02/knowledge")
