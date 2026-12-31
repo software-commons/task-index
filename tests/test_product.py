@@ -715,3 +715,41 @@ class StashReplayTests(unittest.TestCase):
 
         with self.assertRaises(ValueError):
             replay(ROOT / "history/ti-02/knowledge")
+
+
+class ReceivingTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.engine = Engine.open(ROOT / "knowledge")
+        cls.request = read("examples/receiving.json")
+
+    def test_input_is_a_checkpoint(self):
+        from examples.snapshot import snapshot
+
+        row = snapshot(self.engine, **self.request)
+        self.assertEqual(row["id"], "a106adcafcba5579857e818cabfd0c6d")
+        self.assertEqual(set(row["statuses"].values()), {"unqualified"})
+        self.assertEqual((row["eligible"], row["complete"], row["assess"]),
+                         ("eligible", "unknown", "partial"))
+        self.assertFalse(row["eligibleCompleted"])
+        self.assertEqual(row["outcome_requirements"]["missing"],
+                         ["internal transfer validated", "stock updated"])
+        self.assertIn("path-receive-responsibility@1", row["evidence"])
+        self.assertIn("path-receive-success@1", row["evidence"])
+
+    def test_transfer_does_not_prove_routing(self):
+        from examples.snapshot import snapshot
+
+        token = "correct input location selected"
+        observed = [v for v in self.request["proved"] if v != token]
+        observed.extend(["internal transfer validated", "stock updated"])
+        for yes, no, decision in [
+            ([token], [], "eligible"), ([], [], "unknown"),
+            ([], [token], "ineligible"), ([token], [token], "conflicting"),
+        ]:
+            with self.subTest(decision=decision):
+                request = dict(self.request, attempt_id=decision, proved=observed + yes, failed=no)
+                row = snapshot(self.engine, **request)
+                self.assertEqual(row["eligible"], decision)
+                self.assertEqual((row["complete"], row["assess"]), ("complete", "complete"))
+                self.assertEqual(row["eligibleCompleted"], decision == "eligible")
