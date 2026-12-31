@@ -388,21 +388,58 @@ class ReleaseTests(unittest.TestCase):
         self.assertLess(datetime.now(timezone.utc), datetime.fromisoformat(review["expires"]))
         self.assertEqual(review["product_sha256"], pins["product"])
         self.assertEqual(review["original_offline_sha256"], pins["offline"])
+        # The status explanation has a separate, exact technical review.
+        raw = (ROOT / "reviews/ti-03-status/technical-decision.json").read_bytes()
+        self.assertEqual(digest(raw), "39f6d8de3ad072346d127adb60b7347687bb22115d0b7884a9230e841534e0b8")
+        current = json.loads(raw)
+        self.assertEqual(current["decision"], "PASS")
+        self.assertNotIn(current["execution"].split("/")[0], reviewers | {review["execution"].split("/")[0]})
+        self.assertLess(datetime.now(timezone.utc), datetime.fromisoformat(current["expires"]))
+        self.assertEqual(current["product_sha256"], pins["product"])
+        self.assertEqual(current["original_offline_sha256"], review["offline_sha256"])
+        self.assertEqual(current["original_readme_sha256"], review["readme_sha256"])
         readme = ROOT / "README.md"
-        self.assertEqual(digest(readme.read_bytes()), review["readme_sha256"])
-        self.assertEqual(digest(build()), review["offline_sha256"])
+        self.assertEqual(digest(readme.read_bytes()), current["readme_sha256"])
+        self.assertEqual(digest(build()), current["offline_sha256"])
 
-        # Replay TI-03 with just the original README from the PR base.
-        # Every other input and the kit builder stay identical in both runs.
-        original = subprocess.check_output(["git", "show", review["base"] + ":README.md"], cwd=ROOT)
-        self.assertEqual(digest(original), review["original_readme_sha256"])
+        # Reconstruct both earlier kits with the README of the corresponding
+        # base. Keep every other byte and the builder unchanged.
         read_bytes = Path.read_bytes
 
-        def replay(path):
-            return original if path == readme else read_bytes(path)
+        def historical(decision):
+            prior = subprocess.check_output(
+                ["git", "--no-replace-objects", "show", decision["base"] + ":README.md"], cwd=ROOT)
+            self.assertEqual(digest(prior), decision["original_readme_sha256"])
 
-        with patch.object(Path, "read_bytes", replay):
-            self.assertEqual(digest(build()), pins["offline"])
+            def replay(path):
+                return prior if path == readme else read_bytes(path)
+
+            with patch.object(Path, "read_bytes", replay):
+                return build()
+
+        self.assertEqual(digest(historical(review)), pins["offline"])
+        previous = historical(current)
+        self.assertEqual(digest(previous), review["offline_sha256"])
+        from examples.with_credits import build as with_credits
+        self.assertTrue(with_credits(previous, (ROOT / "ATTRIBUTION.md").read_bytes()))
+
+    def test_policy_trace(self):
+        policy = self.doc["evidence"]["policy"]
+        self.assertEqual(policy["status"], "policy")
+        operations = self.doc["rules"]["operations"]
+        seen = set()
+        for case in self.cases:
+            name = case["operation"]
+            if name in seen:
+                continue
+            self.assertIn("policy", operations[name]["evidence"])
+            result = self.engine.run(name, **case["inputs"])
+            self.assertIsNone(result["identity"]["approval"])
+            self.assertEqual(result["trace"][0]["evidence"]["policy"], policy)
+            self.assertEqual(result["status"], "unqualified")
+            seen.add(name)
+        self.assertEqual(seen, set(operations))
+        self.assertEqual(len(seen), 10)
 
     def test_attribution_companion(self):
         from io import BytesIO

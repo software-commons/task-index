@@ -32,9 +32,24 @@ python ../standard/tools/qualification/knowledge.py knowledge/knowledge.json kno
 The scanner route returns eligible. The correction remains unknown.
 Use `inspect` to read the evidence tokens and see which fields are unasserted.
 Use the returned ID, dataset, edition and document SHA-256 together in joins.
-A reader status of unqualified means no active approval was supplied.
-The operation result is in value. A failed condition must be explicit.
+Read the operation result in `value`. A failed condition must be explicit.
 Eligibility cannot prove completion or grant access.
+
+### What does unqualified mean?
+
+Check `identity.approval` for the approval metadata. It is null in these
+examples. The status `unqualified` alone cannot tell you whether the reader
+received an approval. Each of the ten TI-03 operations uses an index policy
+entry. In Commons Engine 1.1.1, even an approved document yields an
+unqualified answer when the trace includes that policy and the answer
+otherwise resolves. Check the trace for missing or conflicting evidence.
+Neither a receipt nor a successful answer grants permission to act.
+
+The original `examples/client.py` keeps references to the observation
+lists. Reusing them can change the saved observations while the earlier
+decision stays the same. Pass fresh copies for each attempt. From the full
+source checkout, see the [snapshot example](https://github.com/software-commons/task-index/blob/3fb8dc33598342045c9a138ddda56363c7616d0a/examples/README.md)
+for a client that copies the lists. The offline kit omits that helper.
 
 ### One attempt, three answers
 
