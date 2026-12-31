@@ -465,3 +465,67 @@ class ReleaseTests(unittest.TestCase):
         check_mapping(self.doc, read("knowledge/mapping.json"),
                       expected_sha256=pins["inputs"]["knowledge/mapping.json"],
                       selected={(c["id"], c["revision"]) for c in report["claims"]})
+
+    def test_retained_attempt(self):
+        from examples.client import attempt
+        from examples.snapshot import snapshot
+
+        for row in self.doc["records"]:
+            facts = {k: v["value"] for k, v in row["facts"].items()}
+            if facts["kind"] != "method":
+                continue
+            proved = (facts["preconditions"] + facts["options"][:1]
+                      + facts["criteria"] + facts["anyProof"][:1])
+            failed = []
+            args = dict(proved=proved, failed=failed, cancelled=False)
+            baseline = attempt(self.engine, row["id"], "first", **args)
+            result = snapshot(self.engine, row["id"], "first", **args)
+            self.assertEqual({k: result[k] for k in baseline}, baseline)
+            self.assertTrue(result["eligibleCompleted"])
+            saved = encode(result)
+            proved.clear()
+            failed.extend(facts["preconditions"])
+            second = snapshot(self.engine, row["id"], "second", **args)
+            self.assertFalse(second["eligibleCompleted"])
+            self.assertEqual(second["eligible"], "ineligible")
+            self.assertEqual(encode(result), saved)
+            replay = snapshot(self.engine, row["id"], "first", cancelled=False,
+                              **result["observations"])
+            self.assertEqual(result, replay)
+
+    def test_attempt_parts_and_boundaries(self):
+        from examples.snapshot import snapshot
+
+        def key(label):
+            return self.engine.run("inspect", id=label)["value"]["id"]
+
+        def read_attempt(method, **options):
+            args = dict(proved=[], failed=[], cancelled=False)
+            return snapshot(self.engine, method, "case", **(args | options))
+
+        route = key("Receive via input and internal transfer")
+        event = read_attempt(route)
+        self.assertEqual(event["objective"]["id"], key("Record goods in warehouse stock"))
+        self.assertEqual([v["label"] for v in event["objective"]["components"]],
+                         ["Validate the warehouse receipt"])
+        self.assertEqual({v["label"] for v in event["method"]["components"]},
+                         {"Record receipt into the input location",
+                          "Validate the linked internal transfer to stock"})
+        self.assertEqual((event["eligible"], event["complete"], event["assess"]),
+                         ("unknown", "unknown", "unknown"))
+        self.assertEqual(read_attempt(key("Renew at a branch"))["method"]["decomposition"],
+                         "incomplete")
+        scanner = key("Scanner entry")
+        self.assertIsNone(read_attempt(scanner)["method"]["decomposition"])
+        self.assertEqual(read_attempt(scanner, cancelled=True)["assess"], "cancelled")
+        both = ["scanner available"]
+        self.assertEqual(read_attempt(scanner, proved=both, failed=both)["eligible"], "conflicting")
+        for bad in ({"proved": "scanner available"}, {"failed": None}, {"cancelled": 1}):
+            with self.assertRaises(ValueError):
+                read_attempt(scanner, **bad)
+        for invalid in ("Scanner entry", key("Enter source values"), key("Read source value")):
+            with self.assertRaises(ValueError):
+                read_attempt(invalid)
+        prior = Engine.open(ROOT / "history/ti-02/knowledge")
+        with self.assertRaises(ValueError):
+            snapshot(prior, scanner, "case", proved=[], failed=[], cancelled=False)
