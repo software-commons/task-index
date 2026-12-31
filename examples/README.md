@@ -118,3 +118,43 @@ Both methods cite the same six revisions in `evidence`. The snapshots
 are unqualified and grant no permission. To simulate holding one revision,
 use the [review example](#which-answers-can-i-show-during-a-review) with
 the corresponding method and observations.
+
+## Did the goods reach stock?
+
+Run the [two-step receiving attempt](receiving.json) from the checkout.
+
+```sh
+python -B -m examples.snapshot knowledge examples/receiving.json
+```
+
+This fictional attempt has a confirmed purchase order, the right
+receiving setup and evidence of arrival at the intended input location.
+The receipt is done. Nothing yet establishes the linked transfer or the
+stock update. Look under `outcome_requirements.missing` for those gaps.
+
+The [routing condition](../sces/records/claim/path-receive-responsibility--1.json)
+is about the destination. The [review limitations](../sces/records/verification/review-path-receive-responsibility--1.json)
+allow automatic routing. A verified default can establish
+`correct input location selected` for this specific order. A warehouse
+setting alone cannot tell you where this order went. If you lack evidence,
+omit the token. Put it in `failed` only with evidence to the contrary.
+
+Save separate copies for these independent scenarios. For the second row,
+add both `internal transfer validated` and `stock updated` to `proved`.
+For the final three rows, start with that second row and vary only the
+destination evidence.
+
+| Scenario | eligible | complete | assess | eligibleCompleted |
+| --- | --- | --- | --- | --- |
+| As supplied, receipt into input only | eligible | unknown | partial | false |
+| Transfer and stock update confirmed | eligible | complete | complete | true |
+| Destination omitted | unknown | complete | complete | false |
+| Destination token moved to failed | ineligible | complete | complete | false |
+| Destination token in both lists | conflicting | complete | complete | false |
+
+Some rows deliberately mix adverse routing evidence with a reported
+[successful transfer](../sces/records/claim/path-receive-success--1.json).
+Completion evaluates those reported outcomes independently of eligibility.
+For the separate direct route, use its own method and observations.
+Never borrow an observation from another order, route or attempt. These
+unqualified results confer no permission and verify no physical movement.

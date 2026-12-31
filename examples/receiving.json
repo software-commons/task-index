@@ -1,0 +1,13 @@
+{
+  "method_id": "a106adcafcba5579857e818cabfd0c6d",
+  "attempt_id": "receiving-1",
+  "proved": [
+    "two step receiving configured",
+    "purchase order confirmed",
+    "correct input location selected",
+    "receipt done",
+    "receipt validated into input"
+  ],
+  "failed": [],
+  "cancelled": false
+}
