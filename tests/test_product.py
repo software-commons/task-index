@@ -642,3 +642,76 @@ class ReviewHoldTests(unittest.TestCase):
             self.review.view(b'{"proved":[],' + encode(self.scan)[1:], b"[]")
         with self.assertRaises(ValueError):
             Review(ROOT / "history/ti-02/knowledge")
+
+
+class StashReplayTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from examples.stash_replay import replay
+
+        cls.rows = replay(ROOT / "knowledge")
+
+    def test_recovery_checkpoint(self):
+        expected = [
+            ("apply-retained", "eligible", "complete", "complete", True),
+            ("pop-automatic", "eligible", "complete", "complete", True),
+            ("conflict-open", "eligible", "failed", "failed", False),
+            ("removal-unknown", "eligible", "unknown", "partial", False),
+            ("still-listed-at-cutoff", "eligible", "failed", "failed", False),
+            ("manual-before-cutoff", "eligible", "complete", "complete", True),
+            ("removal-disputed", "eligible", "conflicting", "conflicting", False),
+            ("intent-unknown", "unknown", "complete", "complete", False),
+            ("cancelled", "eligible", "complete", "cancelled", False),
+        ]
+        keys = ("attempt", "eligible", "complete", "assess", "eligibleCompleted")
+        self.assertEqual([tuple(row[k] for k in keys) for row in self.rows], expected)
+        for row in self.rows:
+            self.assertEqual(set(row["statuses"].values()), {"unqualified"})
+            self.assertIsNone(row["identity"]["approval"])
+            self.assertEqual(row["scope"], "Git-2.51.0")
+            self.assertEqual(row["objective"]["id"], "9d45455e4aea56368079caafc00ef266")
+            self.assertEqual(row["cancelled"], row["attempt"] in ("removal-disputed", "cancelled"))
+
+        applied, automatic, _, missing, retained, manual, disputed, intent, _ = self.rows
+        self.assertEqual(applied["id"], "6417184b107a50de805259f09757bfb0")
+        self.assertEqual({row["id"] for row in self.rows[1:]}, {"fc2759b341ef5246b881f2f565108bc7"})
+        self.assertIn("stash retained", applied["observations"]["proved"])
+        self.assertEqual(applied["method"]["components"], [])
+        self.assertEqual(automatic["observations"], manual["observations"])
+        self.assertIsNot(automatic["observations"]["proved"], manual["observations"]["proved"])
+        self.assertEqual(intent["eligibility_requirements"]["missing"], ["removal intended"])
+        for row, state in [(missing, "missing"), (retained, "failed"), (disputed, "conflicting")]:
+            self.assertEqual(row["outcome_requirements"][state],
+                             ["entry removed after successful application"])
+            part, = row["method"]["components"]
+            self.assertEqual(part["id"], "3b5b5b64293c5c41a8f45b51b2a7228d")
+
+    def test_selected_stash_claims_and_holds(self):
+        from examples.review_hold import Review
+
+        selected = read("sces/releases/ti-03/claims.json")
+        source = {"kind": "source", "id": "gitstash", "revision": 1}
+        claims = sorted(f"{item['claim']['id']}@{item['claim']['revision']}" for item in selected
+                        if any(d["basis"] == source for d in item["dependencies"]))
+        self.assertEqual(claims, [
+            "path-recover-exception@1", "path-recover-information@1", "path-recover-intent@1",
+            "path-recover-responsibility@1", "path-recover-success@1", "structure-recover@1",
+        ])
+        review = Review(ROOT / "knowledge")
+        for row in self.rows:
+            self.assertEqual(sorted(row["evidence"]), claims)
+        for row in self.rows[:2]:
+            attempt = encode(dict(method_id=row["id"], attempt_id=row["attempt"],
+                                  cancelled=row["cancelled"], **row["observations"]))
+            for claim in claims:
+                held = review.view(attempt, encode([claim]))
+                self.assertEqual(held["method_holds"], [claim])
+                for decision in held["decisions"].values():
+                    self.assertIsNone(decision["reader_status"])
+                    self.assertIsNone(decision["value"])
+
+    def test_reject_previous_product(self):
+        from examples.stash_replay import replay
+
+        with self.assertRaises(ValueError):
+            replay(ROOT / "history/ti-02/knowledge")

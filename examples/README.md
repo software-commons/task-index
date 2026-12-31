@@ -67,3 +67,54 @@ Use UTF-8 JSON. Keep both inputs locally for replay. The result includes
 the SHA-256 of the exact attempt file, sorted holds and the document
 identity. A digest does not make sensitive observations anonymous.
 Use synthetic observations here. No approval or permission is granted.
+
+## Does resolving a conflict prove that the stash entry was removed?
+
+Run nine independent examples from this checkout with Commons Engine 1.1.1.
+
+```sh
+python -B -m examples.stash_replay knowledge
+```
+
+The [replay](stash_replay.py) reads the pinned TI-03 document. You can also
+pass `product.zip`. It never runs Git or modifies a repository. The JSON
+array contains one [snapshot](snapshot.py) per synthetic attempt.
+
+Each attempt covers one user recovering one listed entry. Record eligibility
+conditions at the start and outcomes at a checkpoint chosen in advance.
+Keep that same entry and attempt throughout. In these examples the caller
+allows manual recovery before the checkpoint. A later action falls outside
+the closed attempt.
+
+| Attempt | eligible | complete | assess | eligibleCompleted |
+|---|---|---|---|---|
+| apply-retained | eligible | complete | complete | true |
+| pop-automatic | eligible | complete | complete | true |
+| conflict-open | eligible | failed | failed | false |
+| removal-unknown | eligible | unknown | partial | false |
+| still-listed-at-cutoff | eligible | failed | failed | false |
+| manual-before-cutoff | eligible | complete | complete | true |
+| removal-disputed | eligible | conflicting | conflicting | false |
+| intent-unknown | unknown | complete | complete | false |
+| cancelled | eligible | complete | cancelled | false |
+
+Compare the fourth and fifth snapshots. Both supply evidence of application
+and conflict resolution. Checking the list alone leaves removal unproved.
+In the fifth, the caller explicitly observed the same entry still listed
+at the checkpoint. Removing it later cannot revise that observation.
+Look for the removal token under `outcome_requirements.missing` or
+`outcome_requirements.failed`. In the seventh case contrary observations
+at the same checkpoint take precedence over cancellation.
+
+Compare `pop-automatic` with `manual-before-cutoff`. In the latter
+scenario the original Git command failed with a conflict. The caller
+then observed successful manual recovery and removal before the
+checkpoint. TI-03 reports the recovery outcome as complete in both
+cases. That result cannot tell you whether the command succeeded or
+who removed the entry. A component label supplies no observation.
+Apply has a separate requirement to retain the entry.
+
+Both methods cite the same six revisions in `evidence`. The snapshots
+are unqualified and grant no permission. To simulate holding one revision,
+use the [review example](#which-answers-can-i-show-during-a-review) with
+the corresponding method and observations.
